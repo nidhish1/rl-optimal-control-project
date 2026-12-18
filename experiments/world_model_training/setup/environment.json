@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "platform": "Linux x86_64 with glibc 2.28 or newer",
+  "python": "3.12.12",
+  "uv": "0.13.13",
+  "virtual_environment": ".venv",
+  "managed_python_directory": ".python",
+  "gpu_profile": {
+    "torch": "2.14.0+cu126",
+    "index": "https://download.pytorch.org/whl/cu126",
+    "cuda_runtime": "12.6",
+    "purpose": "Install on a CPU node; use the same environment for later A100 training and CPU evaluation."
+  },
+  "cpu_profile": {
+    "torch": "2.14.0+cpu",
+    "index": "https://download.pytorch.org/whl/cpu",
+    "purpose": "Local CPU verification only; this profile cannot train on an A100."
+  },
+  "drone_commit": "781e4340fd1a83d643ae8f874b9ec0172d0a99d3",
+  "pybullet": "3.2.7",
+  "pybullet_build_jobs": 4,
+  "pybullet_c_api_compatibility": "Six explicit PyArrayObject pointer casts for NumPy 2 camera-array access; physics code is unchanged.",
+  "shared_requirements": "setup/requirements-linux.txt",
+  "ready_record": "workflow/environment.json"
+}

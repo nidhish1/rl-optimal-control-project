@@ -1,0 +1,38 @@
+{
+  "status": "passed",
+  "meaning": "Arithmetic verification, not evidence of better navigation.",
+  "three_step_example": {
+    "rewards": [
+      0,
+      0,
+      1
+    ],
+    "conditional_continuation": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "cumulative_survival": [
+      1,
+      0.5,
+      0.25,
+      0.125
+    ],
+    "gamma": 1,
+    "lambda": 1,
+    "actor_expected_reward": 0.25,
+    "legacy_target": 0.125,
+    "corrected_target": 0.25
+  },
+  "sixteen_step_example": {
+    "description": "Hypothetical 1% stopping probability per step; unit terminal value.",
+    "legacy_tail_coefficient": 0.25490976069630933,
+    "correct_tail_coefficient": 0.8514577710948755
+  },
+  "variants": [
+    "legacy",
+    "conditional",
+    "weighted",
+    "conditional_weighted"
+  ]
+}

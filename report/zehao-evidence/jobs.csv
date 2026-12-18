@@ -1,0 +1,10 @@
+stage,slurm_job,source_branch,source_commit
+horizon,24280906,zehao-mpc-horizon,79be52a
+blocked,24405982,zehao-blocked-path,0b2faf4
+fallback,24412014,zehao-blocked-path,a5f9fe6
+adapt,24412845,zehao-gru-adaptation,cd09652
+impact,24417683,zehao-impact-replay,afb5207
+head,24418300,zehao-collision-head,ea8e0f5
+timeouts,24473043,zehao-collision-head,a3bd237
+rejections,24477085,zehao-collision-head,b13e5e3
+h5,24482067,zehao-blocked-h5,1d93b62

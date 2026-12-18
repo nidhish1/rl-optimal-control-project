@@ -1,0 +1,118 @@
+............                                                             [100%]
+=============================== warnings summary ===============================
+tests/test_quantization.py::QuantizationTests::test_calibration_never_accepts_invalid_observations
+tests/test_quantization.py::QuantizationTests::test_rejects_corrupted_checkpoint_normalization
+tests/test_quantization.py::QuantizationTests::test_static_executes_quantized_activations_and_reloads_exactly
+  /mnt/data/work/finish/dreamnav_finish/quantization.py:199: DeprecationWarning: torch.ao.quantization is deprecated and will be removed in 2.10. 
+  For migrations of users: 
+  1. Eager mode quantization (torch.ao.quantization.quantize, torch.ao.quantization.quantize_dynamic), please migrate to use torchao eager mode quantize_ API instead 
+  2. FX graph mode quantization (torch.ao.quantization.quantize_fx.prepare_fx,torch.ao.quantization.quantize_fx.convert_fx, please migrate to use torchao pt2e quantization API instead (prepare_pt2e, convert_pt2e) 
+  3. pt2e quantization has been migrated to torchao (https://github.com/pytorch/ao/tree/main/torchao/quantization/pt2e) 
+  see https://github.com/pytorch/ao/issues/2259 for more details
+    return torch.ao.quantization.prepare(actor, inplace=True)
+
+tests/test_quantization.py::QuantizationTests::test_calibration_never_accepts_invalid_observations
+tests/test_quantization.py::QuantizationTests::test_rejects_corrupted_checkpoint_normalization
+tests/test_quantization.py::QuantizationTests::test_static_executes_quantized_activations_and_reloads_exactly
+  /opt/pyvenv/lib/python3.13/site-packages/torch/ao/quantization/observer.py:1039: UserWarning: Please use quant_min and quant_max to specify the range for observers.                     reduce_range will be deprecated in a future release of PyTorch.
+    super().__init__(
+
+tests/test_quantization.py::QuantizationTests::test_fake_and_dynamic_modules_cannot_masquerade_as_static
+tests/test_quantization.py::QuantizationTests::test_qat_recovery_rejects_changed_source
+tests/test_quantization.py::QuantizationTests::test_qat_recovery_rejects_changed_source
+tests/test_quantization.py::QuantizationTests::test_qat_recovery_restores_optimizer_observers_and_rng
+tests/test_quantization.py::QuantizationTests::test_qat_recovery_restores_optimizer_observers_and_rng
+tests/test_quantization.py::QuantizationTests::test_qat_recovery_restores_optimizer_observers_and_rng
+tests/test_quantization.py::QuantizationTests::test_qat_student_still_trains_when_teacher_is_already_frozen
+  /mnt/data/work/finish/dreamnav_finish/quantization.py:197: DeprecationWarning: torch.ao.quantization is deprecated and will be removed in 2.10. 
+  For migrations of users: 
+  1. Eager mode quantization (torch.ao.quantization.quantize, torch.ao.quantization.quantize_dynamic), please migrate to use torchao eager mode quantize_ API instead 
+  2. FX graph mode quantization (torch.ao.quantization.quantize_fx.prepare_fx,torch.ao.quantization.quantize_fx.convert_fx, please migrate to use torchao pt2e quantization API instead (prepare_pt2e, convert_pt2e) 
+  3. pt2e quantization has been migrated to torchao (https://github.com/pytorch/ao/tree/main/torchao/quantization/pt2e) 
+  see https://github.com/pytorch/ao/issues/2259 for more details
+    return torch.ao.quantization.prepare_qat(actor, inplace=True)
+
+tests/test_quantization.py::QuantizationTests::test_fake_and_dynamic_modules_cannot_masquerade_as_static
+tests/test_quantization.py::QuantizationTests::test_qat_recovery_rejects_changed_source
+tests/test_quantization.py::QuantizationTests::test_qat_recovery_rejects_changed_source
+tests/test_quantization.py::QuantizationTests::test_qat_recovery_restores_optimizer_observers_and_rng
+tests/test_quantization.py::QuantizationTests::test_qat_student_still_trains_when_teacher_is_already_frozen
+  /opt/pyvenv/lib/python3.13/site-packages/torch/ao/quantization/observer.py:534: UserWarning: Please use quant_min and quant_max to specify the range for observers.                     reduce_range will be deprecated in a future release of PyTorch.
+    super().__init__(
+
+tests/test_quantization.py::QuantizationTests::test_fake_and_dynamic_modules_cannot_masquerade_as_static
+tests/test_quantization.py::QuantizationTests::test_qat_recovery_rejects_changed_source
+tests/test_quantization.py::QuantizationTests::test_qat_recovery_rejects_changed_source
+tests/test_quantization.py::QuantizationTests::test_qat_recovery_restores_optimizer_observers_and_rng
+tests/test_quantization.py::QuantizationTests::test_qat_recovery_restores_optimizer_observers_and_rng
+tests/test_quantization.py::QuantizationTests::test_qat_recovery_restores_optimizer_observers_and_rng
+tests/test_quantization.py::QuantizationTests::test_qat_student_still_trains_when_teacher_is_already_frozen
+  /opt/pyvenv/lib/python3.13/site-packages/torch/ao/quantization/quantize.py:600: DeprecationWarning: torch.ao.quantization is deprecated and will be removed in 2.10. 
+  For migrations of users: 
+  1. Eager mode quantization (torch.ao.quantization.quantize, torch.ao.quantization.quantize_dynamic), please migrate to use torchao eager mode quantize_ API instead 
+  2. FX graph mode quantization (torch.ao.quantization.quantize_fx.prepare_fx,torch.ao.quantization.quantize_fx.convert_fx, please migrate to use torchao pt2e quantization API instead (prepare_pt2e, convert_pt2e) 
+  3. pt2e quantization has been migrated to torchao (https://github.com/pytorch/ao/tree/main/torchao/quantization/pt2e) 
+  see https://github.com/pytorch/ao/issues/2259 for more details
+    convert(model, mapping=mapping, inplace=True, remove_qconfig=False)
+
+tests/test_quantization.py::QuantizationTests::test_fake_and_dynamic_modules_cannot_masquerade_as_static
+tests/test_quantization.py::QuantizationTests::test_qat_recovery_rejects_changed_source
+tests/test_quantization.py::QuantizationTests::test_qat_recovery_rejects_changed_source
+tests/test_quantization.py::QuantizationTests::test_qat_recovery_restores_optimizer_observers_and_rng
+tests/test_quantization.py::QuantizationTests::test_qat_recovery_restores_optimizer_observers_and_rng
+tests/test_quantization.py::QuantizationTests::test_qat_recovery_restores_optimizer_observers_and_rng
+tests/test_quantization.py::QuantizationTests::test_qat_student_still_trains_when_teacher_is_already_frozen
+  /opt/pyvenv/lib/python3.13/site-packages/torch/ao/quantization/quantize.py:601: DeprecationWarning: torch.ao.quantization is deprecated and will be removed in 2.10. 
+  For migrations of users: 
+  1. Eager mode quantization (torch.ao.quantization.quantize, torch.ao.quantization.quantize_dynamic), please migrate to use torchao eager mode quantize_ API instead 
+  2. FX graph mode quantization (torch.ao.quantization.quantize_fx.prepare_fx,torch.ao.quantization.quantize_fx.convert_fx, please migrate to use torchao pt2e quantization API instead (prepare_pt2e, convert_pt2e) 
+  3. pt2e quantization has been migrated to torchao (https://github.com/pytorch/ao/tree/main/torchao/quantization/pt2e) 
+  see https://github.com/pytorch/ao/issues/2259 for more details
+    prepare(model, observer_non_leaf_module_list=set(mapping.values()), inplace=True)
+
+tests/test_quantization.py::QuantizationTests::test_fake_and_dynamic_modules_cannot_masquerade_as_static
+  /mnt/data/work/finish/tests/test_quantization.py:82: DeprecationWarning: torch.ao.quantization is deprecated and will be removed in 2.10. 
+  For migrations of users: 
+  1. Eager mode quantization (torch.ao.quantization.quantize, torch.ao.quantization.quantize_dynamic), please migrate to use torchao eager mode quantize_ API instead 
+  2. FX graph mode quantization (torch.ao.quantization.quantize_fx.prepare_fx,torch.ao.quantization.quantize_fx.convert_fx, please migrate to use torchao pt2e quantization API instead (prepare_pt2e, convert_pt2e) 
+  3. pt2e quantization has been migrated to torchao (https://github.com/pytorch/ao/tree/main/torchao/quantization/pt2e) 
+  see https://github.com/pytorch/ao/issues/2259 for more details
+    prepared.blocks[0].linear = torch.ao.quantization.quantize_dynamic(
+
+tests/test_quantization.py::QuantizationTests::test_fake_and_dynamic_modules_cannot_masquerade_as_static
+  /opt/pyvenv/lib/python3.13/site-packages/torch/ao/quantization/quantize.py:570: DeprecationWarning: torch.ao.quantization is deprecated and will be removed in 2.10. 
+  For migrations of users: 
+  1. Eager mode quantization (torch.ao.quantization.quantize, torch.ao.quantization.quantize_dynamic), please migrate to use torchao eager mode quantize_ API instead 
+  2. FX graph mode quantization (torch.ao.quantization.quantize_fx.prepare_fx,torch.ao.quantization.quantize_fx.convert_fx, please migrate to use torchao pt2e quantization API instead (prepare_pt2e, convert_pt2e) 
+  3. pt2e quantization has been migrated to torchao (https://github.com/pytorch/ao/tree/main/torchao/quantization/pt2e) 
+  see https://github.com/pytorch/ao/issues/2259 for more details
+    convert(model, mapping, inplace=True)
+
+tests/test_quantization.py::QuantizationTests::test_qat_recovery_rejects_changed_source
+tests/test_quantization.py::QuantizationTests::test_qat_recovery_restores_optimizer_observers_and_rng
+tests/test_quantization.py::QuantizationTests::test_qat_recovery_restores_optimizer_observers_and_rng
+tests/test_quantization.py::QuantizationTests::test_qat_student_still_trains_when_teacher_is_already_frozen
+  /mnt/data/work/finish/dreamnav_finish/quantization.py:381: DeprecationWarning: torch.ao.quantization is deprecated and will be removed in 2.10. 
+  For migrations of users: 
+  1. Eager mode quantization (torch.ao.quantization.quantize, torch.ao.quantization.quantize_dynamic), please migrate to use torchao eager mode quantize_ API instead 
+  2. FX graph mode quantization (torch.ao.quantization.quantize_fx.prepare_fx,torch.ao.quantization.quantize_fx.convert_fx, please migrate to use torchao pt2e quantization API instead (prepare_pt2e, convert_pt2e) 
+  3. pt2e quantization has been migrated to torchao (https://github.com/pytorch/ao/tree/main/torchao/quantization/pt2e) 
+  see https://github.com/pytorch/ao/issues/2259 for more details
+    converted = torch.ao.quantization.convert(student, inplace=False).eval()
+
+tests/test_quantization.py::QuantizationTests::test_rejects_corrupted_checkpoint_normalization
+tests/test_quantization.py::QuantizationTests::test_static_executes_quantized_activations_and_reloads_exactly
+  /mnt/data/work/finish/tests/test_quantization.py:57: DeprecationWarning: torch.ao.quantization is deprecated and will be removed in 2.10. 
+  For migrations of users: 
+  1. Eager mode quantization (torch.ao.quantization.quantize, torch.ao.quantization.quantize_dynamic), please migrate to use torchao eager mode quantize_ API instead 
+  2. FX graph mode quantization (torch.ao.quantization.quantize_fx.prepare_fx,torch.ao.quantization.quantize_fx.convert_fx, please migrate to use torchao pt2e quantization API instead (prepare_pt2e, convert_pt2e) 
+  3. pt2e quantization has been migrated to torchao (https://github.com/pytorch/ao/tree/main/torchao/quantization/pt2e) 
+  see https://github.com/pytorch/ao/issues/2259 for more details
+    return torch.ao.quantization.convert(prepared, inplace=False).eval()
+
+tests/test_quantization.py::QuantizationTests::test_rejects_corrupted_checkpoint_normalization
+  /opt/pyvenv/lib/python3.13/site-packages/torch/_utils.py:466: UserWarning: TypedStorage is deprecated. It will be removed in the future and UntypedStorage will be the only storage class. This should only matter to you if you are using storages directly.  To access UntypedStorage directly, use tensor.untyped_storage() instead of tensor.storage()
+    device=storage.device,
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+12 passed, 41 warnings in 2.85s

@@ -1,0 +1,95 @@
+{
+  "targeted_tests": {
+    "passed": 61,
+    "failed": 0,
+    "skipped": 0,
+    "log": "verification.log",
+    "scope": [
+      "new continuation mathematics",
+      "new matched trainer and deterministic resume",
+      "new evaluation and selection",
+      "existing BPTT training",
+      "existing dream reward"
+    ]
+  },
+  "calculation": {
+    "status": "passed",
+    "meaning": "Arithmetic verification, not evidence of better navigation.",
+    "three_step_example": {
+      "rewards": [
+        0,
+        0,
+        1
+      ],
+      "conditional_continuation": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "cumulative_survival": [
+        1,
+        0.5,
+        0.25,
+        0.125
+      ],
+      "gamma": 1,
+      "lambda": 1,
+      "actor_expected_reward": 0.25,
+      "legacy_target": 0.125,
+      "corrected_target": 0.25
+    },
+    "sixteen_step_example": {
+      "description": "Hypothetical 1% stopping probability per step; unit terminal value.",
+      "legacy_tail_coefficient": 0.25490976069630933,
+      "correct_tail_coefficient": 0.8514577710948755
+    },
+    "variants": [
+      "legacy",
+      "conditional",
+      "weighted",
+      "conditional_weighted"
+    ]
+  },
+  "integration": {
+    "training_episodes": 32,
+    "logged_transitions": 3151,
+    "seeds": [
+      0
+    ],
+    "variants": [
+      "legacy",
+      "conditional",
+      "weighted",
+      "conditional_weighted"
+    ],
+    "actor_updates_per_variant": 100,
+    "batch_size": 32,
+    "horizon": 16,
+    "imagined_transitions_per_variant": 51200,
+    "development_courses": [
+      1430000,
+      1430001
+    ],
+    "confirmation_plumbing_courses": [
+      1430010,
+      1430011
+    ],
+    "complete": true,
+    "all_final_policies_successes_on_development": 0,
+    "no_scientific_performance_claim": true
+  },
+  "full_scientific_study": {
+    "executed": false,
+    "planned_updates": 18000,
+    "planned_seeds": [
+      0,
+      1,
+      2
+    ],
+    "planned_development_count": 50,
+    "planned_final_count": 150,
+    "final_range_used": false
+  },
+  "original_source_files_changed": 0,
+  "external_jobs_submitted": 0
+}

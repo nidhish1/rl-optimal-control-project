@@ -1,0 +1,3 @@
+pybullet build time: Dec  9 2026 11:56:02
+Preparing recorded flights and map routes on the CPU. No GPU is allocated for this stage.
+TRAINING_DATA_READY: 250210 recorded transitions; 227515 eligible starting states. Saved /workspace/scratch/9884a9923021/work/DreamNav_BPTT_Contribution/workflow/cache/start_windows.pt.

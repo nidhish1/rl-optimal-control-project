@@ -1,0 +1,10 @@
+/workspace/scratch/9884a9923021/runtime_deps/gymnasium/spaces/box.py:297: UserWarning: [33mWARN: Box low's precision lowered by casting to float32, current low.dtype=float64[0m
+  gym.logger.warn(
+/workspace/scratch/9884a9923021/runtime_deps/gymnasium/spaces/box.py:364: UserWarning: [33mWARN: Box high's precision lowered by casting to float32, current high.dtype=float64[0m
+  gym.logger.warn(
+{"controller": "policy+subgoal", "layout_id": 1430010, "success": false, "collision": true, "timeout": false, "waypoints_reached": 0, "path_length_m": 9.580289174926943, "duration_s": 13.1, "return": -34.71058278347007, "latency_mean_ms": 0.35356571755052846, "latency_p95_ms": 0.6490485000085755, "deadline_miss_fraction": 0.0, "fallbacks": 0, "fallbacks_no_valid": 0, "fallbacks_risk": 0, "fallbacks_non_finite": 0, "training_transitions": 51200, "rule_hovers": 0, "vetoed_steps": 0}
+{"controller": "policy+subgoal", "layout_id": 1430011, "success": false, "collision": true, "timeout": false, "waypoints_reached": 0, "path_length_m": 7.0943586307768065, "duration_s": 10.2, "return": -27.828635063039556, "latency_mean_ms": 0.3652824019359197, "latency_p95_ms": 0.5020188498747302, "deadline_miss_fraction": 0.0, "fallbacks": 0, "fallbacks_no_valid": 0, "fallbacks_risk": 0, "fallbacks_non_finite": 0, "training_transitions": 51200, "rule_hovers": 0, "vetoed_steps": 0}
+/workspace/scratch/9884a9923021/runtime_deps/gymnasium/spaces/box.py:297: UserWarning: [33mWARN: Box low's precision lowered by casting to float32, current low.dtype=float64[0m
+  gym.logger.warn(
+/workspace/scratch/9884a9923021/runtime_deps/gymnasium/spaces/box.py:364: UserWarning: [33mWARN: Box high's precision lowered by casting to float32, current high.dtype=float64[0m
+  gym.logger.warn(

@@ -1,0 +1,12 @@
+{
+  "schema_version": 3,
+  "split": "train",
+  "env_config": {
+    "scenario": "challenge"
+  },
+  "episodes": 32,
+  "transitions": 3151,
+  "collision_episodes": 21,
+  "complete": true,
+  "note": "Deterministic 16 evenly spaced episodes per challenge training source; integration only, not full study data."
+}

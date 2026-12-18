@@ -1,0 +1,52 @@
+CPU CHECK: verify environment, checkpoint, recorded data, calculation, and a three-step simulated flight.
+Imported torch: 2.14.0+cpu
+Imported numpy: 2.5.5
+Imported scipy: 1.18.1
+Imported gymnasium: 1.4.0
+Imported stable_baselines3: 2.9.2
+pybullet build time: Dec  9 2026 11:56:02
+Imported pybullet: import succeeded
+Imported gym_pybullet_drones: import succeeded
+/workspace/scratch/9884a9923021/work/DreamNav_BPTT_Contribution/.venv/lib/python3.12/site-packages/gymnasium/spaces/box.py:297: UserWarning: [33mWARN: Box low's precision lowered by casting to float32, current low.dtype=float64[0m
+  gym.logger.warn(
+/workspace/scratch/9884a9923021/work/DreamNav_BPTT_Contribution/.venv/lib/python3.12/site-packages/gymnasium/spaces/box.py:364: UserWarning: [33mWARN: Box high's precision lowered by casting to float32, current high.dtype=float64[0m
+  gym.logger.warn(
+{
+  "status": "passed",
+  "meaning": "Arithmetic verification, not evidence of better navigation.",
+  "three_step_example": {
+    "rewards": [
+      0,
+      0,
+      1
+    ],
+    "conditional_continuation": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "cumulative_survival": [
+      1,
+      0.5,
+      0.25,
+      0.125
+    ],
+    "gamma": 1,
+    "lambda": 1,
+    "actor_expected_reward": 0.25,
+    "legacy_target": 0.125,
+    "corrected_target": 0.25
+  },
+  "sixteen_step_example": {
+    "description": "Hypothetical 1% stopping probability per step; unit terminal value.",
+    "legacy_tail_coefficient": 0.25490976069630933,
+    "correct_tail_coefficient": 0.8514577710948755
+  },
+  "variants": [
+    "legacy",
+    "conditional",
+    "weighted",
+    "conditional_weighted"
+  ]
+}
+CPU CHECK PASSED. The environment, data, prediction checkpoint, corrected calculation and simulator all executed.

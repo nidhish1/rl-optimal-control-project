@@ -1,0 +1,2320 @@
+{
+  "source_checkpoint": "runs/world-v2-matrix/mixed+mpc-lead5/seed0/world-cal.pt",
+  "source_sha256": "47598535a89ccd91f2519a1cb62373a9aee2d7548aa2fca6b9b47dbbd235e2d1",
+  "runtime": {
+    "torch": "2.15.0+cpu",
+    "python": "3.12.16",
+    "machine": "x86_64",
+    "processor": "",
+    "threads": 1,
+    "engine": "x86",
+    "cpu_model": "AMD EPYC 9V74 80-Core Processor",
+    "timing_note": "Model-step timings rerun after the PyBullet build finished, before paired navigation runs; one PyTorch CPU thread."
+  },
+  "quantized_modules": {
+    "encoder.0": "Linear",
+    "encoder.2": "Linear",
+    "gru": "GRU",
+    "delta": "Linear",
+    "collision": "Linear",
+    "lead": "Linear"
+  },
+  "float_parameter_count": 95982,
+  "file_sizes": {
+    "source_checkpoint_bytes": 422303,
+    "fp32_export_bytes": 422325,
+    "int8_export_bytes": 137973,
+    "fp32_to_int8_size_ratio": 3.060924963579831,
+    "size_reduction_percent": 67.33013674302966
+  },
+  "prediction_comparison": {
+    "episodes": 321,
+    "transitions": 30206,
+    "valid_lidar_rays": 966592,
+    "collision_transitions": 229,
+    "fp32_lidar_rmse_m": 0.3411764527497566,
+    "int8_lidar_rmse_m": 0.34154244943936773,
+    "fp32_int8_lidar_prediction_rmse_m": 0.016101485519924526,
+    "fp32_velocity_rmse_m_s": 0.036480142422667644,
+    "int8_velocity_rmse_m_s": 0.03710873698685565,
+    "fp32_collision_brier": 0.004051793137199007,
+    "int8_collision_brier": 0.004045493964021477,
+    "collision_probability_absolute_change_mean": 0.0004951555585507623,
+    "collision_probability_absolute_change_p95": 0.0010618185624480247,
+    "collision_probability_absolute_change_max": 0.1169588565826416,
+    "episode_files": [
+      {
+        "path": "data/val-challenge-v2/val/episode-000000.npz",
+        "sha256": "43251d8ff8dc2b3fdcea01b84431bf4e12f6ac0068f2dbee5e5a7a805425d2ef",
+        "layout_id": 1310000,
+        "split": "val",
+        "transitions": 20
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000001.npz",
+        "sha256": "6736b128a4e1e6cee4db5940f439f609e19841ebb7d3e413c854ad2d16a65e70",
+        "layout_id": 1310001,
+        "split": "val",
+        "transitions": 154
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000002.npz",
+        "sha256": "b3600f9982cb04d2154af7cbbc7ff0a51d241a64b5a7eb59d72bfb162ed9fb16",
+        "layout_id": 1310002,
+        "split": "val",
+        "transitions": 380
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000003.npz",
+        "sha256": "d1fc0aad590947a26bc51487af2a7178d07dd325c86454da3f78b2f564ff3b3c",
+        "layout_id": 1310003,
+        "split": "val",
+        "transitions": 184
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000004.npz",
+        "sha256": "dd127d886fc5047c4bc24a90548c321dbcfcba149e7ff19c89fe5730987467d1",
+        "layout_id": 1310004,
+        "split": "val",
+        "transitions": 169
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000005.npz",
+        "sha256": "cf3657b17fdeeeea1f4b41d63c5fa8fc2a10ed94efaabb051d5b399447ebb165",
+        "layout_id": 1310005,
+        "split": "val",
+        "transitions": 16
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000006.npz",
+        "sha256": "fd6785c579a82bf3e420e7bfc69aba816170c74666387c5ae3b6123237960e1c",
+        "layout_id": 1310006,
+        "split": "val",
+        "transitions": 112
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000007.npz",
+        "sha256": "ef189970536b4884434d6f692a9bcb726eeca4917d5bcf49eca3699aaefe7e43",
+        "layout_id": 1310007,
+        "split": "val",
+        "transitions": 173
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000008.npz",
+        "sha256": "49d22d74e97751faa93bcb83eceb982682500089d2eed287e2e8bdec2f3c6705",
+        "layout_id": 1310008,
+        "split": "val",
+        "transitions": 159
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000009.npz",
+        "sha256": "9971aa9357e90de038591fa0448ac5e660715344d35010139b78df6902a0013b",
+        "layout_id": 1310009,
+        "split": "val",
+        "transitions": 17
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000010.npz",
+        "sha256": "ebeb32e4555950b30082a5c0922c611d6fe8483fc4ac8d5196039c95859ebc61",
+        "layout_id": 1310010,
+        "split": "val",
+        "transitions": 72
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000011.npz",
+        "sha256": "a234abcaa16259cde82a6027879e70075e77b348bea1b152d87e8e6417723c48",
+        "layout_id": 1310011,
+        "split": "val",
+        "transitions": 9
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000012.npz",
+        "sha256": "625079b3e6e7834b2ec86b50e882fab05699b1ab11678e983d6b09694b627261",
+        "layout_id": 1310012,
+        "split": "val",
+        "transitions": 168
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000013.npz",
+        "sha256": "2e3896b4c02d558a7178be548808bc79b0acd1ad5fe1c45cd60565c31706bc3b",
+        "layout_id": 1310013,
+        "split": "val",
+        "transitions": 8
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000014.npz",
+        "sha256": "c2c2d0fa6023adc50e9ee9c8c7348eadea3e2163e65c9e66f9b797df99ae3744",
+        "layout_id": 1310014,
+        "split": "val",
+        "transitions": 148
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000015.npz",
+        "sha256": "af6e643b10b4086a473ab07891b56258db29ce94091616d2020398dcecd6b13e",
+        "layout_id": 1310015,
+        "split": "val",
+        "transitions": 180
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000016.npz",
+        "sha256": "468232999a8fb300914c812915763e2d6093916f38ce11e3066ddab932d5989c",
+        "layout_id": 1310016,
+        "split": "val",
+        "transitions": 17
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000017.npz",
+        "sha256": "1e3db4659b9635b75042e0a5ca4fb0091c6ceb667e289ccfabbaa98cbc7ceb01",
+        "layout_id": 1310017,
+        "split": "val",
+        "transitions": 29
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000018.npz",
+        "sha256": "cb5ea61a36b5eb006fc7e4c36fac9a3565b518d9797413fa01525d0873147e6d",
+        "layout_id": 1310018,
+        "split": "val",
+        "transitions": 173
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000019.npz",
+        "sha256": "091d36ca4d125947e5408c08a4953be9f6e71188b498023038f064841096319d",
+        "layout_id": 1310019,
+        "split": "val",
+        "transitions": 223
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000020.npz",
+        "sha256": "e11e503a36d4bd37b1f518011f5a20aa21eebd05622ddec7c268c34791c736b7",
+        "layout_id": 1310020,
+        "split": "val",
+        "transitions": 49
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000021.npz",
+        "sha256": "24e191dfffe76016d3dc0b6d6ce8eb2188440c7d24f2d8fe13c0eab6512a2571",
+        "layout_id": 1310021,
+        "split": "val",
+        "transitions": 98
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000022.npz",
+        "sha256": "1e501b98d676afd435bfba37b5ba7cd6034463962f37b959aeff38a47e9c1fd5",
+        "layout_id": 1310022,
+        "split": "val",
+        "transitions": 165
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000023.npz",
+        "sha256": "d46c85af6bc29fab0e7c2e06ecb6766c197e51b24f1d073de8028e59a6b8c896",
+        "layout_id": 1310023,
+        "split": "val",
+        "transitions": 79
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000024.npz",
+        "sha256": "818d49e00755b9b673b0321c00eee97d5dff03767e679c388de5d36fc74be5b5",
+        "layout_id": 1310024,
+        "split": "val",
+        "transitions": 174
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000025.npz",
+        "sha256": "0230b397eb97052ef3e3204b860fb71169b1af296620d8c348cc4ed599585b92",
+        "layout_id": 1310025,
+        "split": "val",
+        "transitions": 194
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000026.npz",
+        "sha256": "2a5f1f3ea723b6b7cb3877a05ee4a9f925abb3f066ddc0d8043fdd8da1d0bbbc",
+        "layout_id": 1310026,
+        "split": "val",
+        "transitions": 161
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000027.npz",
+        "sha256": "a17aa128bb10f24d63c6127243ac59d165e0157a819016904eaced6c11e01756",
+        "layout_id": 1310027,
+        "split": "val",
+        "transitions": 174
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000028.npz",
+        "sha256": "d28a79eebc735e53b36c43a44a00f72e58115286d1b0c6a8aca91a4de2243e48",
+        "layout_id": 1310028,
+        "split": "val",
+        "transitions": 15
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000029.npz",
+        "sha256": "1d0542b3570b7a821f85b1c59b67b3e3521b317998f5632850ea0c2c76500b56",
+        "layout_id": 1310029,
+        "split": "val",
+        "transitions": 175
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000030.npz",
+        "sha256": "6b5e78a5f2b371279dd6859fb5d17f6a2bdc9e924998341ee950e0cd765004ec",
+        "layout_id": 1310030,
+        "split": "val",
+        "transitions": 152
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000031.npz",
+        "sha256": "8370dda6bcc01ee026e61a0bbda841fa343231818b7e3f741c4c50aa228df5ff",
+        "layout_id": 1310031,
+        "split": "val",
+        "transitions": 228
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000032.npz",
+        "sha256": "94aef6847dad4d13ed71985adc2add27fe1731cce84790ee2c8b2bdc1cd838cc",
+        "layout_id": 1310032,
+        "split": "val",
+        "transitions": 166
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000033.npz",
+        "sha256": "2fe29e56ce515f270f6a7ddbbaaf7a759c6074bc75a9b6e5d328a9fcc2b16d15",
+        "layout_id": 1310033,
+        "split": "val",
+        "transitions": 12
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000034.npz",
+        "sha256": "c3fefa11a2c249bdacd22c607df4cbbfc6326d2a22bd5521d3efee2394210a91",
+        "layout_id": 1310034,
+        "split": "val",
+        "transitions": 268
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000035.npz",
+        "sha256": "39305d69653b322d97f23d926d828f705f33f4c5f0184d5412afa723d6beb68f",
+        "layout_id": 1310035,
+        "split": "val",
+        "transitions": 233
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000036.npz",
+        "sha256": "ee7128e53ef61ead1e085bb80dc5a61375e3a6678d30d6c9bdb61efdd7219780",
+        "layout_id": 1310036,
+        "split": "val",
+        "transitions": 50
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000037.npz",
+        "sha256": "dded1633a66864f23d1b5f5cc16eb64515e5040aac0409a84d3f2e1b7d5a9bf6",
+        "layout_id": 1310037,
+        "split": "val",
+        "transitions": 71
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000038.npz",
+        "sha256": "fedcc0882212468cd05e57623196c13a8928833c978851d0ca891f107fe0c3ad",
+        "layout_id": 1310038,
+        "split": "val",
+        "transitions": 223
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000039.npz",
+        "sha256": "b7fb83430527884253c87a5bc9d6b7ae6ed967a9636757d9a6848e27c3736e7b",
+        "layout_id": 1310039,
+        "split": "val",
+        "transitions": 41
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000040.npz",
+        "sha256": "d7161753b217a2c5f546852adc4d7fb8b80f70ff0d1e1d56a415e42b3ace274a",
+        "layout_id": 1310040,
+        "split": "val",
+        "transitions": 183
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000041.npz",
+        "sha256": "98e1db243507f855c2f7c52751ce8ecbe621fee319eab3f09e0616ee092d021e",
+        "layout_id": 1310041,
+        "split": "val",
+        "transitions": 210
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000042.npz",
+        "sha256": "523f4371149c14dc94fb98901f68e22d4aa0914f288a07dbb58c1a8abd0bc175",
+        "layout_id": 1310042,
+        "split": "val",
+        "transitions": 304
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000043.npz",
+        "sha256": "d4fbc20fefe53e5d92a46c1cda3d255101e633d34b2bc96ce886874d28d82558",
+        "layout_id": 1310043,
+        "split": "val",
+        "transitions": 140
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000044.npz",
+        "sha256": "4db6cbd1edf849ee6998ac8e2687bf9505290c9b8cb31e34537be735436d0242",
+        "layout_id": 1310044,
+        "split": "val",
+        "transitions": 66
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000045.npz",
+        "sha256": "53cf0916aeca8351019f3d45c10abd72e319c7c62c824e7619c69cf8784b3ad6",
+        "layout_id": 1310045,
+        "split": "val",
+        "transitions": 158
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000046.npz",
+        "sha256": "c6c319d1716911878cc180456e7ba7ff70bf7fa5bb333526847959fa51e2962b",
+        "layout_id": 1310046,
+        "split": "val",
+        "transitions": 151
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000047.npz",
+        "sha256": "86328269c3f6dac55858751d4d949bd46875fe287ce972cd16ed53df695e082f",
+        "layout_id": 1310047,
+        "split": "val",
+        "transitions": 196
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000048.npz",
+        "sha256": "e6aab6e31d52871717431b7d2abacb2445249467126a86381b7622effa3d511b",
+        "layout_id": 1310048,
+        "split": "val",
+        "transitions": 11
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000049.npz",
+        "sha256": "c57d219a7b281b07a0cd2841183ca86bca2f6d0c9dc46ec05bd006adaeba0c28",
+        "layout_id": 1310049,
+        "split": "val",
+        "transitions": 9
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000050.npz",
+        "sha256": "e3b0a1e12c75e4d72179670738bae739bc2aafa4f8c808250fd2fd48de1e8151",
+        "layout_id": 1310050,
+        "split": "val",
+        "transitions": 32
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000051.npz",
+        "sha256": "1cb8e6417c97edf08deb0266cca2fbe38c1462252296f528e97f89c53ec55d3d",
+        "layout_id": 1310051,
+        "split": "val",
+        "transitions": 171
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000052.npz",
+        "sha256": "25ec3ccbb89873dfbd06c68185000ba96a4503d3cc6b39130d4ec7e6a0b0a7b4",
+        "layout_id": 1310052,
+        "split": "val",
+        "transitions": 33
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000053.npz",
+        "sha256": "4730d2a60baa02ec6ac770b6aba852d092b4016ea598beed1da37c866b24a070",
+        "layout_id": 1310053,
+        "split": "val",
+        "transitions": 24
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000054.npz",
+        "sha256": "4e135adb8baa42523e06399f51dc0d909dc6d8c68c19de40f39e4a8d6d986201",
+        "layout_id": 1310054,
+        "split": "val",
+        "transitions": 77
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000055.npz",
+        "sha256": "85cb9ddab305d0d9d78576fa646b7d5fe7b51b128ca4aa60ebf33c3dd66a3e21",
+        "layout_id": 1310055,
+        "split": "val",
+        "transitions": 208
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000056.npz",
+        "sha256": "df4b1e8f9f9818f6a1c9a39f7fa94c57882d14516a0265cba986545e5b175424",
+        "layout_id": 1310056,
+        "split": "val",
+        "transitions": 145
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000057.npz",
+        "sha256": "cf11ce80044c8f0e3fca6d7d99decff0504e0fbf6aa7dc761b2f92b12968a48d",
+        "layout_id": 1310057,
+        "split": "val",
+        "transitions": 190
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000058.npz",
+        "sha256": "f55294349aae37e92f8e75931566a56491be8045d0406e93885e36f38962ff75",
+        "layout_id": 1310058,
+        "split": "val",
+        "transitions": 40
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000059.npz",
+        "sha256": "4b7cd2d535bb6c6bf78ee3e05347dab983b177ab82744a98f819d1ca44ef24a3",
+        "layout_id": 1310059,
+        "split": "val",
+        "transitions": 155
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000060.npz",
+        "sha256": "627f9c63d46dd3ea6fda6f786601502f03229e631625ba197e2df5e5584446da",
+        "layout_id": 1310060,
+        "split": "val",
+        "transitions": 70
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000061.npz",
+        "sha256": "0997fecb263ce04c4d41980ca06acc578b601cc9b7f0175c6b9541d2a50e40c8",
+        "layout_id": 1310061,
+        "split": "val",
+        "transitions": 30
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000062.npz",
+        "sha256": "9a49fcdd1fd945510f761e506ff0cfc1c4e4dd88f88024e3029fe857289ff277",
+        "layout_id": 1310062,
+        "split": "val",
+        "transitions": 217
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000063.npz",
+        "sha256": "eadfa52c2e1bc6067f4dfb631e000fe0303ef0cc76a28f050fc0dd4b84e5c84e",
+        "layout_id": 1310063,
+        "split": "val",
+        "transitions": 183
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000064.npz",
+        "sha256": "95a65a331c04caddfa1d6d784189a7bf8881c177ded93ccbd37084a35a4d1ac2",
+        "layout_id": 1310064,
+        "split": "val",
+        "transitions": 190
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000065.npz",
+        "sha256": "2f49713dd0d5c7c0c1305bc1d3994774828d44e727ab1faa592aa3613659c8c9",
+        "layout_id": 1310065,
+        "split": "val",
+        "transitions": 62
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000066.npz",
+        "sha256": "d58cef8062ae3e9efb433e5576335fc46b54daedff3536fdb7c1604829eaa8bd",
+        "layout_id": 1310066,
+        "split": "val",
+        "transitions": 166
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000067.npz",
+        "sha256": "371648e58057969b07b3c00fd6ff97dbdc94f8af7476f17de4c0fbaa4c221c9e",
+        "layout_id": 1310067,
+        "split": "val",
+        "transitions": 299
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000068.npz",
+        "sha256": "44720e15a57bf42f37f485d3f5621fed0ac2acf3e4288ac3f4115b9590b64238",
+        "layout_id": 1310068,
+        "split": "val",
+        "transitions": 138
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000069.npz",
+        "sha256": "b2fb5058779f85a1c727ae5de56b787043b892ba78f2493665f70e2a03a9de55",
+        "layout_id": 1310069,
+        "split": "val",
+        "transitions": 22
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000070.npz",
+        "sha256": "adaff1f7f9a785282402aec0b04c9b54f29ca464336002d411b7e898f371d954",
+        "layout_id": 1310070,
+        "split": "val",
+        "transitions": 182
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000071.npz",
+        "sha256": "6d4352ce2568b06c17ac483a472a7cfda45a619fc644b88a0d794c4d22fcf544",
+        "layout_id": 1310071,
+        "split": "val",
+        "transitions": 178
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000072.npz",
+        "sha256": "6b32eaf7c3f6157f17f6247b7a1bfe9ad2eca6a86d88fe4c92ed78d46a4c6b19",
+        "layout_id": 1310072,
+        "split": "val",
+        "transitions": 90
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000073.npz",
+        "sha256": "939f9f9c6542e7bbb1090e53d4479f4534ba1ee87cc51a0e215d961ff00a1001",
+        "layout_id": 1310073,
+        "split": "val",
+        "transitions": 319
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000074.npz",
+        "sha256": "130fe1048f0e95f5dd42be3d9f556f08db105589a490b0f8a5eeeabca8dc379c",
+        "layout_id": 1310074,
+        "split": "val",
+        "transitions": 232
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000075.npz",
+        "sha256": "ef461fd3afefbb58fa118d76c73905575b19bc0588eceb1a0937f980ce68b485",
+        "layout_id": 1310075,
+        "split": "val",
+        "transitions": 40
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000076.npz",
+        "sha256": "e1ce4102ab861d0d9ebffb7ca01e028ff6e70b77790a818e9c360497fb73dc75",
+        "layout_id": 1310076,
+        "split": "val",
+        "transitions": 34
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000077.npz",
+        "sha256": "44d691fbea36e4adafffca8c6fa42292fcc8663a0377e4766cac835843e5c5ca",
+        "layout_id": 1310077,
+        "split": "val",
+        "transitions": 258
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000078.npz",
+        "sha256": "47a13ea66abdb7847e445d1f088d69e4ab5ed5532c03f4cfdd03f09e0778ed92",
+        "layout_id": 1310078,
+        "split": "val",
+        "transitions": 13
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000079.npz",
+        "sha256": "ddf6ee45516449ec7e2b2dc36d743401e6d302d844cb21bd7a5fcba258cbde3a",
+        "layout_id": 1310079,
+        "split": "val",
+        "transitions": 170
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000080.npz",
+        "sha256": "df28f8508b4c6b18e6644240a3f7a4147577ea4f8840800953ab75f5447f3a89",
+        "layout_id": 1310080,
+        "split": "val",
+        "transitions": 208
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000081.npz",
+        "sha256": "e968b5743c82cfcdb7426191825f1cd325b464535713dbfc5d04364d54763910",
+        "layout_id": 1310081,
+        "split": "val",
+        "transitions": 179
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000082.npz",
+        "sha256": "ae8d44f205f7ff49cc789dd5cdfd5537fae649a9faed9d8f06f2954a3389259c",
+        "layout_id": 1310082,
+        "split": "val",
+        "transitions": 171
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000083.npz",
+        "sha256": "d28ef4bed574f4e25d241dafd72f8bab53f85f794477afcda420e9946a3b2197",
+        "layout_id": 1310083,
+        "split": "val",
+        "transitions": 242
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000084.npz",
+        "sha256": "2a05738a5b80e78aa640fe3e464b8200a964fe2fc638e44f7904c531f9221640",
+        "layout_id": 1310084,
+        "split": "val",
+        "transitions": 173
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000085.npz",
+        "sha256": "8467bb15adfdb984041771896abe3dd231666f35b6d130183e211cacd7af31aa",
+        "layout_id": 1310085,
+        "split": "val",
+        "transitions": 37
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000086.npz",
+        "sha256": "420f4d4584200ddf7ad99e2691fc514cbd43f84788e24f1768b13e88e5280ee4",
+        "layout_id": 1310086,
+        "split": "val",
+        "transitions": 36
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000087.npz",
+        "sha256": "04c6ee22d6e139400ae6f14b679a91f67b35f03226da1116814359d058b86db3",
+        "layout_id": 1310087,
+        "split": "val",
+        "transitions": 40
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000088.npz",
+        "sha256": "d4e016e63d35d749619a700897a30a529ce9f91d811a2b299dcb3a0093922b51",
+        "layout_id": 1310088,
+        "split": "val",
+        "transitions": 146
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000089.npz",
+        "sha256": "666b8f0d19e11ab36152fbed8ed4ebf6ea4ae2fb96c18779991e2f3382cd34b9",
+        "layout_id": 1310089,
+        "split": "val",
+        "transitions": 170
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000090.npz",
+        "sha256": "b8d5f2be74a74042845008638aa34be6f63eada26a36151fbacb3011b5574a1c",
+        "layout_id": 1310090,
+        "split": "val",
+        "transitions": 175
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000091.npz",
+        "sha256": "5f745855df7125ae57b03255eae66662439a87d8c879666cb403a0a584a6078e",
+        "layout_id": 1310091,
+        "split": "val",
+        "transitions": 47
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000092.npz",
+        "sha256": "94de1a5ad61a9297e9454f2c2486190e6d9313774339da4cade8897734cc2505",
+        "layout_id": 1310092,
+        "split": "val",
+        "transitions": 166
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000093.npz",
+        "sha256": "cc48d33ba8536c65273878297c8552170a401a169efbb4c01f0fb386de6df850",
+        "layout_id": 1310093,
+        "split": "val",
+        "transitions": 56
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000094.npz",
+        "sha256": "2aa3e9df65a30a6b4f50af7d737e5e791bfacd5e7993fa34a97f3648c55940db",
+        "layout_id": 1310094,
+        "split": "val",
+        "transitions": 87
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000095.npz",
+        "sha256": "d01ddc99af35cde545433b895294df9ddf1a4adf7865845e8ae685d30070493a",
+        "layout_id": 1310095,
+        "split": "val",
+        "transitions": 237
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000096.npz",
+        "sha256": "8be3a43cc407dd61e3bfb840854c8d9ad91a43f9a33e00f8b2673bccc8b221a8",
+        "layout_id": 1310096,
+        "split": "val",
+        "transitions": 19
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000097.npz",
+        "sha256": "f8f04fe8ba6da6ea806ce941e9f45342522e7612c8b2794074ab046f775b8262",
+        "layout_id": 1310097,
+        "split": "val",
+        "transitions": 180
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000098.npz",
+        "sha256": "3f93edf4a33a5e897fe9ffe74a10fdfe87da541b9477f2ebff5c625c2561a0d8",
+        "layout_id": 1310098,
+        "split": "val",
+        "transitions": 12
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000099.npz",
+        "sha256": "7934f6ae86f39a2c4081eab5bfb6e08f6d25d3915a25fb66d912e33894784b20",
+        "layout_id": 1310099,
+        "split": "val",
+        "transitions": 124
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000100.npz",
+        "sha256": "f300e2670a4d898bce0b0b4537ddf49eacc40a34dba0fb2b1554ecf98bfc6064",
+        "layout_id": 1310100,
+        "split": "val",
+        "transitions": 185
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000101.npz",
+        "sha256": "e47c50ba4a940ed72f7824ea1c8bca183fcdcdb8cda7deb6aeea13eb2b849224",
+        "layout_id": 1310101,
+        "split": "val",
+        "transitions": 216
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000102.npz",
+        "sha256": "2ee3d86e1ce55e2ec2d370f905976d3c6de8fbe874cd2a9acc92ff21d6631acb",
+        "layout_id": 1310102,
+        "split": "val",
+        "transitions": 138
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000103.npz",
+        "sha256": "8846ede869c10c7e1199c4b5dedb1bdc4bcf777d46eaa2de8e38c5b91c40a570",
+        "layout_id": 1310103,
+        "split": "val",
+        "transitions": 184
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000104.npz",
+        "sha256": "30e93a9d4db6a186d67ecc601b4ffd885e703b0ea7698fa59bcd4ea04472c9ea",
+        "layout_id": 1310104,
+        "split": "val",
+        "transitions": 220
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000105.npz",
+        "sha256": "7c3e9a7fbdd81b25cea8ccfb6e1825af6465c59b763c62e26d8f86303599329c",
+        "layout_id": 1310105,
+        "split": "val",
+        "transitions": 228
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000106.npz",
+        "sha256": "20ea1169339601ddfec0bede7bb6230609cd198bf4c8cfefa4316a1b4fd2c63c",
+        "layout_id": 1310106,
+        "split": "val",
+        "transitions": 33
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000107.npz",
+        "sha256": "784f1568b2aea70893f5f72707c3d82231909888205b69dee3135e8bd49595e4",
+        "layout_id": 1310107,
+        "split": "val",
+        "transitions": 187
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000108.npz",
+        "sha256": "577199378561da936df5b568ef12936ed4779269af296bb87c773e636c9ce6c2",
+        "layout_id": 1310108,
+        "split": "val",
+        "transitions": 248
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000109.npz",
+        "sha256": "da4220e2d115181d1c04fa9f68a1704d1b4fb91c829e33c18cf5d96413d2b5f6",
+        "layout_id": 1310109,
+        "split": "val",
+        "transitions": 193
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000110.npz",
+        "sha256": "c1b0c03feb657be2d2a87805c698c922fcf968007a3eb39f02d22d3e8c4242b5",
+        "layout_id": 1310110,
+        "split": "val",
+        "transitions": 207
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000111.npz",
+        "sha256": "a10da740d5f28b5c7eddd4fa5a5d5fb568bf9ca6922b4d8fbdf10b1f97a91449",
+        "layout_id": 1310111,
+        "split": "val",
+        "transitions": 23
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000112.npz",
+        "sha256": "38abada9f618cccb135c47e6e17c4d5b109b4a1dd6afa38263670024e53b3cb1",
+        "layout_id": 1310112,
+        "split": "val",
+        "transitions": 223
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000113.npz",
+        "sha256": "36cbe16e6e3b4ac64a08aa27f8d115d37cfe5d03cbe36d170e83a66162aa1920",
+        "layout_id": 1310113,
+        "split": "val",
+        "transitions": 301
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000114.npz",
+        "sha256": "b2431d3b9007be6fcd04ff6afd3052bdc36e04cdc9abc5fccd767ae4d335576a",
+        "layout_id": 1310114,
+        "split": "val",
+        "transitions": 182
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000115.npz",
+        "sha256": "f3510337aba7c14b67ed858e33e22d9313c18f8bdf43e6d65bbba3d73f6ff1aa",
+        "layout_id": 1310115,
+        "split": "val",
+        "transitions": 10
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000116.npz",
+        "sha256": "3a23812ebca870ae4c2a9cd8fa87d9b5292f26d84e8e4778f484f22683f6a44b",
+        "layout_id": 1310116,
+        "split": "val",
+        "transitions": 168
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000117.npz",
+        "sha256": "9aa0ffc9ad1d30325184210cc5b183d09ccd3c405d800cd1a917387dbc4a95a4",
+        "layout_id": 1310117,
+        "split": "val",
+        "transitions": 129
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000118.npz",
+        "sha256": "81eb02c9cbcf292d894c6d2e3ff31ac4fae9e6da10a3c8b80043c59f9abb65ec",
+        "layout_id": 1310118,
+        "split": "val",
+        "transitions": 15
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000119.npz",
+        "sha256": "d9ee2a265d8a36a24ac435a767fa0718f449b834ac73054391188cf4d53af359",
+        "layout_id": 1310119,
+        "split": "val",
+        "transitions": 260
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000120.npz",
+        "sha256": "55b81f0e2b9b073444b9c2d9ce5a966c461c288eca3089e33c1db05ebddd0da2",
+        "layout_id": 1310120,
+        "split": "val",
+        "transitions": 217
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000121.npz",
+        "sha256": "a9d9ea5e898b48c9162f7793d7428a38409d85cc859c990fe2b3432a126bf820",
+        "layout_id": 1310121,
+        "split": "val",
+        "transitions": 147
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000122.npz",
+        "sha256": "fc049a2ef6fbb2855cb03bc98785ff4c1137036245dab7de84782616d791364b",
+        "layout_id": 1310122,
+        "split": "val",
+        "transitions": 189
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000123.npz",
+        "sha256": "99b2f34615b503e4d5756fa6a8924ab6f593209cdda95a1c315432adc4ca3a1e",
+        "layout_id": 1310123,
+        "split": "val",
+        "transitions": 195
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000124.npz",
+        "sha256": "06ed397dd9da355149884ebac71a7712e63743041ba757c080980f8875abfc1a",
+        "layout_id": 1310124,
+        "split": "val",
+        "transitions": 10
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000125.npz",
+        "sha256": "b8853b4a31ade4e3945781a062b0e8b6590740b6688db3c4310ee2c7fb158bd9",
+        "layout_id": 1310125,
+        "split": "val",
+        "transitions": 189
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000126.npz",
+        "sha256": "9cff687dbcf1bb5eb2ba00d243dfe0bf078b77fbc1b6929d0565e54ae2e6c460",
+        "layout_id": 1310126,
+        "split": "val",
+        "transitions": 134
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000127.npz",
+        "sha256": "e1f7bc0a8d0387a3c25629d5c891215b60b8151b5f7d52357144e6dd90e6da0a",
+        "layout_id": 1310127,
+        "split": "val",
+        "transitions": 167
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000128.npz",
+        "sha256": "7648dc7fabd6b15c0747a8d8d33316ca2fef7dda503343b1655924de8e0fb6c3",
+        "layout_id": 1310128,
+        "split": "val",
+        "transitions": 180
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000129.npz",
+        "sha256": "5470340e38a644f79c306e3f0d7d261f1cefb275c30461eec82d7098dc058ce4",
+        "layout_id": 1310129,
+        "split": "val",
+        "transitions": 254
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000130.npz",
+        "sha256": "46051fa1df75634be4cc6269d2dc89ab152bf9a21b7525eba5610831c8440ccc",
+        "layout_id": 1310130,
+        "split": "val",
+        "transitions": 204
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000131.npz",
+        "sha256": "22bb920385d704b98b35b3fecf59fc2e12069d110ae8a78c398d92c9899afc9e",
+        "layout_id": 1310131,
+        "split": "val",
+        "transitions": 66
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000132.npz",
+        "sha256": "ddaff9db9acaa845766b5a47957e02d3b9aa8cef0cc58d61e482103ff7f1c749",
+        "layout_id": 1310132,
+        "split": "val",
+        "transitions": 189
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000133.npz",
+        "sha256": "fd27efe2a749e1a7993900683250978871805d23aedbb243d142cef479c4b672",
+        "layout_id": 1310133,
+        "split": "val",
+        "transitions": 253
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000134.npz",
+        "sha256": "53c861af95b8864f4a2176c3f715c1d43cbb896fa1e1683d0b08c695ae996942",
+        "layout_id": 1310134,
+        "split": "val",
+        "transitions": 231
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000135.npz",
+        "sha256": "3e7be165db519b047ac92b54df9f54b70b51739ba4bea47a6ed64353f3ab3c64",
+        "layout_id": 1310135,
+        "split": "val",
+        "transitions": 269
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000136.npz",
+        "sha256": "d6a78885aedbf792b5d946c8d00568a794e91b145e3bb7479d1229185a0ce8ca",
+        "layout_id": 1310136,
+        "split": "val",
+        "transitions": 193
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000137.npz",
+        "sha256": "21611e30081a8192ab6f21ab4c981ea19ecf771e57a25f96b57fbf7e6f2411db",
+        "layout_id": 1310137,
+        "split": "val",
+        "transitions": 190
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000138.npz",
+        "sha256": "e46d39322c266a30157d55d4bec819ededcae2ce7347791ae5e3f58488df2004",
+        "layout_id": 1310138,
+        "split": "val",
+        "transitions": 50
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000139.npz",
+        "sha256": "18716c6cf950f67aac2b20f352bf4fd067cb0d28655174069680f9bc16adf486",
+        "layout_id": 1310139,
+        "split": "val",
+        "transitions": 203
+      },
+      {
+        "path": "data/val-challenge-v2/val/episode-000140.npz",
+        "sha256": "731227141b0830c573f9977e7198d308fa3bd685c6c01562d10db7c0c5d3366e",
+        "layout_id": 1310140,
+        "split": "val",
+        "transitions": 155
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000000.npz",
+        "sha256": "6b9f83ee4d11c47f6654ba8f6c854b6325e8d09a59ce79dab61807772047d436",
+        "layout_id": 1330000,
+        "split": "val",
+        "transitions": 65
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000001.npz",
+        "sha256": "81ba17d543a7565918705140a4cce758f0682b4b52909b6b25ec20752a91132b",
+        "layout_id": 1330001,
+        "split": "val",
+        "transitions": 52
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000002.npz",
+        "sha256": "d685788a8cbc66dec5ceae8fe0b1db060d3a233f0ab4590cd700b37c650774a6",
+        "layout_id": 1330002,
+        "split": "val",
+        "transitions": 101
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000003.npz",
+        "sha256": "05e1fed1be7ef94d1b1b9f88a98207d765b938959adf3f69966ae2e845e4072b",
+        "layout_id": 1330003,
+        "split": "val",
+        "transitions": 45
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000004.npz",
+        "sha256": "e01314f8187f062b39ff97715a9940caef8e98733be642e84711dced44ef5bb1",
+        "layout_id": 1330004,
+        "split": "val",
+        "transitions": 29
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000005.npz",
+        "sha256": "fba636ad202002e9a887bf5ea488344c4f4d255378a00c39ba2b42798b44f4e0",
+        "layout_id": 1330005,
+        "split": "val",
+        "transitions": 20
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000006.npz",
+        "sha256": "fb302e66200791cf3730b7b3efc4f19a8b75f5e004f09b2368664cb7f082713a",
+        "layout_id": 1330006,
+        "split": "val",
+        "transitions": 17
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000007.npz",
+        "sha256": "3584cc9eedd426d5ff0dfab8a65255625584846eec9f67df43d004d5a7a5cdfa",
+        "layout_id": 1330007,
+        "split": "val",
+        "transitions": 109
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000008.npz",
+        "sha256": "b1c532d8c59ec853a3b35301e2f145c40b413b669fa5b76f1d0fa02118688c0b",
+        "layout_id": 1330008,
+        "split": "val",
+        "transitions": 22
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000009.npz",
+        "sha256": "1fb1e9791f8e1b589b748b5567a67cdfe45b6f6d0fb1847a9c0140690786b357",
+        "layout_id": 1330009,
+        "split": "val",
+        "transitions": 19
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000010.npz",
+        "sha256": "cd670b848d445f37f3a67f0a14a7313e3414a4b7a3cd362ff044e2708ec11b4c",
+        "layout_id": 1330010,
+        "split": "val",
+        "transitions": 45
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000011.npz",
+        "sha256": "aff3d9840ab604500f667663d4c422d7270f23d67cf8f4d14c8f56827a7aa4d4",
+        "layout_id": 1330011,
+        "split": "val",
+        "transitions": 34
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000012.npz",
+        "sha256": "03358a5fa0343f12c2f30220ce346dd32b13c538273576d5ace34352a4b60e1c",
+        "layout_id": 1330012,
+        "split": "val",
+        "transitions": 48
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000013.npz",
+        "sha256": "f9a116af0945c8a239fba1ab7b477a2c6febe0e95bf01c73d32c046d8f27c8fd",
+        "layout_id": 1330013,
+        "split": "val",
+        "transitions": 24
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000014.npz",
+        "sha256": "c7985cd7c819baa4c60a35a3de2ecb288e009d561498f375085b91e3ef87a4ef",
+        "layout_id": 1330014,
+        "split": "val",
+        "transitions": 95
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000015.npz",
+        "sha256": "c05f85a8c0c5e2f945805d690bdb6c7950fae7ebe3093c25e7a3b1a7d5fa7a3e",
+        "layout_id": 1330015,
+        "split": "val",
+        "transitions": 82
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000016.npz",
+        "sha256": "a6f3d9e706a40b0422188a3c7373df50783e8fa7cd74ca447ca8f0f4d828333b",
+        "layout_id": 1330016,
+        "split": "val",
+        "transitions": 49
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000017.npz",
+        "sha256": "e6a2a7cc227cbe0aa7db4aee4ffea5e37de3065dd1fec7970347b326fad9ada0",
+        "layout_id": 1330017,
+        "split": "val",
+        "transitions": 22
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000018.npz",
+        "sha256": "c0743f203a97e67c3a1ba0c6bd74c3f7a1db3003c5b66b39dcbad4572a5a9542",
+        "layout_id": 1330018,
+        "split": "val",
+        "transitions": 15
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000019.npz",
+        "sha256": "57ab493a3acb3bcb14c6d68858595f860480e9239d63eca8fde1da22a58b81fb",
+        "layout_id": 1330019,
+        "split": "val",
+        "transitions": 129
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000020.npz",
+        "sha256": "f558d31e64d44447ee895de455eb3506428ac5d7ecf997ae9ede3d9f871ec4a1",
+        "layout_id": 1330020,
+        "split": "val",
+        "transitions": 54
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000021.npz",
+        "sha256": "39e708def8809b3bdd4f0f8fe064b0bbdcbffe42e550f2fe1afd3752f38a20b9",
+        "layout_id": 1330021,
+        "split": "val",
+        "transitions": 31
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000022.npz",
+        "sha256": "18269f9aa2206c3131cc2a37fa9109fa948202893e1fe8a3e6420c878f6f8530",
+        "layout_id": 1330022,
+        "split": "val",
+        "transitions": 85
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000023.npz",
+        "sha256": "598dd4d865cbc01f76e662cb09c674d33a4ddf8ac1fb32dc2669a6d671bf9f31",
+        "layout_id": 1330023,
+        "split": "val",
+        "transitions": 55
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000024.npz",
+        "sha256": "3b6e7013f63d2d7ada6b044931f1c0ec8f638b2bcc2a8d460018f26850c1dba7",
+        "layout_id": 1330024,
+        "split": "val",
+        "transitions": 18
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000025.npz",
+        "sha256": "4d14db86b3c902f11b6e4aad98b8b3fe9138ee7e0d692f780286c6de34b301de",
+        "layout_id": 1330025,
+        "split": "val",
+        "transitions": 200
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000026.npz",
+        "sha256": "e9568dab7b2bf33542152caa0634fbf994d9e4d08cea8a1a67dc4d1e1c0dc3d7",
+        "layout_id": 1330026,
+        "split": "val",
+        "transitions": 13
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000027.npz",
+        "sha256": "d33c0c0fd92cf22445e833cd8bbb0a5d794c897cb6a54f622fc0bb1882af906d",
+        "layout_id": 1330027,
+        "split": "val",
+        "transitions": 15
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000028.npz",
+        "sha256": "f3b9b3f3c8322ce007c27d66b0b3ed2836d4122c3f87f279fa78c5ad6425d3ee",
+        "layout_id": 1330028,
+        "split": "val",
+        "transitions": 162
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000029.npz",
+        "sha256": "50b8140b93011093a1dd1d26ae17720648251d58116d7d371cd3bb4bb0efaaba",
+        "layout_id": 1330029,
+        "split": "val",
+        "transitions": 16
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000030.npz",
+        "sha256": "bb9f23f66986ab79b9a938550eaebd6fcc4bcd6600feadebd7c51884ad4c1ec6",
+        "layout_id": 1330030,
+        "split": "val",
+        "transitions": 24
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000031.npz",
+        "sha256": "646a9af24452d3efdb2436612ed914c85e339cb3dc0362ec2d81749f2fcd1d13",
+        "layout_id": 1330031,
+        "split": "val",
+        "transitions": 20
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000032.npz",
+        "sha256": "c38677548fb669e9556ebe75601fd89eceae956f95b125ceb6c0c3ef2e73d791",
+        "layout_id": 1330032,
+        "split": "val",
+        "transitions": 81
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000033.npz",
+        "sha256": "4e596b5394d788dcd25e2378d03d36e28d124ec2fff841cb7b7df4a15a7c71a5",
+        "layout_id": 1330033,
+        "split": "val",
+        "transitions": 143
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000034.npz",
+        "sha256": "c965d3fd7d30101a838d3e2035ad351ce1f431da4b1d52ff470aaa0ab38fbc88",
+        "layout_id": 1330034,
+        "split": "val",
+        "transitions": 74
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000035.npz",
+        "sha256": "813914f130386b6a7e74ee129119275dc04026bed83add0fe7703b5cc022c85f",
+        "layout_id": 1330035,
+        "split": "val",
+        "transitions": 16
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000036.npz",
+        "sha256": "8d16d8c193d7b672e701ed0b054fbe48f3175461a0f3d50492dc23fd6297fb3e",
+        "layout_id": 1330036,
+        "split": "val",
+        "transitions": 11
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000037.npz",
+        "sha256": "1b6965fa4105e061c6841b2a6d46809b366dbb7ec4b086e6c2fb036c2d2c6205",
+        "layout_id": 1330037,
+        "split": "val",
+        "transitions": 68
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000038.npz",
+        "sha256": "90dbc463911fdb2780f62521276df84a2c0bcbb1683e1414bb569f08e5165afc",
+        "layout_id": 1330038,
+        "split": "val",
+        "transitions": 58
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000039.npz",
+        "sha256": "6d329c67dc51d7823fe7c9bdafcbf0a710bbfc5c7a0181944075f1ed71b93603",
+        "layout_id": 1330039,
+        "split": "val",
+        "transitions": 49
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000040.npz",
+        "sha256": "12bf2ca77073b630ac10a4edd3166711d4bd16424bdb56fa3db4f01018e32148",
+        "layout_id": 1330040,
+        "split": "val",
+        "transitions": 21
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000041.npz",
+        "sha256": "c09529160fc7844e94d7ce56e2628f4355b9faa54b43ac936aa7707db94ac129",
+        "layout_id": 1330041,
+        "split": "val",
+        "transitions": 101
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000042.npz",
+        "sha256": "8291428b438f1e87b45170079b5f8ef40cda6a62985b26049c14b3b43c28ce5c",
+        "layout_id": 1330042,
+        "split": "val",
+        "transitions": 110
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000043.npz",
+        "sha256": "46bbdb4af946f79f1f6c7ee75f35932d38b8d6f192ea5e98a4872f1b31073ff5",
+        "layout_id": 1330043,
+        "split": "val",
+        "transitions": 30
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000044.npz",
+        "sha256": "149787d24632cb6f4cc155f653cd3de4275179a23d077740d8104c7482ce67f9",
+        "layout_id": 1330044,
+        "split": "val",
+        "transitions": 10
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000045.npz",
+        "sha256": "be96ed13c1599f177e6e011482988dc8546ce42db4067023ee2d0673d536fa50",
+        "layout_id": 1330045,
+        "split": "val",
+        "transitions": 98
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000046.npz",
+        "sha256": "eef2d7a7101b70c5ee28ab7b615622890a78ef1ac54189f7db067a3be6109524",
+        "layout_id": 1330046,
+        "split": "val",
+        "transitions": 61
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000047.npz",
+        "sha256": "eb7967d705d901643d5e37b516846e1ea80baf9b8442e10bd4ba300ee5fcca8f",
+        "layout_id": 1330047,
+        "split": "val",
+        "transitions": 85
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000048.npz",
+        "sha256": "0735a6d9e264eaa107e4738f8958bc031e820eb58672ac4fec30a6650e0b399d",
+        "layout_id": 1330048,
+        "split": "val",
+        "transitions": 68
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000049.npz",
+        "sha256": "61caec3aa1dac379d1f1534d063d0fdf6ad4052acd6a7633e752cff11230f23e",
+        "layout_id": 1330049,
+        "split": "val",
+        "transitions": 30
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000050.npz",
+        "sha256": "dc36e7857ef03e398f295f63cb0e522559ce131645d3762221bd01bea69a3648",
+        "layout_id": 1330050,
+        "split": "val",
+        "transitions": 42
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000051.npz",
+        "sha256": "93b9e723a50895b7d3f732c159a92bcd014953d946a6d1c5e480906858f33131",
+        "layout_id": 1330051,
+        "split": "val",
+        "transitions": 18
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000052.npz",
+        "sha256": "4b34c47ba15b270a9840bd30172db18a29c341e490f32ebb51f335ec3b75c042",
+        "layout_id": 1330052,
+        "split": "val",
+        "transitions": 146
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000053.npz",
+        "sha256": "fca491975ddb4e54ca6e5e6b33eb16fb48cc4f69d89e84b373a034fcb25cd2f1",
+        "layout_id": 1330053,
+        "split": "val",
+        "transitions": 24
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000054.npz",
+        "sha256": "da663c0276fe17a589b5acf43b126f281bbddb3d2b491e322ff0aaaeb545165a",
+        "layout_id": 1330054,
+        "split": "val",
+        "transitions": 87
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000055.npz",
+        "sha256": "edfa189a0d180d15da233f54d9ff80d752f8d2d909ba84f343721e3c1863bf08",
+        "layout_id": 1330055,
+        "split": "val",
+        "transitions": 101
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000056.npz",
+        "sha256": "dbbc6c72594c25ba5b4323426c5a0434afc0c33def522ad1056587e0ea6a19fc",
+        "layout_id": 1330056,
+        "split": "val",
+        "transitions": 65
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000057.npz",
+        "sha256": "ac206f2ef4858685603c6c44e0d3d5f4f0a39a1bec5dac88110ca9a3f5a47341",
+        "layout_id": 1330057,
+        "split": "val",
+        "transitions": 42
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000058.npz",
+        "sha256": "4e6dff27fc9404334dd47ee34d1c340a2d8e88d6d3a9240409e93ed97e747bcf",
+        "layout_id": 1330058,
+        "split": "val",
+        "transitions": 31
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000059.npz",
+        "sha256": "f0dec11215ebfe33427e8f97ffab3fe2abda025a82f2067640b0c445e38f599c",
+        "layout_id": 1330059,
+        "split": "val",
+        "transitions": 17
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000060.npz",
+        "sha256": "3cc55925ae3d84035bbe9cadab92e745731ee26c7b6701d2c86f782a152abe0c",
+        "layout_id": 1330060,
+        "split": "val",
+        "transitions": 29
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000061.npz",
+        "sha256": "aac8eab3782b93fd592dbcfd5f81c8ae6e3c80c5d21dfe83b934a65bfe72f999",
+        "layout_id": 1330061,
+        "split": "val",
+        "transitions": 92
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000062.npz",
+        "sha256": "603b39ad60dfa63024dcfae4d0657c1521ea624557d4bb73ac03b046a0b88499",
+        "layout_id": 1330062,
+        "split": "val",
+        "transitions": 42
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000063.npz",
+        "sha256": "ff8b532b2884330531a8cbad84e5130a05c9d3459a4ae1f4cf92b1e0778cf9c5",
+        "layout_id": 1330063,
+        "split": "val",
+        "transitions": 29
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000064.npz",
+        "sha256": "7f6a463c5c2d93085bc75a0e644461b7562039404b07e839ecb9ba4e388dc2c3",
+        "layout_id": 1330064,
+        "split": "val",
+        "transitions": 44
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000065.npz",
+        "sha256": "0d881eafda64b9dce92b9be226d095fa99be854dec08a51fef511860cb122f57",
+        "layout_id": 1330065,
+        "split": "val",
+        "transitions": 48
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000066.npz",
+        "sha256": "c23369292b04bc88d7ece9913ee6105101bb1f073c5c5526305e5b130cde8d5b",
+        "layout_id": 1330066,
+        "split": "val",
+        "transitions": 97
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000067.npz",
+        "sha256": "054b9a55eba30cd36c9cd4021e38abb5fc5cf8d6190a19b5865374d6265fcc52",
+        "layout_id": 1330067,
+        "split": "val",
+        "transitions": 55
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000068.npz",
+        "sha256": "fdee8e8bf0f738fb3130420339a624df567c925e12f56cbd10a2a59fbcfa0d99",
+        "layout_id": 1330068,
+        "split": "val",
+        "transitions": 29
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000069.npz",
+        "sha256": "119d93bbce470cb5fa79d7bbb3f259023e9eb96697463bf67d17f1bb04a4a8dd",
+        "layout_id": 1330069,
+        "split": "val",
+        "transitions": 39
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000070.npz",
+        "sha256": "f1a30aad7c0fa5cdbacab662cf0c5769b59592c27bec7473546c09f4afa05033",
+        "layout_id": 1330070,
+        "split": "val",
+        "transitions": 20
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000071.npz",
+        "sha256": "137f4918508a15a155504e4b936f71ab2b852436d8aead0f4e10244d93a0fae2",
+        "layout_id": 1330071,
+        "split": "val",
+        "transitions": 15
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000072.npz",
+        "sha256": "caccc9eb98af69c3828c22effadf177ee8be8751c0015269cf2cdcbd96309ca5",
+        "layout_id": 1330072,
+        "split": "val",
+        "transitions": 66
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000073.npz",
+        "sha256": "931e6e9e7532e571da4407cd0237ab5f3d0cbb02cc137397201f3d1b1696f2be",
+        "layout_id": 1330073,
+        "split": "val",
+        "transitions": 96
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000074.npz",
+        "sha256": "22254d4804a59db75f1ccd53844fbdab8dd2d60ec17a615788f55e28fdb2dc0f",
+        "layout_id": 1330074,
+        "split": "val",
+        "transitions": 51
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000075.npz",
+        "sha256": "1342404ed7454eb7ec7531b4212e884eaca2f72b00509929b3f0e4b0b9b8f02e",
+        "layout_id": 1330075,
+        "split": "val",
+        "transitions": 12
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000076.npz",
+        "sha256": "9bdbd7c73c73285ee9b4cdbb3fd38257e48c239917a9aa4a50be360eeedf2aa7",
+        "layout_id": 1330076,
+        "split": "val",
+        "transitions": 13
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000077.npz",
+        "sha256": "3112de0500f9d21e6d5528cae0158e51102713044ed3bb64078a850d8b923c7c",
+        "layout_id": 1330077,
+        "split": "val",
+        "transitions": 272
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000078.npz",
+        "sha256": "9358d7c6b932af52f500948cbda62492bb32dd8ec2e1ab704aae9be083d98329",
+        "layout_id": 1330078,
+        "split": "val",
+        "transitions": 66
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000079.npz",
+        "sha256": "be10245b1ab79d90f691ae8e19e5aa8f35ed23ca7e61ed53cf93cc15e3cc240a",
+        "layout_id": 1330079,
+        "split": "val",
+        "transitions": 62
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000080.npz",
+        "sha256": "94bb8c0be37f24d4b6e13b9d8fab0573473973a13ba5960bf8efcfd74ccca10f",
+        "layout_id": 1330080,
+        "split": "val",
+        "transitions": 120
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000081.npz",
+        "sha256": "440df2c5e951649064b04aeb526acdd8b48d1e08c8a82b6b8f3e5368fe7fa864",
+        "layout_id": 1330081,
+        "split": "val",
+        "transitions": 66
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000082.npz",
+        "sha256": "318db0208b35e3cc5ad83c8023e97701bf30f68c06699b48d6c839ad1c3055de",
+        "layout_id": 1330082,
+        "split": "val",
+        "transitions": 68
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000083.npz",
+        "sha256": "4074834bf3cfa62284832bd1a50b1b7728484e90507ab6054df2e238dc4430b6",
+        "layout_id": 1330083,
+        "split": "val",
+        "transitions": 104
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000084.npz",
+        "sha256": "fe8f2f689be64ce4b9535fa23c4e58938926bfee73999a21413ab6aafb5ae96a",
+        "layout_id": 1330084,
+        "split": "val",
+        "transitions": 46
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000085.npz",
+        "sha256": "7cf0ec631df50ba14f8da9f882d2785e43974cf710572d208d977958eed07a6e",
+        "layout_id": 1330085,
+        "split": "val",
+        "transitions": 40
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000086.npz",
+        "sha256": "0e311c2bce9555962576ced6fcf1b87cffac5bed279f217f82796bbaaf4e34eb",
+        "layout_id": 1330086,
+        "split": "val",
+        "transitions": 58
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000087.npz",
+        "sha256": "f55ec3dee66a4830c32223b418dd01b7cc192cf2fa6c795342d5f5ff9ac1740c",
+        "layout_id": 1330087,
+        "split": "val",
+        "transitions": 18
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000088.npz",
+        "sha256": "caae7017adb9548a9c3125ac42b0fa6a23c6eb35ca4832f12d08812b2acebc74",
+        "layout_id": 1330088,
+        "split": "val",
+        "transitions": 86
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000089.npz",
+        "sha256": "d1c08739fe08d5405b6ff709e3e513fb4c895e7d28848caaa147f6313c1ae560",
+        "layout_id": 1330089,
+        "split": "val",
+        "transitions": 20
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000090.npz",
+        "sha256": "1046236d33892d40cc96a0c6411dd4ed8f2dab0837c302729bb2cd26105ee70f",
+        "layout_id": 1330090,
+        "split": "val",
+        "transitions": 62
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000091.npz",
+        "sha256": "1a8456696f05e00012ad6525f421b80765a40d52ece64bda45e3076ffc01e846",
+        "layout_id": 1330091,
+        "split": "val",
+        "transitions": 100
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000092.npz",
+        "sha256": "72e49960f9437842758a977cd0513fb0d2f7863c7817f81557a9a99757e52ff8",
+        "layout_id": 1330092,
+        "split": "val",
+        "transitions": 73
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000093.npz",
+        "sha256": "68b72f5900fa18737ad7787b237863cafa7d0e8869a48f1e4f9205d4455cdc3b",
+        "layout_id": 1330093,
+        "split": "val",
+        "transitions": 48
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000094.npz",
+        "sha256": "195b518bcfc4724e927b8bee1dc93ce01f9c2b7dcb880cfca9828a1e3feeac7d",
+        "layout_id": 1330094,
+        "split": "val",
+        "transitions": 45
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000095.npz",
+        "sha256": "e1def1cdb2aedbf50e1a93589d6f01f2bd2afe3024cc3d37bfc6dc072129930c",
+        "layout_id": 1330095,
+        "split": "val",
+        "transitions": 90
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000096.npz",
+        "sha256": "1f8a18d2adf2beb4da71d6b56a79e464a5ee5cad667947da3726fcfcd81aba58",
+        "layout_id": 1330096,
+        "split": "val",
+        "transitions": 125
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000097.npz",
+        "sha256": "a8409625b9e1b41a6cf689e0a7cdd6b7d21f36058240f73b0cd12d2768f0fcb3",
+        "layout_id": 1330097,
+        "split": "val",
+        "transitions": 31
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000098.npz",
+        "sha256": "ddfcc578a6f13487ce4bf7eba5ac1cc82784f1ac920a02d1eee206c49320725d",
+        "layout_id": 1330098,
+        "split": "val",
+        "transitions": 43
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000099.npz",
+        "sha256": "4c5ac34857fd1f9f1c9cba861ba9194dd62954a3957950d45319445cd5c1caae",
+        "layout_id": 1330099,
+        "split": "val",
+        "transitions": 58
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000100.npz",
+        "sha256": "a8aa09d8412b4fac90bf522bcd48a0718e4d79cbc22afb75a9de0034c810d639",
+        "layout_id": 1330100,
+        "split": "val",
+        "transitions": 13
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000101.npz",
+        "sha256": "bd521640e8ad948de62d0aa5cb19469e0626f5b503565856d457a738236785a2",
+        "layout_id": 1330101,
+        "split": "val",
+        "transitions": 42
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000102.npz",
+        "sha256": "fe75b181b56036640630872c80efa07974cdf630f1666e07ebbd05a17e836072",
+        "layout_id": 1330102,
+        "split": "val",
+        "transitions": 16
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000103.npz",
+        "sha256": "6e3b4161a95f4e4fd57b3fcee1590c97a2fa8e033587aa49ecc265516a8eaaf9",
+        "layout_id": 1330103,
+        "split": "val",
+        "transitions": 122
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000104.npz",
+        "sha256": "01ef4f20e4e27423ee4cb4d582d0efa9e0b2a2494f92108ce055c3945be49518",
+        "layout_id": 1330104,
+        "split": "val",
+        "transitions": 34
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000105.npz",
+        "sha256": "9f7bcce831d8f142c50bbe999d5180974257d7abdc4df83b0082d1af00e2d40f",
+        "layout_id": 1330105,
+        "split": "val",
+        "transitions": 80
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000106.npz",
+        "sha256": "c7b6027545d1feaa34d2a75a812d63edd5d22d5a9cd9a4b75d269ef24707c440",
+        "layout_id": 1330106,
+        "split": "val",
+        "transitions": 101
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000107.npz",
+        "sha256": "1206ec7b7c43923d62e871b1b33550366c7dba9f1a5883fa510055a6a620b209",
+        "layout_id": 1330107,
+        "split": "val",
+        "transitions": 48
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000108.npz",
+        "sha256": "4d3aaeabe3125475c14cef28fbb4c33b0e889e8449c0d8af7ed2f05cf265fba6",
+        "layout_id": 1330108,
+        "split": "val",
+        "transitions": 58
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000109.npz",
+        "sha256": "7b624a72ed2fea9e156591ad1b279c7f30e440f5e815bbb56cac7623af250c05",
+        "layout_id": 1330109,
+        "split": "val",
+        "transitions": 102
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000110.npz",
+        "sha256": "109759720fab8c3ee3065ca6b4baafb4059248fa05f06e6e257de4db4a3a8b70",
+        "layout_id": 1330110,
+        "split": "val",
+        "transitions": 10
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000111.npz",
+        "sha256": "e97be99c25201f782306c17f0c6ca944f961fef8f5729cb6f75cfc8d1a28e7e0",
+        "layout_id": 1330111,
+        "split": "val",
+        "transitions": 21
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000112.npz",
+        "sha256": "d877ad09284b00b7b2b522d5fd4c3dfc76cded0a6ea01f6ba29cee8693c5b7eb",
+        "layout_id": 1330112,
+        "split": "val",
+        "transitions": 12
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000113.npz",
+        "sha256": "eef5d1bccc6877ba81f7adad985ce2d677e30753f0a70bafdf94d2166a6086cb",
+        "layout_id": 1330113,
+        "split": "val",
+        "transitions": 61
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000114.npz",
+        "sha256": "1d2dd35bcb54e54c247d2cb7a8133b53f618557ca3bfb33dfcc808c7bbe99a89",
+        "layout_id": 1330114,
+        "split": "val",
+        "transitions": 41
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000115.npz",
+        "sha256": "e5e72bbdc3217c27472072abef159cf20d8a56932bf4b89f62adc678975d3494",
+        "layout_id": 1330115,
+        "split": "val",
+        "transitions": 44
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000116.npz",
+        "sha256": "ced4203afc9aef8e598dd738e39cd1562203c417e6961d2481e0e1dce579eb76",
+        "layout_id": 1330116,
+        "split": "val",
+        "transitions": 35
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000117.npz",
+        "sha256": "d296f3ce797a15b2b87debcd988af01540a041ca0c46c374dd74f105880a53b4",
+        "layout_id": 1330117,
+        "split": "val",
+        "transitions": 84
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000118.npz",
+        "sha256": "39e64427534a74d4eb562fd9b9e5687b7871108b17e420a286e190edc031c677",
+        "layout_id": 1330118,
+        "split": "val",
+        "transitions": 32
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000119.npz",
+        "sha256": "70476610d353e16f5e679d48484af7b584bd2ca3bf536447b88a16e216b5cc7e",
+        "layout_id": 1330119,
+        "split": "val",
+        "transitions": 16
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000120.npz",
+        "sha256": "6ea9c968bb36259a344554c241a48efb3c362b43d170dc775e2b103c1b8cc8e2",
+        "layout_id": 1330120,
+        "split": "val",
+        "transitions": 118
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000121.npz",
+        "sha256": "a4e12a03fea998563fbb8d64742468714ce821d19ad950e690d93648502658c7",
+        "layout_id": 1330121,
+        "split": "val",
+        "transitions": 15
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000122.npz",
+        "sha256": "b672acff3f0088daca45dc213a16eed8d09192b296154f7e23863b4eeb00219f",
+        "layout_id": 1330122,
+        "split": "val",
+        "transitions": 45
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000123.npz",
+        "sha256": "ec6a8a78ecb4a2aea745a3fc24f318c97d57585f1e3d9b15c331e82edaa13ba4",
+        "layout_id": 1330123,
+        "split": "val",
+        "transitions": 97
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000124.npz",
+        "sha256": "88a61d9a8b7c675fd9100d0caec4a492f4a0416a074a5f7ad335b6354d2e20e7",
+        "layout_id": 1330124,
+        "split": "val",
+        "transitions": 8
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000125.npz",
+        "sha256": "9a4ee1da9235296f2aeca25649e58e36f37d288826409c76307837befe6254f0",
+        "layout_id": 1330125,
+        "split": "val",
+        "transitions": 12
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000126.npz",
+        "sha256": "8e12e8cfa3c28bcef2150db25eac8855beed1e1401d0b875c3bf07a6d4751b67",
+        "layout_id": 1330126,
+        "split": "val",
+        "transitions": 86
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000127.npz",
+        "sha256": "77d16b844ed986812ed097fce821c5234ff03bfdf878f6f70a8a13d5207020b0",
+        "layout_id": 1330127,
+        "split": "val",
+        "transitions": 22
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000128.npz",
+        "sha256": "03b826ae9dadf2401ebf99934e0a1c6186df9423ad01fefe7ceccd70dfb31f21",
+        "layout_id": 1330128,
+        "split": "val",
+        "transitions": 67
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000129.npz",
+        "sha256": "c76fcfeb78976a63dc3d238bad96e4499836bd4a4c5a1b93e5e0d1458a86349a",
+        "layout_id": 1330129,
+        "split": "val",
+        "transitions": 102
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000130.npz",
+        "sha256": "05cbc96f816f087b48e73a489a0a76637813423b9f9264a6b7007c7bfc046271",
+        "layout_id": 1330130,
+        "split": "val",
+        "transitions": 76
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000131.npz",
+        "sha256": "494507652d990c32dcdfbfa31abe9f728f741eac4db75e04c63d9f4e101eba14",
+        "layout_id": 1330131,
+        "split": "val",
+        "transitions": 46
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000132.npz",
+        "sha256": "cf1d1755c42d7564f99d1ac23d52d7856194011463f033239ba7aa685988e764",
+        "layout_id": 1330132,
+        "split": "val",
+        "transitions": 16
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000133.npz",
+        "sha256": "5189e4f95a272e46f6acc70d3e73b659df21a1b19c046ae4cb3f8ead7b5c0e6a",
+        "layout_id": 1330133,
+        "split": "val",
+        "transitions": 76
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000134.npz",
+        "sha256": "2ddcf0cb54a236d3fba5225829dbeeac66e2c43f85aa34f03b6367adf26e085a",
+        "layout_id": 1330134,
+        "split": "val",
+        "transitions": 40
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000135.npz",
+        "sha256": "f72ac565898bd0b1f3f9e149b983ec3514d18b29f433161078d9c3ddbb4a658e",
+        "layout_id": 1330135,
+        "split": "val",
+        "transitions": 37
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000136.npz",
+        "sha256": "164503e56d186fb456c02d19d1586c584783573ac9173b92a251c804bd4ad9a2",
+        "layout_id": 1330136,
+        "split": "val",
+        "transitions": 45
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000137.npz",
+        "sha256": "73007f07c37bc247a3d360c4b2d7ce639ad3a27c504791901ddf7ddc36c94c78",
+        "layout_id": 1330137,
+        "split": "val",
+        "transitions": 34
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000138.npz",
+        "sha256": "6638c786251a8a9ef6fc6996986ed61a1fea9dd013d4cf3058922919fa2287fc",
+        "layout_id": 1330138,
+        "split": "val",
+        "transitions": 36
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000139.npz",
+        "sha256": "4637bc799436ce14ad1d26f31fcd6a4f1793b0e60f099b3e18d3ad7150efd4e6",
+        "layout_id": 1330139,
+        "split": "val",
+        "transitions": 199
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000140.npz",
+        "sha256": "17fbd68bb2657025a1a15cd900289d553ce08752f8fb7a4f47c89a70515b5131",
+        "layout_id": 1330140,
+        "split": "val",
+        "transitions": 13
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000141.npz",
+        "sha256": "b29a76e5bcb7bd55202312b1b3214ae39e8f9dd63877f86135d206ee2263f3a7",
+        "layout_id": 1330141,
+        "split": "val",
+        "transitions": 54
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000142.npz",
+        "sha256": "14ced937cd610b1fbfce1e561df0cb53f6747197407fe0ea235bd2d632ef1acc",
+        "layout_id": 1330142,
+        "split": "val",
+        "transitions": 101
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000143.npz",
+        "sha256": "edcf0ddc97b7075daf48a1fbee1c81738534444b94da9de1b04a19359ac475fd",
+        "layout_id": 1330143,
+        "split": "val",
+        "transitions": 48
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000144.npz",
+        "sha256": "8c7bda6b45c770a0879c722cc07ebe3fa6b129286b51dcbd9b8a34e45d95123a",
+        "layout_id": 1330144,
+        "split": "val",
+        "transitions": 116
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000145.npz",
+        "sha256": "62c62c5f3b0ff2f6f783beb4a4c07007bc4f777786e3a7180930942424f0d922",
+        "layout_id": 1330145,
+        "split": "val",
+        "transitions": 16
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000146.npz",
+        "sha256": "decf9c54cf961a2c83f1e747b9e47477c5484fcd87cf1e40e94b16f94f8fd53e",
+        "layout_id": 1330146,
+        "split": "val",
+        "transitions": 110
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000147.npz",
+        "sha256": "e675927dcbc403439ae0d16db6875040fa4db470086a74343b91a38d33f6461d",
+        "layout_id": 1330147,
+        "split": "val",
+        "transitions": 37
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000148.npz",
+        "sha256": "439362acc3e906fb4d1bb8d48383b365e92b66ba42f7cdab51ca6fd7bb11085f",
+        "layout_id": 1330148,
+        "split": "val",
+        "transitions": 32
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000149.npz",
+        "sha256": "eab17fef1971af2b08e38c6c51f9374d86b960e7c29b533d18277f9af7c005ca",
+        "layout_id": 1330149,
+        "split": "val",
+        "transitions": 79
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000150.npz",
+        "sha256": "378ad4cc661dfaa45895ad967b7d89f6efea661dc3f2f12b88b1a4a4f55f8b7e",
+        "layout_id": 1330150,
+        "split": "val",
+        "transitions": 33
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000151.npz",
+        "sha256": "6f282d43a66301e9edc31e7cd46632c8ad5959d5dd66f8056b454041f899fdc1",
+        "layout_id": 1330151,
+        "split": "val",
+        "transitions": 52
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000152.npz",
+        "sha256": "ba2764b20aff4fd0914876d655abc5e2c84e9e57d93fbd5bcd94f7a4e66bdbf0",
+        "layout_id": 1330152,
+        "split": "val",
+        "transitions": 72
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000153.npz",
+        "sha256": "ad7042954be603f5cf06333434b6d84336d7a9c1bfe9f195bb0bd9ec3801ce85",
+        "layout_id": 1330153,
+        "split": "val",
+        "transitions": 34
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000154.npz",
+        "sha256": "4e0e5a9dbec362dcd43436183c421dcd1fe52772c027585198ee80ba6609263a",
+        "layout_id": 1330154,
+        "split": "val",
+        "transitions": 70
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000155.npz",
+        "sha256": "17c25bb19dd0d8d02231f7c870bb46a79d4ce7f6094cc0067be93ba50f84592f",
+        "layout_id": 1330155,
+        "split": "val",
+        "transitions": 64
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000156.npz",
+        "sha256": "8617b8768d270efcf1ccaa6fb2e8bee6e786829dfb72ff5fe28253738da6b34b",
+        "layout_id": 1330156,
+        "split": "val",
+        "transitions": 16
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000157.npz",
+        "sha256": "9a66f7dc2b7dc9e2fe3536083ee0ea9f7c1e6033a748ec6527f96e4eb8896183",
+        "layout_id": 1330157,
+        "split": "val",
+        "transitions": 17
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000158.npz",
+        "sha256": "e4f317f5f6954d0d741122bd20dd286fcc7db4c322edad9b6043edd6369b17d6",
+        "layout_id": 1330158,
+        "split": "val",
+        "transitions": 18
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000159.npz",
+        "sha256": "4710dc0142efef96937fb5cfdff3d051860172675e22a1112850a8a07d8c912f",
+        "layout_id": 1330159,
+        "split": "val",
+        "transitions": 75
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000160.npz",
+        "sha256": "9787ca9bb63324c76f6ecdcbd9f469cbcb1e7c49ab25aefbd240fdb8c911c14b",
+        "layout_id": 1330160,
+        "split": "val",
+        "transitions": 25
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000161.npz",
+        "sha256": "9cc231c8407752e586ca7441eb2e5a9bfcb93052b9da4741e011ef7e1645c6c5",
+        "layout_id": 1330161,
+        "split": "val",
+        "transitions": 13
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000162.npz",
+        "sha256": "1d9409a789af17a894b12a7d7c885e4d0ee8d6ccf3f9e67845319af15093b849",
+        "layout_id": 1330162,
+        "split": "val",
+        "transitions": 79
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000163.npz",
+        "sha256": "ea5d635a378e4434062e1927d6576a66242ab29124d6256180eba07f69fe5915",
+        "layout_id": 1330163,
+        "split": "val",
+        "transitions": 63
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000164.npz",
+        "sha256": "37c5701d9cf8745b753cfed47ee79d96f42679d0a34c5e9c8779589fc0f70264",
+        "layout_id": 1330164,
+        "split": "val",
+        "transitions": 103
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000165.npz",
+        "sha256": "646b45b9209ba5d5e16801c346bd2e37d60eff1b49373ed25187d063c5da443f",
+        "layout_id": 1330165,
+        "split": "val",
+        "transitions": 66
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000166.npz",
+        "sha256": "e23fe0566975a6ceb433343452f20add6b01c192e6bc965ab0e886a7362c3092",
+        "layout_id": 1330166,
+        "split": "val",
+        "transitions": 22
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000167.npz",
+        "sha256": "af16007c4f42877afd737ef6e96d57ee675722c9f24a63b8d322d3053d8bf09b",
+        "layout_id": 1330167,
+        "split": "val",
+        "transitions": 57
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000168.npz",
+        "sha256": "d660b93df3c006731e1c80753f779405bb5323e5cee5db03f52b85cbec5f8adf",
+        "layout_id": 1330168,
+        "split": "val",
+        "transitions": 14
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000169.npz",
+        "sha256": "0763fddaf3160b4e7b013fdee1defc22f8d81ff19abbf3597aed92b28f7618c2",
+        "layout_id": 1330169,
+        "split": "val",
+        "transitions": 31
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000170.npz",
+        "sha256": "0eeff857eb1b2ddc609f52c6728bb979ff89ce92749e106dee64fd6606d7d28f",
+        "layout_id": 1330170,
+        "split": "val",
+        "transitions": 11
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000171.npz",
+        "sha256": "2a2c16d3ab9a3a9eedc54fe8386053f9b662a51be12613189a6c30fc64ab699d",
+        "layout_id": 1330171,
+        "split": "val",
+        "transitions": 53
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000172.npz",
+        "sha256": "47608e713d7270fb13273cfeb4f50251311e650b0525406584f349927341a6b5",
+        "layout_id": 1330172,
+        "split": "val",
+        "transitions": 14
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000173.npz",
+        "sha256": "f7946db89c0979dba9cd11d0139c0456c82b75598733b241848dba381bee7771",
+        "layout_id": 1330173,
+        "split": "val",
+        "transitions": 62
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000174.npz",
+        "sha256": "55ee43bb0a9ba909a60bc36a851b630d3e775d118a851e7b427bf74e12342aaa",
+        "layout_id": 1330174,
+        "split": "val",
+        "transitions": 59
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000175.npz",
+        "sha256": "9aefbb6fb815231370f8c4bf9bff9725972c9965375a35dd724c0a2040b8299a",
+        "layout_id": 1330175,
+        "split": "val",
+        "transitions": 25
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000176.npz",
+        "sha256": "64bfdd2d2f67f5766ef5f3448feedadb8a545053dc5206f70f2a4fb9f05ad60d",
+        "layout_id": 1330176,
+        "split": "val",
+        "transitions": 90
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000177.npz",
+        "sha256": "c5a1ab1fa8a1975e29f9088824b768e18b39c0f41b4e260dcd23b2f4b83840dc",
+        "layout_id": 1330177,
+        "split": "val",
+        "transitions": 23
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000178.npz",
+        "sha256": "ac512bd4c1d288646b378cbfa32ce4462f8a4d17b856f1d47d17fca2e76ab532",
+        "layout_id": 1330178,
+        "split": "val",
+        "transitions": 48
+      },
+      {
+        "path": "data/val-mpc-challenge/val/episode-000179.npz",
+        "sha256": "b24257d5955af6a8d3726a693adf72c4caa6de84b7f31105a5af4728f66f27b9",
+        "layout_id": 1330179,
+        "split": "val",
+        "transitions": 187
+      }
+    ],
+    "method": "One-step predictions from real observations/actions; separate recurrent states; reset at goal changes and episode ends; original collision calibration frozen.",
+    "previous_validation_layouts": 321
+  },
+  "model_step_latency": [
+    {
+      "batch_size": 1,
+      "repeats": 200,
+      "warmup": 25,
+      "fp32_median_ms": 0.1043235,
+      "int8_median_ms": 0.161798,
+      "fp32_p95_ms": 0.14453454999999998,
+      "int8_p95_ms": 0.293744,
+      "speedup_fp32_over_int8": 0.6447762024252462
+    },
+    {
+      "batch_size": 128,
+      "repeats": 200,
+      "warmup": 25,
+      "fp32_median_ms": 0.502048,
+      "int8_median_ms": 0.42821,
+      "fp32_p95_ms": 0.7704227499999999,
+      "int8_p95_ms": 0.7528316500000001,
+      "speedup_fp32_over_int8": 1.1724340860792604
+    }
+  ],
+  "quantized_artifact_sha256": "479671a6d3393b42e8ab7f6c4d87f89fcae52b9af06f57f89f81c10fd708d7b4"
+}

@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "project_root": "/workspace/scratch/1af8cefa842c/baseline/DreamNav_Run",
+  "bundle_id": "dreamnav-ordered-20261209",
+  "source_sha256": "da32e855fdf5fd0df343ad7b927642a57015aaa03aa748dfde022968fd912600",
+  "source_files": {
+    "dreamnav/__init__.py": "8432960b94d27ad572651701bfb88ef22e9c5278fc4daffe077489c0dafa2da0",
+    "dreamnav/__main__.py": "307299fda7b77d22c64cb51430ec75e5f59d78e9c948786afb3b2544fe45e4b7",
+    "dreamnav/bptt_consistency.py": "8225116f8c1875f9325793a615c5412a1788d10e2210561ca62111cbb94b24bf",
+    "dreamnav/bptt_study.py": "cc60ab51d023df4f388e6dc2f741639bf16e6390b7b1af55a5038b236fe5b26d",
+    "dreamnav/bptt_study_eval.py": "55fe381400b27badf7e80d990addb6b29a9701150bed431441d927d11f0c51ff",
+    "dreamnav/calibrate.py": "9aee895708570efb42423e614c7c765544f9417da02c201fbaec888c44165acc",
+    "dreamnav/check.py": "83f65ecbc373bc001367eb6a04de55e9526a325e11fc4ed2238055bb7d3c0ab4",
+    "dreamnav/cli.py": "7f4d63d2b335f404a4fb1269ad06ce80c3279a7f11f5c57468f0a9eabff6d7f9",
+    "dreamnav/config.py": "6394fb3914a6ab32ea50e12f23b2409cfd78375d00946775df0a177fa4bf54f8",
+    "dreamnav/data.py": "4ff3abc6d779313f80a277f9f862da3030df3e61e4b7cfb7aadd7dce2325ef34",
+    "dreamnav/datastats.py": "005bcd8671f13d4405bade4eeca4acef19bd57ebdbfdd7b999eabb83534a9538",
+    "dreamnav/dream.py": "8f704f4e84ab2719bcfe7ca6965864ccec2f1c432cc1b2286a264ef87a69d6d3",
+    "dreamnav/env.py": "edb6575dce56b301dc9c2b7ba9c3ee5ff31f2102f7a0e8750a122ef759ad6203",
+    "dreamnav/evaluate.py": "852245ae70b27acf31be07010ee0d50cb2a0f88fa6ef09dd0eb2dc84409d7f21",
+    "dreamnav/goal_progress.py": "89c6de5e4a4921c9282e630f2be68bc6580f9afce20fa9e59eef8389d61e1205",
+    "dreamnav/layouts.py": "0bfca0b7abca4956840e93c70db7e9669b94852523ba2a30eccee3d325bb1652",
+    "dreamnav/model.py": "af4d9faba260622d3e8e1312bb1adc6a134e659b09b20c930534bfa348a4cc9d",
+    "dreamnav/pilots.py": "18e8bdb33c0f3acbe278d6e744c8d148e5c60a641cdf34f6315231308e824469",
+    "dreamnav/planner.py": "9ab405e18d5826ad11ccf13a8cd13c1e9de28160fdbe8b298e383e427cbdaafc",
+    "dreamnav/planner_regime.py": "3c2cd6d42b3825891f5f441a66f398740c019bbae725665039c8361613bcb82d",
+    "dreamnav/policy.py": "3c76309f25e6795d39d4cb14af47752d0f8568ff7589a972861998472786c460",
+    "dreamnav/policy_quantization.py": "fb34753c82626e605873dcc7f46db0e67e7aaa0a006a1d0650832b020384f3d7",
+    "dreamnav/quantization.py": "bf32f7b52f47df77d9bfa2b9af45830dcf833508f993a63b559b573a229fe036",
+    "dreamnav/quantized_navigation.py": "276a0ca89e28d2329a68dfac789de35cf95129434a0a08d441938405e1e47fc1",
+    "dreamnav/route_subgoals.py": "4cf6becb14d4a3fb7496f4fadb3d421b0b925403cae36607fa2277240c2713f1",
+    "dreamnav/rule.py": "0fc296fc45c22a7d3afd1e6820c92cea082d96615f54a7c9144cf321e30ae8d3",
+    "dreamnav/speed.py": "a5055fb6a56f2009d2c913b1dd4dc5c7a2144d365fc73529c7af06cd6f76bf11",
+    "dreamnav/study_report.py": "31881a2d957c33d5be35f6318d83eecee4b81e61d76bb7561236fe27506028ab",
+    "dreamnav/train.py": "4c1493e8f4212f9d16ef2c769e6c4c47b2207e0db5374c5561dc42298947778f",
+    "dreamnav/training_cache.py": "c9f8cebc0fc31bd22a30f25ce76bd34b321adb2c2784855db55db38e127088aa",
+    "dreamnav/veto.py": "ee8e1f1fc581de28cd3f304326828e2fae3796f86dd0ca2ee19411709eeecd53",
+    "run.sh": "2afff41d5911d3a192576e20aee022ca87885cfe37077111ef39899e80aab3f7",
+    "scripts/experiment.py": "7e9059fb04e4f7430551c18a5f2806176d437d5da8fe34b890f4ab40147caae0",
+    "setup/bootstrap.sh": "94cf99cf60a6a44a0829933926f44ef96d438d69e9d86ff24791a7673cf6d298",
+    "setup/environment.json": "1f4e74accf3e072e83c8804acc4330a247b5e5996e43700e3aed66b231312a2a",
+    "setup/requirements-linux.txt": "4a8b0cc7d398c35db6de05dc9f4417408fa63f1b6c09a4f92c811d52cced6646",
+    "setup/build_pybullet.py": "66376ddb3c01ef1bf656ef060695e6448973cc2cdf3d1c04bb47c88ccf2e26fc",
+    "setup/verify_environment.py": "915a4685dcf761dbd4282ca156c4e16fdb8a9c9673fb2110c364e9d0521adf96"
+  },
+  "world_sha256": "47598535a89ccd91f2519a1cb62373a9aee2d7548aa2fca6b9b47dbbd235e2d1",
+  "training_episode_counts": {
+    "data/flights-challenge/train": 1326,
+    "data/mpc-train-challenge/train": 1021
+  },
+  "recorded_training_data_sha256": null,
+  "runs": [
+    {
+      "variant": "legacy",
+      "seed": 0,
+      "status": "not started"
+    },
+    {
+      "variant": "conditional",
+      "seed": 0,
+      "status": "not started"
+    },
+    {
+      "variant": "weighted",
+      "seed": 0,
+      "status": "not started"
+    },
+    {
+      "variant": "conditional_weighted",
+      "seed": 0,
+      "status": "not started"
+    },
+    {
+      "variant": "legacy",
+      "seed": 1,
+      "status": "not started"
+    },
+    {
+      "variant": "conditional",
+      "seed": 1,
+      "status": "not started"
+    },
+    {
+      "variant": "weighted",
+      "seed": 1,
+      "status": "not started"
+    },
+    {
+      "variant": "conditional_weighted",
+      "seed": 1,
+      "status": "not started"
+    },
+    {
+      "variant": "legacy",
+      "seed": 2,
+      "status": "not started"
+    },
+    {
+      "variant": "conditional",
+      "seed": 2,
+      "status": "not started"
+    },
+    {
+      "variant": "weighted",
+      "seed": 2,
+      "status": "not started"
+    },
+    {
+      "variant": "conditional_weighted",
+      "seed": 2,
+      "status": "not started"
+    }
+  ],
+  "warnings": [],
+  "note": "Read-only identity audit; not a completion claim or full checkpoint validation."
+}

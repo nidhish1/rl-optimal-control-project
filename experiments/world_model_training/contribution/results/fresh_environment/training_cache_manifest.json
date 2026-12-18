@@ -1,0 +1,22 @@
+{
+  "format": "dreamnav-start-windows-v1",
+  "data_sha256": "696446e55eabe2d9ab20c895ef1e55d9f4881b3efcf3405fb76d8cdddc246c93",
+  "preprocessing_sha256": {
+    "dream.py": "8f704f4e84ab2719bcfe7ca6965864ccec2f1c432cc1b2286a264ef87a69d6d3",
+    "data.py": "4ff3abc6d779313f80a277f9f862da3030df3e61e4b7cfb7aadd7dce2325ef34",
+    "layouts.py": "0bfca0b7abca4956840e93c70db7e9669b94852523ba2a30eccee3d325bb1652",
+    "route_subgoals.py": "4cf6becb14d4a3fb7496f4fadb3d421b0b925403cae36607fa2277240c2713f1",
+    "config.py": "6394fb3914a6ab32ea50e12f23b2409cfd78375d00946775df0a177fa4bf54f8",
+    "training_cache.py": "c9f8cebc0fc31bd22a30f25ce76bd34b321adb2c2784855db55db38e127088aa"
+  },
+  "cache_sha256": "e4dc1b8832eb79ae8c7399076da815586f7277eb3e50b20fef5231141bd93675",
+  "logged_transitions": 250210,
+  "eligible_starts": 227515,
+  "episode_count": 2347,
+  "source_directories": [
+    "/workspace/scratch/9884a9923021/work/DreamNav_BPTT_Contribution/data/flights-challenge/train",
+    "/workspace/scratch/9884a9923021/work/DreamNav_BPTT_Contribution/data/mpc-train-challenge/train"
+  ],
+  "seconds": 174.77106230800018,
+  "note": "Exact StartWindows arrays prepared on CPU; original data order and training math unchanged."
+}

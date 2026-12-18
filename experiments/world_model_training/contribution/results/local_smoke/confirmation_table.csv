@@ -1,0 +1,9 @@
+variant,seed,kind,checkpoint,success_rate,collision_rate,timeout_rate,mean_gp,episodes,mean_return
+legacy,0,final,legacy/seed0/ckpt-final,0.0,1.0,0.0,0.14089263267907115,2,-31.269608923254815
+conditional,0,final,conditional/seed0/ckpt-final,0.0,1.0,0.0,0.17390070301235255,2,-25.71548484157668
+weighted,0,final,weighted/seed0/ckpt-final,0.0,1.0,0.0,0.18338720885769869,2,-26.112186273570465
+conditional_weighted,0,final,conditional_weighted/seed0/ckpt-final,0.0,1.0,0.0,0.38170168039490115,2,-14.303125513015544
+legacy,0,selected,legacy/seed0/ckpt-i000100,0.0,1.0,0.0,0.14089263267907115,2,-31.269608923254815
+conditional,0,selected,conditional/seed0/ckpt-i000100,0.0,1.0,0.0,0.17390070301235255,2,-25.71548484157668
+weighted,0,selected,weighted/seed0/ckpt-i000100,0.0,1.0,0.0,0.18338720885769869,2,-26.112186273570465
+conditional_weighted,0,selected,conditional_weighted/seed0/ckpt-i000025,0.0,1.0,0.0,0.07320900134218969,2,-28.032283377533602

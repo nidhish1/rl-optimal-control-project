@@ -1,0 +1,85 @@
+{
+  "complete": true,
+  "spec": {
+    "schema_version": 1,
+    "courses": {
+      "scenario": "challenge",
+      "split": "val",
+      "course_start": 1459080,
+      "episodes": 2,
+      "layout_ids": [
+        1459080,
+        1459081
+      ],
+      "max_steps": 600,
+      "controller": "policy+subgoal",
+      "controller_seed": 0
+    },
+    "checkpoint": "legacy/seed0/ckpt-i000100",
+    "policy_sha256": "f07b96e5243722955934f5d910ea3e08f323ee5d09362e4b9de1e2e2ca326300",
+    "training_sha256": "3eae5903cb46b27298d95434d0fb7d131e806658c80a49b1e6631189437c727a",
+    "run_sha256": "f665efc17e9ea16d8af03d88e4e0bc952208a6106d55c090e731d7407d669acf",
+    "env_config": {
+      "physics_hz": 240,
+      "control_hz": 60,
+      "navigation_hz": 10,
+      "max_steps": 600,
+      "waypoints": 3,
+      "scenario": "challenge",
+      "max_speed_xy": 0.8,
+      "max_speed_z": 0.4,
+      "max_yaw_rate": 0.6,
+      "lidar_range": 5.0,
+      "goal_radius": 0.3,
+      "progress_weight": 5.0,
+      "collision_weight": 20.0,
+      "smoothness_weight": 0.03,
+      "clearance_weight": 0.1,
+      "clearance_distance": 0.3,
+      "time_cost": 0.01,
+      "goal_bonus": 5.0
+    }
+  },
+  "episodes": 2,
+  "mean_gp": 0.26648369554187595,
+  "success_rate": 0.0,
+  "collision_rate": 1.0,
+  "timeout_rate": 0.0,
+  "courses": [
+    {
+      "layout_id": 1459080,
+      "success": false,
+      "collision": true,
+      "timeout": false,
+      "gp": 0.24003665402541832,
+      "return": -17.13248830773664,
+      "path_length_m": 5.145968015904146,
+      "duration_s": 9.5,
+      "latency_mean_ms": 0.3977353684269091,
+      "latency_p95_ms": 0.7948917997964595,
+      "deadline_miss_fraction": 0.0,
+      "waypoints_reached": 0.0
+    },
+    {
+      "layout_id": 1459081,
+      "success": false,
+      "collision": true,
+      "timeout": false,
+      "gp": 0.29293073705833356,
+      "return": -17.84081617071033,
+      "path_length_m": 6.580925665265088,
+      "duration_s": 11.5,
+      "latency_mean_ms": 0.4864787217585494,
+      "latency_p95_ms": 0.8309391002967458,
+      "deadline_miss_fraction": 0.0,
+      "waypoints_reached": 0.0
+    }
+  ],
+  "raw_sha256": {
+    "episodes.csv": "1cdc31b4311f66d14929f13f98c20ac194b108e9f5fc2c9774fc4ec726674ece",
+    "summary.json": "09f6e7f7cd95337237aab5444135e1bf3100a9055cf53eee4ca8bd8c5ac432c4",
+    "trajectories.npz": "d28e895fb2b8b2e857f577e73ced922724be8e46bd80bb605b49598713d01ee8",
+    "goal_progress.json": "75b96de043602e8051b9c8bf3add89e742bfedf0f3a85711bbc7662300331115"
+  },
+  "mean_return": -17.486652239223485
+}

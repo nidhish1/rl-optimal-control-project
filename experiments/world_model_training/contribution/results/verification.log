@@ -1,0 +1,21 @@
+.............................................................            [100%]
+=============================== warnings summary ===============================
+../../../../../opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/anyio/pytest_plugin.py:14
+  /opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/anyio/pytest_plugin.py:14: PytestRemovedIn10Warning: _pytest.python.CallSpec2 has been renamed to CallSpec.
+  The CallSpec2 alias will be removed in pytest 10.
+  Update imports to use CallSpec instead.
+  See https://docs.pytest.org/en/stable/deprecations.html#callspec2-renamed
+    from _pytest.python import CallSpec2
+
+tests/test_bptt_study_training.py::test_corrected_checkpoint_loads_in_existing_controller_and_flies_three_steps
+tests/test_bptt.py::test_train_bptt_writes_policy_checkpoints_that_fly
+  /workspace/scratch/9884a9923021/runtime_deps/gymnasium/spaces/box.py:297: UserWarning: [33mWARN: Box low's precision lowered by casting to float32, current low.dtype=float64[0m
+    gym.logger.warn(
+
+tests/test_bptt_study_training.py::test_corrected_checkpoint_loads_in_existing_controller_and_flies_three_steps
+tests/test_bptt.py::test_train_bptt_writes_policy_checkpoints_that_fly
+  /workspace/scratch/9884a9923021/runtime_deps/gymnasium/spaces/box.py:364: UserWarning: [33mWARN: Box high's precision lowered by casting to float32, current high.dtype=float64[0m
+    gym.logger.warn(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+61 passed, 5 warnings in 11.62s

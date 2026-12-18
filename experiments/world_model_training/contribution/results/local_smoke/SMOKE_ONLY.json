@@ -1,0 +1,18 @@
+{
+  "purpose": "Integration only",
+  "training_seeds": [
+    0
+  ],
+  "training_episodes": 32,
+  "actor_updates_per_arm": 100,
+  "imagined_transitions_per_arm": 51200,
+  "development_courses": 2,
+  "full_mission_step_limit": 600,
+  "confirmation_pipeline_tested_on_two_extra_courses": true,
+  "scientific_final_confirmation_flown": false,
+  "reserved_final_courses_untouched": [
+    1440000,
+    1440149
+  ],
+  "interpretation": "Verifies all four trainers, checkpoint loads, full simulator episodes, matched evaluation and output generation. It cannot establish a navigation advantage or prevention of late collapse."
+}

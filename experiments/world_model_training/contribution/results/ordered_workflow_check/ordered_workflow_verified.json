@@ -1,0 +1,90 @@
+{
+  "complete": true,
+  "integration_test_only": true,
+  "elapsed_seconds": 93.22910198699992,
+  "python_executable": "/workspace/scratch/9884a9923021/work/DreamNav_BPTT_Contribution/.venv/bin/python",
+  "training_run_count": 4,
+  "command": [
+    "/workspace/scratch/9884a9923021/work/DreamNav_BPTT_Contribution/.venv/bin/python",
+    "/workspace/scratch/9884a9923021/work/DreamNav_BPTT_Contribution/contribution/verify_ordered_workflow.py",
+    "--output",
+    "/workspace/scratch/9884a9923021/work/DreamNav_BPTT_Contribution/contribution/results/ordered_workflow_check"
+  ],
+  "working_directory": "/tmp",
+  "runtime": {
+    "python": "3.12.12",
+    "torch": "2.14.0+cpu",
+    "numpy": "2.5.5",
+    "device": "cpu",
+    "training_threads": 1
+  },
+  "training_settings": {
+    "variants": [
+      "legacy",
+      "conditional",
+      "weighted",
+      "conditional_weighted"
+    ],
+    "seeds": [
+      0
+    ],
+    "updates_per_variant": 100,
+    "batch_size": 32,
+    "horizon": 16,
+    "checkpoint_updates": [
+      0,
+      25,
+      100
+    ],
+    "dataset": "/workspace/scratch/9884a9923021/work/DreamNav_BPTT_Contribution/contribution/smoke_data/challenge/train",
+    "recorded_episode_files": 32,
+    "prediction_checkpoint": "/workspace/scratch/9884a9923021/work/DreamNav_BPTT_Contribution/runs/world-v2-matrix/mixed+mpc-lead5/seed0/world-cal.pt"
+  },
+  "evaluation_settings": {
+    "development_courses": [
+      1459080,
+      1459081
+    ],
+    "confirmation_courses": [
+      1459090,
+      1459091
+    ],
+    "max_steps_per_flight": 600
+  },
+  "quantization_settings": {
+    "variant": "conditional",
+    "selected_by": "frozen development rule",
+    "courses": [
+      1459100,
+      1459101
+    ],
+    "precision_versions": [
+      "fp32",
+      "int8"
+    ],
+    "benchmark_repeats": 10,
+    "benchmark_warmups_per_model": 25,
+    "timing_interpretation": "integration only; not a controlled performance claim",
+    "selected_update": 100
+  },
+  "training_report": "REPORT.md",
+  "policy_quantization_report": "policy_quantization/REPORT.md",
+  "policy_quantization_complete": true,
+  "stages_in_order": [
+    "calculation_check",
+    "policy_training",
+    "development_flights",
+    "frozen_selection",
+    "confirmation_flights",
+    "training_report",
+    "selected_policy_quantization",
+    "paired_precision_flights",
+    "quantization_report"
+  ],
+  "actual_flight_counts": {
+    "development": 32,
+    "confirmation": 8,
+    "policy_precision_flights": 4,
+    "total": 44
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "verification_date": "2026-12-14",
+  "unit_tests": {
+    "tests": "93",
+    "errors": "0",
+    "failures": "0",
+    "skipped": "0",
+    "time": "18.026"
+  },
+  "counts_by_module": {
+    "test_archive": 8,
+    "test_install": 8,
+    "test_quantization": 12,
+    "test_recovery": 43,
+    "test_workflow": 22
+  },
+  "corrected_math_tests": {
+    "passed": 23,
+    "failures": 0,
+    "source": "Original tests/test_bptt_consistency.py; observed terminal run before packaging"
+  },
+  "original_source_contract_files": 38,
+  "original_source_unchanged": true,
+  "full_hpc_experiment_run_locally": false,
+  "live_slurm_submission_performed": false,
+  "note": "Integration flights are explicitly test-only; they do not count toward the 450 production flights."
+}
