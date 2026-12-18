@@ -1,0 +1,13 @@
+{
+  "scenario": "challenge",
+  "split": "val",
+  "course_start": 1459080,
+  "episodes": 2,
+  "layout_ids": [
+    1459080,
+    1459081
+  ],
+  "max_steps": 600,
+  "controller": "policy+subgoal",
+  "controller_seed": 0
+}

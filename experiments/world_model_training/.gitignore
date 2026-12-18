@@ -1,0 +1,22 @@
+# Isolated research snapshot: keep source, metadata, and recorded evidence.
+.venv/
+.venv.incomplete-*/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+.DS_Store
+.cache/
+.build/
+.tools/
+.python/
+dist/
+build/
+workflow/
+logs/
+# The original large recorded-flight datasets are supplied separately.
+/data/**/*.npz
+# Do not add future LaTeX build temporaries.
+/report/*.aux
+/report/*.log
+/report/*.out

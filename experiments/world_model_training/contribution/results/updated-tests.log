@@ -1,0 +1,58 @@
+........................................................................ [ 84%]
+.............                                                            [100%]
+=============================== warnings summary ===============================
+../../../../../opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/anyio/pytest_plugin.py:14
+  /opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/anyio/pytest_plugin.py:14: PytestRemovedIn10Warning: _pytest.python.CallSpec2 has been renamed to CallSpec.
+  The CallSpec2 alias will be removed in pytest 10.
+  Update imports to use CallSpec instead.
+  See https://docs.pytest.org/en/stable/deprecations.html#callspec2-renamed
+    from _pytest.python import CallSpec2
+
+tests/test_bptt_study_training.py::test_corrected_checkpoint_loads_in_existing_controller_and_flies_three_steps
+tests/test_bptt.py::test_train_bptt_writes_policy_checkpoints_that_fly
+  /workspace/scratch/9884a9923021/runtime_deps/gymnasium/spaces/box.py:297: UserWarning: [33mWARN: Box low's precision lowered by casting to float32, current low.dtype=float64[0m
+    gym.logger.warn(
+
+tests/test_bptt_study_training.py::test_corrected_checkpoint_loads_in_existing_controller_and_flies_three_steps
+tests/test_bptt.py::test_train_bptt_writes_policy_checkpoints_that_fly
+  /workspace/scratch/9884a9923021/runtime_deps/gymnasium/spaces/box.py:364: UserWarning: [33mWARN: Box high's precision lowered by casting to float32, current high.dtype=float64[0m
+    gym.logger.warn(
+
+tests/test_quantization.py::test_conversion_preserves_source_and_all_prediction_heads
+tests/test_quantization.py::test_safe_checkpoint_roundtrip_and_standard_loader[None]
+tests/test_quantization.py::test_safe_checkpoint_roundtrip_and_standard_loader[None]
+tests/test_quantization.py::test_safe_checkpoint_roundtrip_and_standard_loader[5]
+tests/test_quantization.py::test_safe_checkpoint_roundtrip_and_standard_loader[5]
+tests/test_quantization.py::test_quantized_model_runs_unchanged_cem_planner
+  /workspace/scratch/9884a9923021/work/DreamNav_BPTT_Contribution/dreamnav/quantization.py:59: DeprecationWarning: torch.ao.quantization is deprecated and will be removed in 2.10. 
+  For migrations of users: 
+  1. Eager mode quantization (torch.ao.quantization.quantize, torch.ao.quantization.quantize_dynamic), please migrate to use torchao eager mode quantize_ API instead 
+  2. FX graph mode quantization (torch.ao.quantization.quantize_fx.prepare_fx,torch.ao.quantization.quantize_fx.convert_fx, please migrate to use torchao pt2e quantization API instead (prepare_pt2e, convert_pt2e) 
+  3. pt2e quantization has been migrated to torchao (https://github.com/pytorch/ao/tree/main/torchao/quantization/pt2e) 
+  see https://github.com/pytorch/ao/issues/2259 for more details
+    quantized = torch.ao.quantization.quantize_dynamic(
+
+tests/test_quantization.py::test_conversion_preserves_source_and_all_prediction_heads
+tests/test_quantization.py::test_safe_checkpoint_roundtrip_and_standard_loader[None]
+tests/test_quantization.py::test_safe_checkpoint_roundtrip_and_standard_loader[None]
+tests/test_quantization.py::test_safe_checkpoint_roundtrip_and_standard_loader[5]
+tests/test_quantization.py::test_safe_checkpoint_roundtrip_and_standard_loader[5]
+tests/test_quantization.py::test_quantized_model_runs_unchanged_cem_planner
+  /workspace/scratch/9884a9923021/runtime_deps/torch/ao/quantization/quantize.py:570: DeprecationWarning: torch.ao.quantization is deprecated and will be removed in 2.10. 
+  For migrations of users: 
+  1. Eager mode quantization (torch.ao.quantization.quantize, torch.ao.quantization.quantize_dynamic), please migrate to use torchao eager mode quantize_ API instead 
+  2. FX graph mode quantization (torch.ao.quantization.quantize_fx.prepare_fx,torch.ao.quantization.quantize_fx.convert_fx, please migrate to use torchao pt2e quantization API instead (prepare_pt2e, convert_pt2e) 
+  3. pt2e quantization has been migrated to torchao (https://github.com/pytorch/ao/tree/main/torchao/quantization/pt2e) 
+  see https://github.com/pytorch/ao/issues/2259 for more details
+    convert(model, mapping, inplace=True)
+
+tests/test_quantization.py::test_conversion_preserves_source_and_all_prediction_heads
+  /workspace/scratch/9884a9923021/runtime_deps/torch/ao/nn/quantized/modules/utils.py:72: UserWarning: torch.quantize_per_tensor, torch.quantize_per_channel and other quantized tensor creation functions that produce tensors with dtype torch.quint8, torch.qint8, and torch.qint32 are deprecated and will be removed in a future PyTorch release. Please see https://github.com/pytorch/pytorch/issues/184982 for more information. (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/quantized/Quantizer.cpp:111.)
+    qweight = torch.quantize_per_tensor(
+
+tests/test_quantization.py::test_safe_checkpoint_roundtrip_and_standard_loader[None]
+  /workspace/scratch/9884a9923021/runtime_deps/torch/_utils.py:467: UserWarning: TypedStorage is deprecated. It will be removed in the future and UntypedStorage will be the only storage class. This should only matter to you if you are using storages directly.  To access UntypedStorage directly, use tensor.untyped_storage() instead of tensor.storage()
+    device=storage.device,
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+85 passed, 19 warnings in 13.64s

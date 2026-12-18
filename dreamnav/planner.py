@@ -33,7 +33,7 @@ class CEMPlanner:
         self.previous_action = torch.as_tensor(action, dtype=torch.float32, device=self.device)
 
     @torch.inference_mode()
-    def _rollout(self, observation, actions):
+    def _rollout(self, observation, actions, inspect=None):
         n, horizon, _ = actions.shape
         obs = observation[None].expand(n, -1)
         hidden = None if self.hidden is None else self.hidden.expand(-1, n, -1).contiguous()
@@ -48,11 +48,13 @@ class CEMPlanner:
             risk = torch.sigmoid(logits)
             finite = torch.isfinite(prediction).all(-1) & torch.isfinite(risk)
             # Reject implausible forecasts that could inflate the score.
-            plausible = ((prediction[:, 41:44] - obs[:, 41:44]).norm(dim=-1) < .6)
-            plausible &= (prediction[:, 32:35].norm(dim=-1) < 4)
-            plausible &= (prediction[:, :32].min(-1).values > -.25)
-            plausible &= (prediction[:, :32].max(-1).values < cfg.lidar_range + .5)
-            valid &= finite & plausible
+            displacement = (prediction[:, 41:44] - obs[:, 41:44]).norm(dim=-1) < .6
+            speed = prediction[:, 32:35].norm(dim=-1) < 4
+            above_min = prediction[:, :32].min(-1).values > -.25
+            below_max = prediction[:, :32].max(-1).values < cfg.lidar_range + .5
+            if inspect is not None:
+                inspect(k + 1, valid, (finite, displacement, speed, above_min, below_max))
+            valid &= finite & displacement & speed & above_min & below_max
             prediction = torch.nan_to_num(prediction)
             risk = torch.nan_to_num(risk, nan=1.)
             progress = obs[:, 41:44].norm(dim=-1) - prediction[:, 41:44].norm(dim=-1)

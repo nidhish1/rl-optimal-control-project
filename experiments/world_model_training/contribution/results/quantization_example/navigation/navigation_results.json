@@ -1,0 +1,119 @@
+{
+  "courses": 5,
+  "arms": {
+    "fp32": {
+      "episodes": 5,
+      "successes": 3,
+      "collisions": 2,
+      "timeouts": 0,
+      "mean_decision_latency_ms": 38.16346371326501,
+      "mean_waypoints_reached": 2.2,
+      "mean_deadline_miss_fraction": 0.006040226595635393,
+      "total_decisions": 500,
+      "mean_simulated_duration_s": 10.0
+    },
+    "int8": {
+      "episodes": 5,
+      "successes": 5,
+      "collisions": 0,
+      "timeouts": 0,
+      "mean_decision_latency_ms": 35.28831325928449,
+      "mean_waypoints_reached": 3.0,
+      "mean_deadline_miss_fraction": 0.003231162196679438,
+      "total_decisions": 615,
+      "mean_simulated_duration_s": 12.3
+    }
+  },
+  "pairs": [
+    {
+      "layout_id": 1431000,
+      "fp32_success": true,
+      "int8_success": true,
+      "fp32_collision": false,
+      "int8_collision": false,
+      "fp32_timeout": false,
+      "int8_timeout": false,
+      "fp32_latency_mean_ms": 34.63113286765667,
+      "int8_latency_mean_ms": 35.522410682769674,
+      "latency_change_ms_int8_minus_fp32": 0.891277815113007,
+      "latency_ratio_fp32_over_int8": 0.9749094220245214,
+      "fp32_waypoints_reached": 3,
+      "int8_waypoints_reached": 3
+    },
+    {
+      "layout_id": 1431001,
+      "fp32_success": true,
+      "int8_success": true,
+      "fp32_collision": false,
+      "int8_collision": false,
+      "fp32_timeout": false,
+      "int8_timeout": false,
+      "fp32_latency_mean_ms": 36.11310715043339,
+      "int8_latency_mean_ms": 32.10563206481623,
+      "latency_change_ms_int8_minus_fp32": -4.007475085617166,
+      "latency_ratio_fp32_over_int8": 1.1248215602024811,
+      "fp32_waypoints_reached": 3,
+      "int8_waypoints_reached": 3
+    },
+    {
+      "layout_id": 1431002,
+      "fp32_success": true,
+      "int8_success": true,
+      "fp32_collision": false,
+      "int8_collision": false,
+      "fp32_timeout": false,
+      "int8_timeout": false,
+      "fp32_latency_mean_ms": 37.566664014914736,
+      "int8_latency_mean_ms": 36.26543517164145,
+      "latency_change_ms_int8_minus_fp32": -1.301228843273286,
+      "latency_ratio_fp32_over_int8": 1.0358806901699833,
+      "fp32_waypoints_reached": 3,
+      "int8_waypoints_reached": 3
+    },
+    {
+      "layout_id": 1431003,
+      "fp32_success": false,
+      "int8_success": true,
+      "fp32_collision": true,
+      "int8_collision": false,
+      "fp32_timeout": false,
+      "int8_timeout": false,
+      "fp32_latency_mean_ms": 44.07940666664937,
+      "int8_latency_mean_ms": 39.16336799999411,
+      "latency_change_ms_int8_minus_fp32": -4.916038666655261,
+      "latency_ratio_fp32_over_int8": 1.125526452848897,
+      "fp32_waypoints_reached": 1,
+      "int8_waypoints_reached": 3
+    },
+    {
+      "layout_id": 1431004,
+      "fp32_success": false,
+      "int8_success": true,
+      "fp32_collision": true,
+      "int8_collision": false,
+      "fp32_timeout": false,
+      "int8_timeout": false,
+      "fp32_latency_mean_ms": 38.42700786667087,
+      "int8_latency_mean_ms": 33.38472037720103,
+      "latency_change_ms_int8_minus_fp32": -5.042287489469842,
+      "latency_ratio_fp32_over_int8": 1.1510357862069531,
+      "fp32_waypoints_reached": 1,
+      "int8_waypoints_reached": 3
+    }
+  ],
+  "paired": {
+    "success_gained": 2,
+    "success_lost": 0,
+    "collision_added": 0,
+    "collision_removed": 2,
+    "mean_latency_change_ms_int8_minus_fp32": -2.8751504539805097,
+    "ratio_of_course_mean_latencies_fp32_over_int8": 1.0814759955471676,
+    "median_course_latency_ratio_fp32_over_int8": 1.1248215602024811
+  },
+  "latency_definition": "Time around route context update and controller.act in run_episode; excludes simulator stepping, recurrent-state update after the action, checkpoint loading and environment construction. Each course receives equal weight.",
+  "inference_limit": "This is a validation pilot on one pair of checkpoints. It does not establish unchanged navigation quality or performance on other CPUs. No confidence interval or significance claim is computed.",
+  "schema_version": 1,
+  "complete": true,
+  "output": "/workspace/scratch/9884a9923021/work/DreamNav_BPTT_Contribution/runs/quantization/cpu-int8/navigation",
+  "spec": "spec.json"
+}

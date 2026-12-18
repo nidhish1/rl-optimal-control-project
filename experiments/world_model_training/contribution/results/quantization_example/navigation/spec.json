@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "experiment": "paired_fp32_int8_navigation_pilot",
+  "created_utc": "2026-12-09T18:09:41.727890+00:00",
+  "courses": {
+    "scenario": "challenge",
+    "split": "val",
+    "course_start": 1431000,
+    "episodes": 5,
+    "layout_ids": [
+      1431000,
+      1431001,
+      1431002,
+      1431003,
+      1431004
+    ],
+    "max_steps": 600,
+    "controller": "mpc+subgoal",
+    "controller_seed_rule": "absolute course ID",
+    "order_rule": "FP32 then INT8 on even pair indices; INT8 then FP32 on odd pair indices"
+  },
+  "env_config": {
+    "physics_hz": 240,
+    "control_hz": 60,
+    "navigation_hz": 10,
+    "max_steps": 600,
+    "waypoints": 3,
+    "scenario": "challenge",
+    "max_speed_xy": 0.8,
+    "max_speed_z": 0.4,
+    "max_yaw_rate": 0.6,
+    "lidar_range": 5.0,
+    "goal_radius": 0.3,
+    "progress_weight": 5.0,
+    "collision_weight": 20.0,
+    "smoothness_weight": 0.03,
+    "clearance_weight": 0.1,
+    "clearance_distance": 0.3,
+    "time_cost": 0.01,
+    "goal_bonus": 5.0
+  },
+  "mpc_config": {
+    "horizon": 10,
+    "candidates": 128,
+    "elites": 16,
+    "iterations": 4,
+    "discount": 0.99,
+    "min_std": 0.08,
+    "risk_threshold": 0.85,
+    "collision_weight": null,
+    "valid_quorum": null,
+    "fallback_action": "hover"
+  },
+  "checkpoints": {
+    "fp32": {
+      "path": "/workspace/scratch/9884a9923021/work/DreamNav_BPTT_Contribution/runs/world-v2-matrix/mixed+mpc-lead5/seed0/world-cal.pt",
+      "sha256": "47598535a89ccd91f2519a1cb62373a9aee2d7548aa2fca6b9b47dbbd235e2d1",
+      "bytes": 422303
+    },
+    "int8": {
+      "path": "/workspace/scratch/9884a9923021/work/DreamNav_BPTT_Contribution/runs/quantization/cpu-int8/world-int8.pt",
+      "sha256": "479671a6d3393b42e8ab7f6c4d87f89fcae52b9af06f57f89f81c10fd708d7b4",
+      "bytes": 137973
+    }
+  },
+  "matched_checkpoint_metadata": {
+    "collision_a": 0.7083797342588894,
+    "collision_b": -2.424100203303861,
+    "checkpoint_risk_threshold": 0.23230453395898185,
+    "effective_risk_threshold": 0.23230453395898185,
+    "calibration": {
+      "data": [
+        "data/val-sparse-v2",
+        "data/val-challenge-v2",
+        "data/val-mpc-sparse",
+        "data/val-mpc-challenge"
+      ],
+      "transitions": 60322,
+      "positives": 282,
+      "nll_before": 0.018606847093549757,
+      "nll_after": 0.008996173773708873,
+      "uncalibrated_threshold": 0.85
+    },
+    "int8_export": {
+      "format": "dreamnav-gru-dynamic-int8-v1",
+      "engine": "x86",
+      "source_checkpoint": "runs/world-v2-matrix/mixed+mpc-lead5/seed0/world-cal.pt",
+      "source_sha256": "47598535a89ccd91f2519a1cb62373a9aee2d7548aa2fca6b9b47dbbd235e2d1",
+      "export_torch_version": "2.15.0+cpu"
+    }
+  },
+  "code_sha256": {
+    "quantized_navigation.py": "276a0ca89e28d2329a68dfac789de35cf95129434a0a08d441938405e1e47fc1",
+    "quantization.py": "bf32f7b52f47df77d9bfa2b9af45830dcf833508f993a63b559b573a229fe036",
+    "model.py": "af4d9faba260622d3e8e1312bb1adc6a134e659b09b20c930534bfa348a4cc9d",
+    "evaluate.py": "852245ae70b27acf31be07010ee0d50cb2a0f88fa6ef09dd0eb2dc84409d7f21",
+    "env.py": "edb6575dce56b301dc9c2b7ba9c3ee5ff31f2102f7a0e8750a122ef759ad6203",
+    "route_subgoals.py": "4cf6becb14d4a3fb7496f4fadb3d421b0b925403cae36607fa2277240c2713f1",
+    "planner.py": "9ab405e18d5826ad11ccf13a8cd13c1e9de28160fdbe8b298e383e427cbdaafc",
+    "config.py": "6394fb3914a6ab32ea50e12f23b2409cfd78375d00946775df0a177fa4bf54f8"
+  },
+  "runtime": {
+    "python": "3.12.16",
+    "torch": "2.15.0+cpu",
+    "numpy": "2.3.5",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "machine": "x86_64",
+    "processor": "",
+    "logical_cpus": 9,
+    "device": "cpu",
+    "torch_threads": 1,
+    "torch_interop_threads": 9,
+    "quantized_engine": "x86"
+  },
+  "privileged_inputs": [
+    "map A* path",
+    "true position"
+  ],
+  "note": "Pilot only. No significance or preserved-quality claim from five courses. Default full-mission limit is 600 steps; shorter runs check compatibility only."
+}

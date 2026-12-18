@@ -1,0 +1,94 @@
+{
+  "complete": true,
+  "frozen_sha256": "1c627ec8d8ccc5350c9471fb67953a20e135ea66fda17af82f513f72b56c926f",
+  "spec": {
+    "scenario": "challenge",
+    "split": "val",
+    "course_start": 1430010,
+    "episodes": 2,
+    "layout_ids": [
+      1430010,
+      1430011
+    ],
+    "max_steps": 600,
+    "controller": "policy+subgoal",
+    "controller_seed": 0
+  },
+  "runs": {
+    "legacy/seed0": {
+      "final": {
+        "evaluation": "evaluation/confirmation/legacy/seed0/final",
+        "checkpoint": "legacy/seed0/ckpt-final",
+        "policy_sha256": "f07b96e5243722955934f5d910ea3e08f323ee5d09362e4b9de1e2e2ca326300",
+        "success_rate": 0.0,
+        "collision_rate": 1.0,
+        "mean_gp": 0.14089263267907115
+      },
+      "selected": {
+        "evaluation": "evaluation/confirmation/legacy/seed0/final",
+        "checkpoint": "legacy/seed0/ckpt-final",
+        "policy_sha256": "f07b96e5243722955934f5d910ea3e08f323ee5d09362e4b9de1e2e2ca326300",
+        "success_rate": 0.0,
+        "collision_rate": 1.0,
+        "mean_gp": 0.14089263267907115,
+        "alias_of": "final"
+      }
+    },
+    "conditional/seed0": {
+      "final": {
+        "evaluation": "evaluation/confirmation/conditional/seed0/final",
+        "checkpoint": "conditional/seed0/ckpt-final",
+        "policy_sha256": "cc5102a8009e8eacb22d877748bf972203fb9a91cff5c3236e29bb2de6392ee3",
+        "success_rate": 0.0,
+        "collision_rate": 1.0,
+        "mean_gp": 0.17390070301235255
+      },
+      "selected": {
+        "evaluation": "evaluation/confirmation/conditional/seed0/final",
+        "checkpoint": "conditional/seed0/ckpt-final",
+        "policy_sha256": "cc5102a8009e8eacb22d877748bf972203fb9a91cff5c3236e29bb2de6392ee3",
+        "success_rate": 0.0,
+        "collision_rate": 1.0,
+        "mean_gp": 0.17390070301235255,
+        "alias_of": "final"
+      }
+    },
+    "weighted/seed0": {
+      "final": {
+        "evaluation": "evaluation/confirmation/weighted/seed0/final",
+        "checkpoint": "weighted/seed0/ckpt-final",
+        "policy_sha256": "640c93edb027371c8110c7623bfa9af261db7ca633e802b77720391bc4a70e78",
+        "success_rate": 0.0,
+        "collision_rate": 1.0,
+        "mean_gp": 0.18338720885769869
+      },
+      "selected": {
+        "evaluation": "evaluation/confirmation/weighted/seed0/final",
+        "checkpoint": "weighted/seed0/ckpt-final",
+        "policy_sha256": "640c93edb027371c8110c7623bfa9af261db7ca633e802b77720391bc4a70e78",
+        "success_rate": 0.0,
+        "collision_rate": 1.0,
+        "mean_gp": 0.18338720885769869,
+        "alias_of": "final"
+      }
+    },
+    "conditional_weighted/seed0": {
+      "final": {
+        "evaluation": "evaluation/confirmation/conditional_weighted/seed0/final",
+        "checkpoint": "conditional_weighted/seed0/ckpt-final",
+        "policy_sha256": "6c997f443548282cb9b0f286c1f532e426f4e1ff7f3c6c34a9183c284a352706",
+        "success_rate": 0.0,
+        "collision_rate": 1.0,
+        "mean_gp": 0.38170168039490115
+      },
+      "selected": {
+        "evaluation": "evaluation/confirmation/conditional_weighted/seed0/selected",
+        "checkpoint": "conditional_weighted/seed0/ckpt-i000025",
+        "policy_sha256": "52335313c770a0e57ea74e72757c023f76a3843e0563e83e231259d390c89e32",
+        "success_rate": 0.0,
+        "collision_rate": 1.0,
+        "mean_gp": 0.07320900134218969
+      }
+    }
+  }
+}

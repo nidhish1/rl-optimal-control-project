@@ -1,0 +1,129 @@
+{
+  "spec": {
+    "scenario": "challenge",
+    "split": "val",
+    "course_start": 1459080,
+    "episodes": 2,
+    "layout_ids": [
+      1459080,
+      1459081
+    ],
+    "max_steps": 600,
+    "controller": "policy+subgoal",
+    "controller_seed": 0
+  },
+  "checkpoints": [
+    {
+      "variant": "legacy",
+      "seed": 0,
+      "checkpoint": "ckpt-i000000",
+      "mean_gp": 0.011816328235700682,
+      "success_rate": 0.0
+    },
+    {
+      "variant": "legacy",
+      "seed": 0,
+      "checkpoint": "ckpt-i000025",
+      "mean_gp": 0.17000765767190973,
+      "success_rate": 0.0
+    },
+    {
+      "variant": "legacy",
+      "seed": 0,
+      "checkpoint": "ckpt-i000100",
+      "mean_gp": 0.26648369554187595,
+      "success_rate": 0.0
+    },
+    {
+      "variant": "legacy",
+      "seed": 0,
+      "checkpoint": "ckpt-final",
+      "mean_gp": 0.26648369554187595,
+      "success_rate": 0.0
+    },
+    {
+      "variant": "conditional",
+      "seed": 0,
+      "checkpoint": "ckpt-i000000",
+      "mean_gp": 0.011816328235700682,
+      "success_rate": 0.0
+    },
+    {
+      "variant": "conditional",
+      "seed": 0,
+      "checkpoint": "ckpt-i000025",
+      "mean_gp": 0.15695451635032837,
+      "success_rate": 0.0
+    },
+    {
+      "variant": "conditional",
+      "seed": 0,
+      "checkpoint": "ckpt-i000100",
+      "mean_gp": 0.19996091815575048,
+      "success_rate": 0.0
+    },
+    {
+      "variant": "conditional",
+      "seed": 0,
+      "checkpoint": "ckpt-final",
+      "mean_gp": 0.19996091815575048,
+      "success_rate": 0.0
+    },
+    {
+      "variant": "weighted",
+      "seed": 0,
+      "checkpoint": "ckpt-i000000",
+      "mean_gp": 0.011816328235700682,
+      "success_rate": 0.0
+    },
+    {
+      "variant": "weighted",
+      "seed": 0,
+      "checkpoint": "ckpt-i000025",
+      "mean_gp": 0.18447061643338525,
+      "success_rate": 0.0
+    },
+    {
+      "variant": "weighted",
+      "seed": 0,
+      "checkpoint": "ckpt-i000100",
+      "mean_gp": 0.19451692717621227,
+      "success_rate": 0.0
+    },
+    {
+      "variant": "weighted",
+      "seed": 0,
+      "checkpoint": "ckpt-final",
+      "mean_gp": 0.19451692717621227,
+      "success_rate": 0.0
+    },
+    {
+      "variant": "conditional_weighted",
+      "seed": 0,
+      "checkpoint": "ckpt-i000000",
+      "mean_gp": 0.011816328235700682,
+      "success_rate": 0.0
+    },
+    {
+      "variant": "conditional_weighted",
+      "seed": 0,
+      "checkpoint": "ckpt-i000025",
+      "mean_gp": 0.17031795679722234,
+      "success_rate": 0.0
+    },
+    {
+      "variant": "conditional_weighted",
+      "seed": 0,
+      "checkpoint": "ckpt-i000100",
+      "mean_gp": 0.2656804080979639,
+      "success_rate": 0.0
+    },
+    {
+      "variant": "conditional_weighted",
+      "seed": 0,
+      "checkpoint": "ckpt-final",
+      "mean_gp": 0.2656804080979639,
+      "success_rate": 0.0
+    }
+  ]
+}

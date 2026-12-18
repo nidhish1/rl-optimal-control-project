@@ -1,0 +1,134 @@
+{
+  "schema_version": 1,
+  "complete": true,
+  "integration_test": true,
+  "exports": [
+    {
+      "seed": 0,
+      "source_sha256": "cc5102a8009e8eacb22d877748bf972203fb9a91cff5c3236e29bb2de6392ee3",
+      "fp32_bytes": 316927,
+      "int8_bytes": 83839,
+      "size_reduction_percent": 73.54627406311232,
+      "safe_reload_exact": true,
+      "normalization_unchanged": true,
+      "int8_sha256": "fbb09f5657c2648af3b729aea590d694dc80f957f9558dd9fc7e1550374133b3"
+    }
+  ],
+  "benchmarks": [
+    {
+      "seed": 0,
+      "timings": [
+        {
+          "batch": 1,
+          "repeats": 10,
+          "warmup_calls_per_model": 25,
+          "input": "fixed synthetic normalized observations; action changes are not task accuracy",
+          "action_absolute_change_mean": 0.0030650608241558075,
+          "action_absolute_change_max": 0.008965954184532166,
+          "fp32_median_ms": 0.0269745,
+          "fp32_p95_ms": 0.03929935,
+          "int8_median_ms": 0.0586765,
+          "int8_p95_ms": 0.17758244999999995,
+          "fp32_over_int8_time_ratio": 0.45971555903982003
+        },
+        {
+          "batch": 128,
+          "repeats": 10,
+          "warmup_calls_per_model": 25,
+          "input": "fixed synthetic normalized observations; action changes are not task accuracy",
+          "action_absolute_change_mean": 0.005315782967954874,
+          "action_absolute_change_max": 0.028096258640289307,
+          "fp32_median_ms": 0.444388,
+          "fp32_p95_ms": 0.6057160499999997,
+          "int8_median_ms": 0.3367705,
+          "int8_p95_ms": 0.4616027,
+          "fp32_over_int8_time_ratio": 1.319557384034528
+        }
+      ]
+    }
+  ],
+  "navigation": {
+    "arms": {
+      "fp32": {
+        "flights": 2,
+        "successes": 0,
+        "collisions": 1,
+        "timeouts": 1,
+        "mean_decision_ms": 0.5204649969488462,
+        "mean_waypoints": 0.5
+      },
+      "int8": {
+        "flights": 2,
+        "successes": 0,
+        "collisions": 1,
+        "timeouts": 1,
+        "mean_decision_ms": 0.5451499691704005,
+        "mean_waypoints": 0.5
+      }
+    },
+    "per_seed": [
+      {
+        "seed": 0,
+        "precision": "fp32",
+        "flights": 2,
+        "successes": 0,
+        "collisions": 1,
+        "timeouts": 1
+      },
+      {
+        "seed": 0,
+        "precision": "int8",
+        "flights": 2,
+        "successes": 0,
+        "collisions": 1,
+        "timeouts": 1
+      }
+    ],
+    "paired_int8_minus_fp32": {
+      "success": {
+        "n_courses": 2,
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "wins": 0,
+        "losses": 0,
+        "ties": 2,
+        "bootstrap_samples": 10000,
+        "uncertainty": "Course bootstrap after averaging training seeds; not uncertainty over all possible training seeds."
+      },
+      "collision": {
+        "n_courses": 2,
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "wins": 0,
+        "losses": 0,
+        "ties": 2,
+        "bootstrap_samples": 10000,
+        "uncertainty": "Course bootstrap after averaging training seeds; not uncertainty over all possible training seeds."
+      },
+      "timeout": {
+        "n_courses": 2,
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "wins": 0,
+        "losses": 0,
+        "ties": 2,
+        "bootstrap_samples": 10000,
+        "uncertainty": "Course bootstrap after averaging training seeds; not uncertainty over all possible training seeds."
+      }
+    },
+    "course_count": 2,
+    "training_seeds": [
+      0
+    ],
+    "latency_definition": "Mean of each seed/course flight's mean controller decision time; includes route-target update and action choice, excludes physics stepping. Equal weight per seed/course. Models may visit different states after rounding."
+  }
+}

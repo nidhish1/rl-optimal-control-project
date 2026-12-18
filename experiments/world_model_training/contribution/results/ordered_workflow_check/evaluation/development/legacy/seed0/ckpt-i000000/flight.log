@@ -1,0 +1,10 @@
+/workspace/scratch/9884a9923021/work/DreamNav_BPTT_Contribution/.venv/lib/python3.12/site-packages/gymnasium/spaces/box.py:297: UserWarning: [33mWARN: Box low's precision lowered by casting to float32, current low.dtype=float64[0m
+  gym.logger.warn(
+/workspace/scratch/9884a9923021/work/DreamNav_BPTT_Contribution/.venv/lib/python3.12/site-packages/gymnasium/spaces/box.py:364: UserWarning: [33mWARN: Box high's precision lowered by casting to float32, current high.dtype=float64[0m
+  gym.logger.warn(
+{"controller": "policy+subgoal", "layout_id": 1459080, "success": false, "collision": false, "timeout": true, "waypoints_reached": 0, "path_length_m": 4.9991792822517995, "duration_s": 60.0, "return": -16.018935934918662, "latency_mean_ms": 0.4971547866603032, "latency_p95_ms": 0.7408475500369601, "deadline_miss_fraction": 0.0, "fallbacks": 0, "fallbacks_no_valid": 0, "fallbacks_risk": 0, "fallbacks_non_finite": 0, "training_transitions": 0, "rule_hovers": 0, "vetoed_steps": 0}
+{"controller": "policy+subgoal", "layout_id": 1459081, "success": false, "collision": true, "timeout": false, "waypoints_reached": 0, "path_length_m": 1.3720492295393996, "duration_s": 10.1, "return": -23.805106474073796, "latency_mean_ms": 0.5313325643535538, "latency_p95_ms": 0.65889799998331, "deadline_miss_fraction": 0.0, "fallbacks": 0, "fallbacks_no_valid": 0, "fallbacks_risk": 0, "fallbacks_non_finite": 0, "training_transitions": 0, "rule_hovers": 0, "vetoed_steps": 0}
+/workspace/scratch/9884a9923021/work/DreamNav_BPTT_Contribution/.venv/lib/python3.12/site-packages/gymnasium/spaces/box.py:297: UserWarning: [33mWARN: Box low's precision lowered by casting to float32, current low.dtype=float64[0m
+  gym.logger.warn(
+/workspace/scratch/9884a9923021/work/DreamNav_BPTT_Contribution/.venv/lib/python3.12/site-packages/gymnasium/spaces/box.py:364: UserWarning: [33mWARN: Box high's precision lowered by casting to float32, current high.dtype=float64[0m
+  gym.logger.warn(

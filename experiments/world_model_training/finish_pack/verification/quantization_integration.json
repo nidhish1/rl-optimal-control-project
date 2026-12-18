@@ -1,0 +1,30 @@
+{
+  "actual_cli_smoke": "passed",
+  "real_simulator": true,
+  "actual_training_cache": true,
+  "original_policy_checkpoint": true,
+  "arms": [
+    "fp32",
+    "static_ptq",
+    "qat_int8"
+  ],
+  "completed_test_flights": 3,
+  "steps_per_flight": 8,
+  "qat_test_updates": 8,
+  "artifact_files_unchanged_on_repeat": 20,
+  "production_rejects_smoke": true,
+  "project_source_identity": "not modified",
+  "runtime": {
+    "cpu": "AMD EPYC 9V74 80-Core Processor",
+    "device": "cpu",
+    "hostname": "47cf15407ca6",
+    "machine": "x86_64",
+    "numpy": "2.3.5",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.12.16",
+    "slurm_job_id": null,
+    "torch": "2.14.0+cpu",
+    "torch_threads": 1
+  },
+  "note": "This is execution verification only, not scientific navigation or training results."
+}

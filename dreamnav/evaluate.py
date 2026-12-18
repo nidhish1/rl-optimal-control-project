@@ -150,6 +150,8 @@ def evaluate(config, output, controllers, world=None, ppo=None, mpc_config=None,
                         scene = {"layout_id": row["layout_id"], "goals": env.goals.tolist(),
                                  "obstacles": [{"center": center.tolist(), "half_extents": half.tolist()}
                                                for center, half in env.obstacles]}
+                        if env.bypass is not None:
+                            scene["bypass"] = env.bypass.tolist()
                     print(json.dumps(row), flush=True)
             finally:
                 controller.close()
@@ -193,6 +195,12 @@ def evaluate(config, output, controllers, world=None, ppo=None, mpc_config=None,
         center, half = np.asarray(obstacle["center"]), np.asarray(obstacle["half_extents"])
         ax.add_patch(Rectangle(center[:2] - half[:2], 2 * half[0], 2 * half[1], facecolor="#cbd5e1", edgecolor="#64748b"))
     goals = np.asarray(scene["goals"])
+    if "bypass" in scene:
+        start = paths[f"{controllers[0]}_0"][0]
+        direct = np.array([start, goals[0]])
+        bypass = np.array([start, scene["bypass"], goals[0]])
+        ax.plot(*direct[:, :2].T, "k:", label="Direct leg")
+        ax.plot(*bypass[:, :2].T, "--", color="gray", label="Clear lateral route")
     ax.scatter(goals[:, 0], goals[:, 1], marker="*", s=100, color="#087f5b", label="Waypoints", zorder=5)
     for name in controllers:
         path = paths[f"{name}_0"]

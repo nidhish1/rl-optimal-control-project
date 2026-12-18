@@ -1,0 +1,315 @@
+{
+  "schema_version": 1,
+  "selection_rule": "maximum development mean_gp; ties: fewer actor iterations, then checkpoint label",
+  "expected_seeds": [
+    0
+  ],
+  "shared_config": {
+    "world_sha256": "47598535a89ccd91f2519a1cb62373a9aee2d7548aa2fca6b9b47dbbd235e2d1",
+    "data_sha256": "c3357d3b52e89b58a53c06f01951201bf18a20ae8b606d4ceda18803015246f1",
+    "source_sha256": "da32e855fdf5fd0df343ad7b927642a57015aaa03aa748dfde022968fd912600",
+    "n": 32,
+    "horizon": 16,
+    "iterations": 100,
+    "actor_lr": 0.0003,
+    "critic_lr": 0.0003,
+    "gamma": 0.99,
+    "lam": 0.95,
+    "scenario": "challenge",
+    "subgoal": true,
+    "env_config": {
+      "physics_hz": 240,
+      "control_hz": 60,
+      "navigation_hz": 10,
+      "max_steps": 600,
+      "waypoints": 3,
+      "scenario": "challenge",
+      "max_speed_xy": 0.8,
+      "max_speed_z": 0.4,
+      "max_yaw_rate": 0.6,
+      "lidar_range": 5.0,
+      "goal_radius": 0.3,
+      "progress_weight": 5.0,
+      "collision_weight": 20.0,
+      "smoothness_weight": 0.03,
+      "clearance_weight": 0.1,
+      "clearance_distance": 0.3,
+      "time_cost": 0.01,
+      "goal_bonus": 5.0
+    },
+    "device": "cpu",
+    "threads": 1,
+    "critic_epochs": 5,
+    "critic_minibatches": 4,
+    "runtime": {
+      "python": "3.12.12",
+      "torch": "2.14.0+cpu",
+      "numpy": "2.5.5",
+      "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+      "device": ""
+    }
+  },
+  "development_spec": {
+    "scenario": "challenge",
+    "split": "val",
+    "course_start": 1459080,
+    "episodes": 2,
+    "layout_ids": [
+      1459080,
+      1459081
+    ],
+    "max_steps": 600,
+    "controller": "policy+subgoal",
+    "controller_seed": 0
+  },
+  "development_spec_sha256": "db598ecd62a8265d2c5be7823e59ee5019744f2e005a5f28ff3a60d3bde430a1",
+  "development_records": [
+    {
+      "checkpoint": "legacy/seed0/ckpt-i000000",
+      "policy_sha256": "432fdd264c93f2c0aedd4fe3999dc9ad7eaf59ffaa0743ce4a10c962d7aebc07",
+      "training_sha256": "0e06fd22bf3af1ed64f8bf2df14c8c93359641fe091026fe62ed9387a8691a59",
+      "evaluation": "evaluation/development/legacy/seed0/ckpt-i000000",
+      "metrics_sha256": "6aa0d58e353661eb732d7d2c9d6e07f17757a95284199e87a568f888db8db576",
+      "iterations": 0,
+      "mean_gp": 0.011816328235700682
+    },
+    {
+      "checkpoint": "legacy/seed0/ckpt-i000025",
+      "policy_sha256": "d789744cdcc873a73c7b795f260506be9b1ec054b96a31add8c2f9b4dec940eb",
+      "training_sha256": "80263412d3efc583b40e715f739e6896dacdd9a2d4b01a17b34031574287a36f",
+      "evaluation": "evaluation/development/legacy/seed0/ckpt-i000025",
+      "metrics_sha256": "c9026c18c6461260817aa7ee8df6f7d2b1755b1960307ff8a4fcc87df3a75cff",
+      "iterations": 25,
+      "mean_gp": 0.17000765767190973
+    },
+    {
+      "checkpoint": "legacy/seed0/ckpt-i000100",
+      "policy_sha256": "f07b96e5243722955934f5d910ea3e08f323ee5d09362e4b9de1e2e2ca326300",
+      "training_sha256": "3eae5903cb46b27298d95434d0fb7d131e806658c80a49b1e6631189437c727a",
+      "evaluation": "evaluation/development/legacy/seed0/ckpt-i000100",
+      "metrics_sha256": "88429b594e5a655522e363b7d884e1358f341aa397bdf19287914e30580bd086",
+      "iterations": 100,
+      "mean_gp": 0.26648369554187595
+    },
+    {
+      "checkpoint": "legacy/seed0/ckpt-final",
+      "policy_sha256": "f07b96e5243722955934f5d910ea3e08f323ee5d09362e4b9de1e2e2ca326300",
+      "training_sha256": "84aa6b75fd6988aae65b64e9747b7c2dc4169bd06bd57e2fb9784e1b2cce08c4",
+      "evaluation": "evaluation/development/legacy/seed0/ckpt-final",
+      "metrics_sha256": "9c6493d14434bf5fa5697f0410f05b19fbdd03c4d1b744206566c98b9cc2c34b",
+      "iterations": 100,
+      "mean_gp": 0.26648369554187595
+    },
+    {
+      "checkpoint": "conditional/seed0/ckpt-i000000",
+      "policy_sha256": "432fdd264c93f2c0aedd4fe3999dc9ad7eaf59ffaa0743ce4a10c962d7aebc07",
+      "training_sha256": "e6f10e17b3168e8fcc9881ea277ce09411fb6e5059bdc4dd9ab2a7d5ed2647c2",
+      "evaluation": "evaluation/development/conditional/seed0/ckpt-i000000",
+      "metrics_sha256": "940670d963886004bcd9982b5de30099a23f8a07dbc0152314f3cef2261dd95e",
+      "iterations": 0,
+      "mean_gp": 0.011816328235700682
+    },
+    {
+      "checkpoint": "conditional/seed0/ckpt-i000025",
+      "policy_sha256": "cb18fbfe4bb0e5fa3d90279a611382a70fed57b68bfe0c91f857cb7ea0da11b1",
+      "training_sha256": "4cbb96830d92c11e62cc44e8f7f34ad9f2ea19681932e9e305ab7cfd01652fab",
+      "evaluation": "evaluation/development/conditional/seed0/ckpt-i000025",
+      "metrics_sha256": "5b4b31e822261dfcb58a5f63ebf4cb955dcd2c6549501879be4fd59b7f53c561",
+      "iterations": 25,
+      "mean_gp": 0.15695451635032837
+    },
+    {
+      "checkpoint": "conditional/seed0/ckpt-i000100",
+      "policy_sha256": "cc5102a8009e8eacb22d877748bf972203fb9a91cff5c3236e29bb2de6392ee3",
+      "training_sha256": "12e91b02e056eb746c82fbc32510f9d35704eb6bd30e0d4e557d7eb626459382",
+      "evaluation": "evaluation/development/conditional/seed0/ckpt-i000100",
+      "metrics_sha256": "cd25e56461eb5d1c517ebb97d6254ae6a822865778ff217d15339b9dc8373621",
+      "iterations": 100,
+      "mean_gp": 0.19996091815575048
+    },
+    {
+      "checkpoint": "conditional/seed0/ckpt-final",
+      "policy_sha256": "cc5102a8009e8eacb22d877748bf972203fb9a91cff5c3236e29bb2de6392ee3",
+      "training_sha256": "23de55f4cb56e51ccd0d4609643204e8af63c94504be6a34278fc4f96cb3964f",
+      "evaluation": "evaluation/development/conditional/seed0/ckpt-final",
+      "metrics_sha256": "ace2c3595dea8e872a3e1129518475826be4b6086180a054fd6cc3f4b5d5cbb4",
+      "iterations": 100,
+      "mean_gp": 0.19996091815575048
+    },
+    {
+      "checkpoint": "weighted/seed0/ckpt-i000000",
+      "policy_sha256": "432fdd264c93f2c0aedd4fe3999dc9ad7eaf59ffaa0743ce4a10c962d7aebc07",
+      "training_sha256": "423259c52fb7187c0e72bd5743aaf4c982099a76fee8bd0268ef212733753f9e",
+      "evaluation": "evaluation/development/weighted/seed0/ckpt-i000000",
+      "metrics_sha256": "e6981a7fee01839a68030ec111854cebd5a31cb1e4ed449062237fad3d4a6868",
+      "iterations": 0,
+      "mean_gp": 0.011816328235700682
+    },
+    {
+      "checkpoint": "weighted/seed0/ckpt-i000025",
+      "policy_sha256": "7f1707e1c32b1d93a375ea9fb0d3c076c2022bca69091d2d7c7d656e3bd1e5ab",
+      "training_sha256": "ff1ba1f1c412d9a02745d0cb817ad0a17e3e629628458b41bf46a91646d7e183",
+      "evaluation": "evaluation/development/weighted/seed0/ckpt-i000025",
+      "metrics_sha256": "5f19958092978505241acee4bd9af84fff12f6c2d16f77f40273f6177751eb74",
+      "iterations": 25,
+      "mean_gp": 0.18447061643338525
+    },
+    {
+      "checkpoint": "weighted/seed0/ckpt-i000100",
+      "policy_sha256": "640c93edb027371c8110c7623bfa9af261db7ca633e802b77720391bc4a70e78",
+      "training_sha256": "89ca6695a5faea03343f71218985214394b183b2b15fdcbf9a3ce8046fd2aca9",
+      "evaluation": "evaluation/development/weighted/seed0/ckpt-i000100",
+      "metrics_sha256": "73030e17bf3e6f7bef9c65ab21ae51b239c8e43366ede74604ae69363936aa5d",
+      "iterations": 100,
+      "mean_gp": 0.19451692717621227
+    },
+    {
+      "checkpoint": "weighted/seed0/ckpt-final",
+      "policy_sha256": "640c93edb027371c8110c7623bfa9af261db7ca633e802b77720391bc4a70e78",
+      "training_sha256": "d1dbd7f3464552cf13998e552d6d5c758ac851fc9edd022a6cb6152eb65617c9",
+      "evaluation": "evaluation/development/weighted/seed0/ckpt-final",
+      "metrics_sha256": "a3edb3f250d33377aa03f60575d530071f90269f7f03076124863593777f7983",
+      "iterations": 100,
+      "mean_gp": 0.19451692717621227
+    },
+    {
+      "checkpoint": "conditional_weighted/seed0/ckpt-i000000",
+      "policy_sha256": "432fdd264c93f2c0aedd4fe3999dc9ad7eaf59ffaa0743ce4a10c962d7aebc07",
+      "training_sha256": "dbb9f12f16ad714e71598b47d0450bdb36dd96b9d465bdc1e8e727ffac8bf9c9",
+      "evaluation": "evaluation/development/conditional_weighted/seed0/ckpt-i000000",
+      "metrics_sha256": "893c527805eeadb509744fe80ef83d1eecb7c53ccfadb652123153767a792579",
+      "iterations": 0,
+      "mean_gp": 0.011816328235700682
+    },
+    {
+      "checkpoint": "conditional_weighted/seed0/ckpt-i000025",
+      "policy_sha256": "52335313c770a0e57ea74e72757c023f76a3843e0563e83e231259d390c89e32",
+      "training_sha256": "496d73b2f92bff1eabf4330f3d1fee0a5a2000c303500513561cbccbbe374c65",
+      "evaluation": "evaluation/development/conditional_weighted/seed0/ckpt-i000025",
+      "metrics_sha256": "c4d84a4bfbfd20537a738a9d420b239ad8bd8a31db7684d21690f99606d8fed1",
+      "iterations": 25,
+      "mean_gp": 0.17031795679722234
+    },
+    {
+      "checkpoint": "conditional_weighted/seed0/ckpt-i000100",
+      "policy_sha256": "6c997f443548282cb9b0f286c1f532e426f4e1ff7f3c6c34a9183c284a352706",
+      "training_sha256": "d6788c08a14b59b94dec036dbe932bbcc5a30ba64cfda0dfc78fd820a9706007",
+      "evaluation": "evaluation/development/conditional_weighted/seed0/ckpt-i000100",
+      "metrics_sha256": "019369e692ad532d80ed0f2293b034854e12aa6cbea22d95c641804c222b6063",
+      "iterations": 100,
+      "mean_gp": 0.2656804080979639
+    },
+    {
+      "checkpoint": "conditional_weighted/seed0/ckpt-final",
+      "policy_sha256": "6c997f443548282cb9b0f286c1f532e426f4e1ff7f3c6c34a9183c284a352706",
+      "training_sha256": "66f24e66c4e9a48ba50f9193003f0680c9dc52cebfea76dfd1240f373b5fbe18",
+      "evaluation": "evaluation/development/conditional_weighted/seed0/ckpt-final",
+      "metrics_sha256": "bc764a4e6b6b91a9f89f486de7c8aaf7607d2522db8b75d4e99360dd11f59ce9",
+      "iterations": 100,
+      "mean_gp": 0.2656804080979639
+    }
+  ],
+  "development_sha256": "a13f8aed3d580e578d7b75bea9c39b2163be24244bbf23e32a18e907a9903234",
+  "run_sha256": {
+    "legacy/seed0": "f665efc17e9ea16d8af03d88e4e0bc952208a6106d55c090e731d7407d669acf",
+    "conditional/seed0": "9b9fd680f78a7fb26f3cafe840e3337f0a19a251821e6e9de9c1e43e9320bceb",
+    "weighted/seed0": "900e5748cba9de81ade143665382f80b9a1b3ef04f7043457eb7cdac66d09928",
+    "conditional_weighted/seed0": "e7a948ba0170f15d038df663988234789bd84e68c0839e9901aae1a977451ccd"
+  },
+  "selections": {
+    "legacy/seed0": {
+      "selected": {
+        "checkpoint": "legacy/seed0/ckpt-i000100",
+        "policy_sha256": "f07b96e5243722955934f5d910ea3e08f323ee5d09362e4b9de1e2e2ca326300",
+        "training_sha256": "3eae5903cb46b27298d95434d0fb7d131e806658c80a49b1e6631189437c727a",
+        "evaluation": "evaluation/development/legacy/seed0/ckpt-i000100",
+        "metrics_sha256": "88429b594e5a655522e363b7d884e1358f341aa397bdf19287914e30580bd086",
+        "iterations": 100,
+        "mean_gp": 0.26648369554187595
+      },
+      "final": {
+        "checkpoint": "legacy/seed0/ckpt-final",
+        "policy_sha256": "f07b96e5243722955934f5d910ea3e08f323ee5d09362e4b9de1e2e2ca326300",
+        "training_sha256": "84aa6b75fd6988aae65b64e9747b7c2dc4169bd06bd57e2fb9784e1b2cce08c4",
+        "evaluation": "evaluation/development/legacy/seed0/ckpt-final",
+        "metrics_sha256": "9c6493d14434bf5fa5697f0410f05b19fbdd03c4d1b744206566c98b9cc2c34b",
+        "iterations": 100,
+        "mean_gp": 0.26648369554187595
+      }
+    },
+    "conditional/seed0": {
+      "selected": {
+        "checkpoint": "conditional/seed0/ckpt-i000100",
+        "policy_sha256": "cc5102a8009e8eacb22d877748bf972203fb9a91cff5c3236e29bb2de6392ee3",
+        "training_sha256": "12e91b02e056eb746c82fbc32510f9d35704eb6bd30e0d4e557d7eb626459382",
+        "evaluation": "evaluation/development/conditional/seed0/ckpt-i000100",
+        "metrics_sha256": "cd25e56461eb5d1c517ebb97d6254ae6a822865778ff217d15339b9dc8373621",
+        "iterations": 100,
+        "mean_gp": 0.19996091815575048
+      },
+      "final": {
+        "checkpoint": "conditional/seed0/ckpt-final",
+        "policy_sha256": "cc5102a8009e8eacb22d877748bf972203fb9a91cff5c3236e29bb2de6392ee3",
+        "training_sha256": "23de55f4cb56e51ccd0d4609643204e8af63c94504be6a34278fc4f96cb3964f",
+        "evaluation": "evaluation/development/conditional/seed0/ckpt-final",
+        "metrics_sha256": "ace2c3595dea8e872a3e1129518475826be4b6086180a054fd6cc3f4b5d5cbb4",
+        "iterations": 100,
+        "mean_gp": 0.19996091815575048
+      }
+    },
+    "weighted/seed0": {
+      "selected": {
+        "checkpoint": "weighted/seed0/ckpt-i000100",
+        "policy_sha256": "640c93edb027371c8110c7623bfa9af261db7ca633e802b77720391bc4a70e78",
+        "training_sha256": "89ca6695a5faea03343f71218985214394b183b2b15fdcbf9a3ce8046fd2aca9",
+        "evaluation": "evaluation/development/weighted/seed0/ckpt-i000100",
+        "metrics_sha256": "73030e17bf3e6f7bef9c65ab21ae51b239c8e43366ede74604ae69363936aa5d",
+        "iterations": 100,
+        "mean_gp": 0.19451692717621227
+      },
+      "final": {
+        "checkpoint": "weighted/seed0/ckpt-final",
+        "policy_sha256": "640c93edb027371c8110c7623bfa9af261db7ca633e802b77720391bc4a70e78",
+        "training_sha256": "d1dbd7f3464552cf13998e552d6d5c758ac851fc9edd022a6cb6152eb65617c9",
+        "evaluation": "evaluation/development/weighted/seed0/ckpt-final",
+        "metrics_sha256": "a3edb3f250d33377aa03f60575d530071f90269f7f03076124863593777f7983",
+        "iterations": 100,
+        "mean_gp": 0.19451692717621227
+      }
+    },
+    "conditional_weighted/seed0": {
+      "selected": {
+        "checkpoint": "conditional_weighted/seed0/ckpt-i000100",
+        "policy_sha256": "6c997f443548282cb9b0f286c1f532e426f4e1ff7f3c6c34a9183c284a352706",
+        "training_sha256": "d6788c08a14b59b94dec036dbe932bbcc5a30ba64cfda0dfc78fd820a9706007",
+        "evaluation": "evaluation/development/conditional_weighted/seed0/ckpt-i000100",
+        "metrics_sha256": "019369e692ad532d80ed0f2293b034854e12aa6cbea22d95c641804c222b6063",
+        "iterations": 100,
+        "mean_gp": 0.2656804080979639
+      },
+      "final": {
+        "checkpoint": "conditional_weighted/seed0/ckpt-final",
+        "policy_sha256": "6c997f443548282cb9b0f286c1f532e426f4e1ff7f3c6c34a9183c284a352706",
+        "training_sha256": "66f24e66c4e9a48ba50f9193003f0680c9dc52cebfea76dfd1240f373b5fbe18",
+        "evaluation": "evaluation/development/conditional_weighted/seed0/ckpt-final",
+        "metrics_sha256": "bc764a4e6b6b91a9f89f486de7c8aaf7607d2522db8b75d4e99360dd11f59ce9",
+        "iterations": 100,
+        "mean_gp": 0.2656804080979639
+      }
+    }
+  },
+  "final_spec": {
+    "scenario": "challenge",
+    "split": "val",
+    "course_start": 1459090,
+    "episodes": 2,
+    "layout_ids": [
+      1459090,
+      1459091
+    ],
+    "max_steps": 600,
+    "controller": "policy+subgoal",
+    "controller_seed": 0
+  },
+  "course_range_note": "Checked against uploaded ledger; live-team use is not independently known."
+}

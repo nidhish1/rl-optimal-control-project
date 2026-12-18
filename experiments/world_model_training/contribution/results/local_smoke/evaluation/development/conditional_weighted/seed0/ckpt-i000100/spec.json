@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "courses": {
+    "scenario": "challenge",
+    "split": "val",
+    "course_start": 1430000,
+    "episodes": 2,
+    "layout_ids": [
+      1430000,
+      1430001
+    ],
+    "max_steps": 600,
+    "controller": "policy+subgoal",
+    "controller_seed": 0
+  },
+  "checkpoint": "conditional_weighted/seed0/ckpt-i000100",
+  "policy_sha256": "6c997f443548282cb9b0f286c1f532e426f4e1ff7f3c6c34a9183c284a352706",
+  "training_sha256": "de3043dd7e79e6eee4d0f427910fa0446904bed71695b4bc56af2bfe2b2e97b4",
+  "run_sha256": "ca299beae2513e5cd3500eac934b7fedeb0e62955c4d27230ee50c278ee7effe",
+  "env_config": {
+    "physics_hz": 240,
+    "control_hz": 60,
+    "navigation_hz": 10,
+    "max_steps": 600,
+    "waypoints": 3,
+    "scenario": "challenge",
+    "max_speed_xy": 0.8,
+    "max_speed_z": 0.4,
+    "max_yaw_rate": 0.6,
+    "lidar_range": 5.0,
+    "goal_radius": 0.3,
+    "progress_weight": 5.0,
+    "collision_weight": 20.0,
+    "smoothness_weight": 0.03,
+    "clearance_weight": 0.1,
+    "clearance_distance": 0.3,
+    "time_cost": 0.01,
+    "goal_bonus": 5.0
+  }
+}

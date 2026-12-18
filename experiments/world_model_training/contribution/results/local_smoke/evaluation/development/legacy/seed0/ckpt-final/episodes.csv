@@ -1,0 +1,3 @@
+controller,layout_id,success,collision,timeout,waypoints_reached,path_length_m,duration_s,return,latency_mean_ms,latency_p95_ms,deadline_miss_fraction,fallbacks,fallbacks_no_valid,fallbacks_risk,fallbacks_non_finite,training_transitions,rule_hovers,vetoed_steps
+policy+subgoal,1430000,False,True,False,0,9.912413954080147,19.7,-30.432158416225974,0.2634712690321856,0.4790085999729853,0.0,0,0,0,0,51200,0,0
+policy+subgoal,1430001,False,True,False,0,9.26147093149038,13.5,-19.876939798208433,0.419576762961124,0.6584884000517377,0.0,0,0,0,0,51200,0,0

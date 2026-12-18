@@ -16,6 +16,7 @@ from gym_pybullet_drones.envs.CtrlAviary import CtrlAviary
 from gym_pybullet_drones.utils.enums import DroneModel
 
 from .config import EnvConfig
+from .layout import make_layout
 
 
 def heading_rotation(yaw):
@@ -27,12 +28,6 @@ def lidar_directions():
     return np.array([[np.cos(e) * np.cos(a), np.cos(e) * np.sin(a), np.sin(e)]
                      for e in np.deg2rad([-45, -15, 15, 45])
                      for a in np.arange(8) * np.pi / 4])
-
-
-def segment_distance(point, a, b):
-    delta = b - a
-    t = np.clip(np.dot(point - a, delta) / max(np.dot(delta, delta), 1e-9), 0, 1)
-    return np.linalg.norm(point - (a + t * delta))
 
 
 class DreamNavEnv(gym.Env):
@@ -74,15 +69,7 @@ class DreamNavEnv(gym.Env):
         super().reset(seed=seed)
         options = options or {}
         self.layout_id = int(options.get("layout_seed", seed if seed is not None else self.np_random.integers(1_000_000)))
-        rng = np.random.default_rng(self.layout_id)
-        self.start = np.array([-3.35, 0, 1.2], dtype=float)
-        n = self.config.waypoints
-        self.goals = np.column_stack([np.linspace(-1.1 if n > 1 else 3.2, 3.2, n),
-                                     np.array([0.9 * (-1) ** i for i in range(n)]),
-                                     np.array([1.2 + 0.25 * (i % 2) for i in range(n)])])
-        self.goals[-1, 1] = 0
-        if self.config.scenario != "empty":
-            self.goals[:, 1] += rng.uniform(-0.2, 0.2, n)
+        self.start, self.goals, self.obstacles, self.bypass = make_layout(self.config, self.layout_id)
         if self.aviary is None:
             with contextlib.redirect_stdout(io.StringIO()):
                 self.aviary = CtrlAviary(drone_model=DroneModel.CF2X, num_drones=1,
@@ -100,25 +87,14 @@ class DreamNavEnv(gym.Env):
         self.path_length = 0.0
         self.trajectory = [self.start.copy()]
         self.candidate_paths = []
-        self.obstacles = []
         self._debug_lines = []
         for center, half in [([0, -3, 1.5], [4, .06, 1.5]), ([0, 3, 1.5], [4, .06, 1.5]),
                              ([-4, 0, 1.5], [.06, 3, 1.5]), ([4, 0, 1.5], [.06, 3, 1.5]),
                              ([0, 0, 3], [4, 3, .06])]:
             self._box(center, half, None)
         self._box([0, 0, -.035], [4, 3, .03], [.78, .84, .89, 1])
-        route = np.vstack([self.start, self.goals])
-        count = {"empty": 0, "sparse": 6, "dense": 12}[self.config.scenario]
-        attempts = 0
-        while len(self.obstacles) < count and attempts < 1000:
-            attempts += 1
-            half = rng.uniform([.15, .2, .35], [.4, .5, 1.1])
-            center = np.array([rng.uniform(-2.7, 2.7), rng.uniform(-2.3, 2.3), half[2]])
-            # Keep a clear route between waypoints.
-            if min(segment_distance(center, a, b) for a, b in zip(route[:-1], route[1:])) < np.linalg.norm(half) + .25:
-                continue
+        for center, half in self.obstacles:
             self._box(center, half, [.24, .34, .44, 1])
-            self.obstacles.append((center.copy(), half.copy()))
         for goal in self.goals:
             visual = p.createVisualShape(p.GEOM_SPHERE, radius=.10, rgbaColor=[.15, .85, .5, .8], physicsClientId=self.client)
             p.createMultiBody(0, -1, visual, basePosition=goal, physicsClientId=self.client)

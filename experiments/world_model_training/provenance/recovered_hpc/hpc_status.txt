@@ -1,0 +1,28 @@
+Command exit code: 0
+Project: /home/kc5511/DreamNav_Run
+Automation: queued
+Current phase: not started
+Coordinator: job 77804 CANCELLED by 0 (None)
+WARNING: no active coordinator confirmed; run dreamnav_parallel.sh start to reconcile and resume.
+setup: waiting
+  setup: job 69992 COMPLETED; complete (None)
+gpu-check: waiting
+  gpu-check: job 70060 COMPLETED; complete (BeginTime)
+train: waiting
+train-verify: waiting
+development-prepare: waiting
+development: waiting
+freeze: waiting
+confirmation: waiting
+evaluation-merge: waiting
+quantization-check: waiting
+quantization-prepare: waiting
+quantization-models: waiting
+quantization-flights: waiting
+quantization-merge: waiting
+export: waiting
+Training: 12/12 runs; 216000/216000 saved updates
+Development: 120/120 checkpoint groups (6000 / 6000 flights committed)
+Confirmation: 24 unique completed groups of 150 flights; 12-24 groups required depending on aliasing
+Static PTQ/QAT: 0/450 matched flights committed
+Archive: not ready; $HOME/data.zip will be published automatically

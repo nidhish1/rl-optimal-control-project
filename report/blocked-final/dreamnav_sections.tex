@@ -1,0 +1,97 @@
+\section{Forecast Error and Feasibility in Blocked Navigation}
+\label{sec:dn_forecast}
+A longer planning horizon gives a controller more time to anticipate an obstacle. It also gives a learned model more opportunities to predict an implausible state. We studied the consequences of this trade-off in the blocked simulator, where a vehicle must reach three waypoints within 600 navigation steps without colliding.
+
+\subsection{Planning and evaluation}
+At each 0.1\,s decision, a recurrent world model predicts the next observation and collision probability for each candidate action. The cross-entropy method (CEM) samples 128 action sequences and updates its sampling distribution using 16 elites over four rounds. The controller executes the first action of the highest-scoring feasible sequence, shifts that sequence to initialize the next search, and replans. It hovers if no feasible sequence remains or the selected first action has predicted collision probability above 0.85.
+
+The planner scores progress, clearance, action smoothness and collision risk. It also checks displacement, speed, finite values and predicted ranges at each step. Let $\hat r_{k,j}$ denote the predicted range on beam $j$ at step $k$. One hard check requires
+\begin{equation}
+\min_{1\leq k\leq H}\min_{1\leq j\leq32}\hat r_{k,j}>-0.25\,\mathrm{m}.
+\end{equation}
+A single implausibly low reading at the end of a sequence can therefore disqualify its first action.
+
+We registered each confirmation experiment before evaluation, used fresh layouts across studies and ran each controller once per layout within a study. We paired outcomes by layout and used exact two-sided McNemar tests. Forecast intervals use 10,000 bootstrap resamples of layouts with equal weight per layout. Intervals describe layout variation for fixed checkpoints.
+
+\subsection{Isolating the range check}
+With the original collision readout and $H=10$, we kept all ten scoring steps but applied the lower range check only at steps 1--5. All other checks remained active. Success rose from 19 to 64 of 100 layouts (49 gains, 4 losses, $p=7.05\times10^{-11}$). The fraction of decisions with no feasible candidate fell from 76.2\% to 4.6\%. This fraction weights long hover episodes more heavily. Relaxing the physical checks while retaining finite-value checks after step five yielded 65 successes, and a five-step planner yielded 62 on the same layouts.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{ranges.pdf}
+\caption{(A) Open-loop forecast error on 100 layouts. Shading gives pointwise 95\% intervals. (B) Terminal outcomes on 100 independent layouts. Clipping limits recurrent inputs. Relaxation omits the late lower range check. The latter produced one timeout.}
+\label{fig:dnforecast}
+\end{figure}
+
+\subsection{Checking predictions against simulation}
+We compared predicted and simulated ranges under the same action sequences. A second PyBullet instance replayed the executed action prefix, with exact state and observation checks before branching. For 12 random initial sequences per layout, mean absolute error over the 32 beams rose from 0.187\,m at step one to 0.551\,m at step ten (paired increase 0.363\,m, 95\% interval 0.353--0.373\,m). The mean signed error of the minimum range reached $-0.456$\,m at step ten (Fig.~\ref{fig:dnforecast}).
+
+On 79 layouts we also observed a decision where every candidate was rejected and some failed only the late range check. Among sampled entries in this latter group, the layout-weighted fraction completing ten open-loop steps without collision was 50.6\% (95\% interval 42.0--59.2\%). This does not establish that a majority survived. One second of open-loop survival also gives no guarantee of mission success.
+
+\subsection{Bounding feedback while retaining all checks}
+We clipped the 32 ranges passed to the next recurrent step to the sensor interval $[0.09,5]$\,m. Scoring and validity checks continued to use the raw current predictions. On another 100 layouts, success rose from 19 to 57 (41 gains, 3 losses, $p=1.62\times10^{-9}$). Both controllers collided 43 times. Of 38 original timeouts, 23 became successes and 15 became collisions.
+
+To distinguish changes in prediction from changes in the actions selected, we held 1,200 initial sequences fixed on a further 100 layouts. Clipping reduced step-ten absolute error in minimum range from 0.484 to 0.381\,m (paired reduction 0.103\,m, 95\% interval 0.080--0.128\,m). The reduction in mean absolute error across all beams was only 0.006\,m. The improvement was concentrated in the quantity used for rejection.
+
+\section{Collision Scoring and Computational Cost}
+\label{sec:dn_cost}
+All 43 collisions with clipped feedback occurred before the first waypoint. In 27 of these episodes the controller never invoked fallback. This motivated a separate test of the collision readout.
+
+\subsection{Changing only the collision readout}
+We froze the recurrent model and fitted two readouts using separate collections of 96 episodes each. The second collection contained 73 positives in 8,306 samples. We used 200 Adam updates with a positive-class weight of 20. We verified that only the collision layer weights and bias differed between the three networks. Predicted risk both penalizes an action and discounts later rewards by the probability of survival. It can also trigger first-step fallback. Our intervention tests the combined effect of these pathways.
+
+\begin{table}[t]
+\caption{Terminal outcomes on the same 100 blocked layouts.}
+\label{tab:dnhead}
+\centering\footnotesize
+\begin{tabular}{llrrr}
+\toprule
+Planner & Readout & Success & Collision & Timeout\\
+\midrule
+$H=5$ & Original & 58 & 41 & 1\\
+& Refit 1 & 81 & 19 & 0\\
+& Refit 2 & 95 & 3 & 2\\
+\midrule
+$H=10$, clipped & Original & 64 & 36 & 0\\
+& Refit 1 & 82 & 18 & 0\\
+& Refit 2 & 89 & 6 & 5\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The development-selected second refit reduced collisions under both planners (Table~\ref{tab:dnhead}). At $H=5$, 39 layouts switched from collision to a noncollision outcome and one changed in the opposite direction ($p=7.46\times10^{-11}$). At clipped $H=10$, the corresponding counts were 33 and 3 ($p=2.27\times10^{-7}$). Both passed the prespecified threshold of 0.025 per comparison. The first refit also reduced collisions, with smaller gains. Collection layouts and seeds varied together. The results therefore do not identify the effect of a training seed alone.
+
+\subsection{Reducing search cost}
+With the second refit, $H=5$ took 15.34\,ms per decision versus 27.54\,ms for clipped $H=10$ in the readout study. The success difference was inconclusive ($p=0.180$). We selected $H=5$ for the compute study. All timings measure action selection on one CPU thread, including online planning or policy normalization and inference, excluding simulator advancement and history updates.
+
+We screened eight CEM budgets on 20 development layouts. The full search and the selected smaller search each succeeded 19 times. On 200 independent paired layouts, cutting the search from $128\times4$ to $64\times2$ candidates by rounds reduced median per-layout decision time from 13.06 to 4.99\,ms. Success fell from 192 to 175 (23 losses, 6 gains, $p=0.00232$). The loss of 8.5 percentage points exceeded our five-point tolerance. Collisions increased from 6 to 21.
+
+\subsection{Search allocation and a model-free baseline}
+We next crossed two candidate counts with two iteration counts. The elite fraction remained one eighth. We included a deterministic proximal policy optimization (PPO) policy selected on development data after training with two blocked and two sparse environments. All five controllers ran on the same 400 new blocked layouts. Each layout used a single CPU process with rotating execution order. We specified two primary paired tests at 0.025 each, comparing the two ways to allocate 256 candidate sequences and comparing PPO with the full search.
+
+
+\begin{table}[t]
+\caption{Paired evaluation on 400 new layouts. Time is the median of per-layout mean action selection times.}
+\label{tab:dnsearch}
+\centering\footnotesize
+\begin{tabular}{lrrrr}
+\toprule
+Controller & Success & Collision & Timeout & ms\\
+\midrule
+$128\times4$ & 359 & 33 & 8 & 14.20\\
+$64\times4$ & 360 & 35 & 5 & 10.47\\
+$128\times2$ & 340 & 46 & 14 & 7.28\\
+$64\times2$ & 328 & 56 & 16 & 5.43\\
+PPO & 393 & 2 & 5 & 0.33\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+At 256 proposals, four rounds of 64 achieved 90.0\% success versus 85.0\% for two rounds of 128 (Table~\ref{tab:dnsearch}). The four-round planner had 51 unique successes versus 31 for the two-round planner. The difference did not meet the adjusted threshold ($p=0.035$). The four-round variant also took 44\% longer per decision by the median paired ratio. Equal proposal counts therefore concealed a substantial timing difference.
+
+Across both widths, adding two rounds increased observed success by 6.4 percentage points on average. Across both round counts, doubling the width increased success by 1.4 points. These marginal effects are exploratory and include the effect of changing the elite count with width. The $64\times4$ and full planners differed by one success overall, yet disagreed on 61 layouts. The aggregate results do not establish equivalence.
+
+\subsection{Implications for controller selection}
+PPO succeeded on 393/400 layouts (98.25\%, Wilson 95\% interval 96.43--99.15\%), compared with 359/400 for the full planner (89.75\%, 86.39--92.35\%). PPO alone succeeded on 40 layouts and the planner alone on six ($p=3.10\times10^{-7}$). The paired success gain was 8.5 percentage points (95\% bootstrap interval 5.25--11.75). PPO also recorded two collisions versus 33 for the full planner.
+
+PPO used 503,808 training transitions and 1,871\,s of training time for the selected seed. The selected recurrent checkpoint recorded 220,494 cumulative transitions. Its complete training time was unavailable. The controllers also used different training distributions. These comparisons support PPO for low-latency operation on the evaluated blocked layouts. They do not establish a general advantage in sample efficiency or transfer. For learned planning, the experiments identify two distinct failure modes: rejecting sequences because of late range errors and assigning collision risk poorly even when feasible sequences remain.

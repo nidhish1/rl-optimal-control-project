@@ -1,0 +1,1617 @@
+{
+  "schema_version": 1,
+  "selection_rule": "maximum development mean_gp; ties: fewer actor iterations, then checkpoint label",
+  "expected_seeds": [
+    0,
+    1,
+    2
+  ],
+  "shared_config": {
+    "world_sha256": "47598535a89ccd91f2519a1cb62373a9aee2d7548aa2fca6b9b47dbbd235e2d1",
+    "data_sha256": "696446e55eabe2d9ab20c895ef1e55d9f4881b3efcf3405fb76d8cdddc246c93",
+    "source_sha256": "da32e855fdf5fd0df343ad7b927642a57015aaa03aa748dfde022968fd912600",
+    "n": 1024,
+    "horizon": 16,
+    "iterations": 18000,
+    "actor_lr": 0.0003,
+    "critic_lr": 0.0003,
+    "gamma": 0.99,
+    "lam": 0.95,
+    "scenario": "challenge",
+    "subgoal": true,
+    "env_config": {
+      "physics_hz": 240,
+      "control_hz": 60,
+      "navigation_hz": 10,
+      "max_steps": 600,
+      "waypoints": 3,
+      "scenario": "challenge",
+      "max_speed_xy": 0.8,
+      "max_speed_z": 0.4,
+      "max_yaw_rate": 0.6,
+      "lidar_range": 5.0,
+      "goal_radius": 0.3,
+      "progress_weight": 5.0,
+      "collision_weight": 20.0,
+      "smoothness_weight": 0.03,
+      "clearance_weight": 0.1,
+      "clearance_distance": 0.3,
+      "time_cost": 0.01,
+      "goal_bonus": 5.0
+    },
+    "device": "cuda",
+    "threads": 8,
+    "critic_epochs": 5,
+    "critic_minibatches": 4,
+    "runtime": {
+      "python": "3.12.12",
+      "torch": "2.14.0+cu126",
+      "numpy": "2.5.5",
+      "platform": "Linux-5.14.0-687.24.1.el9_8.x86_64-x86_64-with-glibc2.34",
+      "device": "NVIDIA A100-SXM4-40GB"
+    }
+  },
+  "development_spec": {
+    "scenario": "challenge",
+    "split": "val",
+    "course_start": 1430000,
+    "episodes": 50,
+    "layout_ids": [
+      1430000,
+      1430001,
+      1430002,
+      1430003,
+      1430004,
+      1430005,
+      1430006,
+      1430007,
+      1430008,
+      1430009,
+      1430010,
+      1430011,
+      1430012,
+      1430013,
+      1430014,
+      1430015,
+      1430016,
+      1430017,
+      1430018,
+      1430019,
+      1430020,
+      1430021,
+      1430022,
+      1430023,
+      1430024,
+      1430025,
+      1430026,
+      1430027,
+      1430028,
+      1430029,
+      1430030,
+      1430031,
+      1430032,
+      1430033,
+      1430034,
+      1430035,
+      1430036,
+      1430037,
+      1430038,
+      1430039,
+      1430040,
+      1430041,
+      1430042,
+      1430043,
+      1430044,
+      1430045,
+      1430046,
+      1430047,
+      1430048,
+      1430049
+    ],
+    "max_steps": 600,
+    "controller": "policy+subgoal",
+    "controller_seed": 0
+  },
+  "development_spec_sha256": "f0b2b2ebe7ced2c19aedec90121ffe9adfb8864963ae5c500b797fa52a863678",
+  "development_records": [
+    {
+      "checkpoint": "legacy/seed0/ckpt-i000000",
+      "policy_sha256": "83e93e45ef57ba0913508f004ac65b61f09641caf115b9708cfbc8fbc8b13bbb",
+      "training_sha256": "07515563fcc8f6ef869c63ef369872da93f3b2b0507ae5003a0116b959f48ad7",
+      "evaluation": "evaluation/development/legacy/seed0/ckpt-i000000",
+      "metrics_sha256": "36ff7462d92a159bb5c1f1478641760a4e5c64960f74a6d05599a23da0fc10c6",
+      "iterations": 0,
+      "mean_gp": 0.04990321892734175
+    },
+    {
+      "checkpoint": "legacy/seed0/ckpt-i000250",
+      "policy_sha256": "7cfa380ec72966e31c82155d90ff10acce84db402e86ec441d0892f6ec5aea33",
+      "training_sha256": "259c23ed5773515a30255be02a24ca31fe7caf7987e6c7dbcd04a8d2247da6bf",
+      "evaluation": "evaluation/development/legacy/seed0/ckpt-i000250",
+      "metrics_sha256": "8d0beba1ccd8d09e4edd8b375b9576eb18235c0b4e4b8acd66466fbee71b08c1",
+      "iterations": 250,
+      "mean_gp": 0.8015241633859128
+    },
+    {
+      "checkpoint": "legacy/seed0/ckpt-i000500",
+      "policy_sha256": "1c22691d71729edd8d0d7e5ddf32681b2e6dc55ee54394f0e5145fdc113b90ad",
+      "training_sha256": "af9b6cae77093120fe057cfc5585e571e417f971dff178be83b8432a2946d31f",
+      "evaluation": "evaluation/development/legacy/seed0/ckpt-i000500",
+      "metrics_sha256": "d1a741614962f2fe897b3c8d36e99603d068b744bd5177b5679c659498f0d3f8",
+      "iterations": 500,
+      "mean_gp": 0.8079568159938691
+    },
+    {
+      "checkpoint": "legacy/seed0/ckpt-i001000",
+      "policy_sha256": "18f852153a83fb8e75d3ea3ea1845701ed9e505694da5f072aa6c62fcf78365a",
+      "training_sha256": "2e3d914c263bf66b0d0c43e7b3c9104d668b55dd62b6220eeb8f4c3d5255101e",
+      "evaluation": "evaluation/development/legacy/seed0/ckpt-i001000",
+      "metrics_sha256": "9bc7332ea00fb9175de2e48db273fd087b8cebcec57cf5487cc1bd0cf44a3ea6",
+      "iterations": 1000,
+      "mean_gp": 0.9538293638866062
+    },
+    {
+      "checkpoint": "legacy/seed0/ckpt-i002000",
+      "policy_sha256": "3424c4133b526b993884587ccb4062994476a62f025a9a2511c3b304e891eaaf",
+      "training_sha256": "24b6fbd04bb8b5f862e660b16953658aece53dbaf51dbb938a39be4711fc3403",
+      "evaluation": "evaluation/development/legacy/seed0/ckpt-i002000",
+      "metrics_sha256": "010f7b82b78a20ad21f3781b20494767def07c878c177c839e6667d026195fdb",
+      "iterations": 2000,
+      "mean_gp": 0.6929015457251667
+    },
+    {
+      "checkpoint": "legacy/seed0/ckpt-i004000",
+      "policy_sha256": "26e1ca4ddaa89c3551998ee117aca061994525ccfae66a324f3e6a5b7120616d",
+      "training_sha256": "57fc722ccc4919b17bef615317ab691dfc9681918cdb944d7c73acedb441d042",
+      "evaluation": "evaluation/development/legacy/seed0/ckpt-i004000",
+      "metrics_sha256": "2b7dc20b79d6cb12739f320ff7094ddab921ebe14f22814fa94180aca5ca9738",
+      "iterations": 4000,
+      "mean_gp": 0.29300649066463036
+    },
+    {
+      "checkpoint": "legacy/seed0/ckpt-i008000",
+      "policy_sha256": "a353890ada6d805001e5c9d2bc96318e3282f7baae88250135ff3b9263844331",
+      "training_sha256": "3a9ddc735cc72fb528008e589ed5ecdb4f10ffff8e2d7dbd370719ef731b3748",
+      "evaluation": "evaluation/development/legacy/seed0/ckpt-i008000",
+      "metrics_sha256": "aa5c37ce62c57786a6f8b02fdd69ae796507c52a0b37b9f8f4ef25b4f41a6e4b",
+      "iterations": 8000,
+      "mean_gp": 0.1652656802248136
+    },
+    {
+      "checkpoint": "legacy/seed0/ckpt-i012000",
+      "policy_sha256": "75e4c7360ebc4495b3732d8e9a758e80dfad23e0a5d31e5b94807a54abe89a7a",
+      "training_sha256": "ac6c805de937b5549c4af03689cbf0d2f13340621e49c9a6ed0f1e49435ddcaf",
+      "evaluation": "evaluation/development/legacy/seed0/ckpt-i012000",
+      "metrics_sha256": "8b97fb07ffe77e1f08ae2b81c2594d856b2a86fdd58aef737758ab67eb2e3bfc",
+      "iterations": 12000,
+      "mean_gp": 0.14071270555274148
+    },
+    {
+      "checkpoint": "legacy/seed0/ckpt-i018000",
+      "policy_sha256": "b380b23d209830f5fdd586601981d6156cc2020f2339affe0a17163c7961e184",
+      "training_sha256": "fbfe29d1c9265e46fbe39ec700e354eaecee832b746c67a6828fbcf8578ce707",
+      "evaluation": "evaluation/development/legacy/seed0/ckpt-i018000",
+      "metrics_sha256": "0dfa89153dba69ee12d8a7934b664ebf82966ed7c3b3c226c00fd68fc4f07a53",
+      "iterations": 18000,
+      "mean_gp": 0.12451759778814568
+    },
+    {
+      "checkpoint": "legacy/seed0/ckpt-final",
+      "policy_sha256": "b380b23d209830f5fdd586601981d6156cc2020f2339affe0a17163c7961e184",
+      "training_sha256": "c1e8a36171888298316323f4e49f12b170a9500fc0ccde897852f903f847d707",
+      "evaluation": "evaluation/development/legacy/seed0/ckpt-final",
+      "metrics_sha256": "6ed410fc54d408a7dadbd6c95c8b4325d2ee8ca873a8c5255a6671c74b0a6331",
+      "iterations": 18000,
+      "mean_gp": 0.12451759778814568
+    },
+    {
+      "checkpoint": "legacy/seed1/ckpt-i000000",
+      "policy_sha256": "4cc5a909b625e0ad82ed99b23e604e2e2014836e308c62a8dcb6d71f6ee7ec93",
+      "training_sha256": "fa93a02d356cbd36e5f667faf79bbe58853766c16c934d589b14b0305ef9224f",
+      "evaluation": "evaluation/development/legacy/seed1/ckpt-i000000",
+      "metrics_sha256": "54a14605e59b4aff298a682d6ab00f16c81ec8488103b93bd43c4c801cd50687",
+      "iterations": 0,
+      "mean_gp": 0.012375778745439483
+    },
+    {
+      "checkpoint": "legacy/seed1/ckpt-i000250",
+      "policy_sha256": "4c1c55e9c88085e779ea7420bd4c40c9f4420b691ae3b97982ed5cff93a876c0",
+      "training_sha256": "4d3204e8a5ef4950eb99073d40a474fe903756b51f4a012a07f7d3c9b63205a7",
+      "evaluation": "evaluation/development/legacy/seed1/ckpt-i000250",
+      "metrics_sha256": "ebf02bbb822cd790527ec4c609787b864680c8790215c542b8f709dc10e627bf",
+      "iterations": 250,
+      "mean_gp": 0.7254175219566568
+    },
+    {
+      "checkpoint": "legacy/seed1/ckpt-i000500",
+      "policy_sha256": "d1cc6f5c542837b1fd795ec1402037ca35b68097865e2ebca0566ab3b06ebb66",
+      "training_sha256": "3f937fefe715c85c35b138dc60a09639cb2971ad1c0d277f8af918ff43cd835f",
+      "evaluation": "evaluation/development/legacy/seed1/ckpt-i000500",
+      "metrics_sha256": "2a926d1938b566a081503447ef6bff643317fae47f69f813289387e407fdaef0",
+      "iterations": 500,
+      "mean_gp": 0.7421490599257891
+    },
+    {
+      "checkpoint": "legacy/seed1/ckpt-i001000",
+      "policy_sha256": "4337a70310550ea46a157650d52ba37077aa51779ce320b314d08df36a280605",
+      "training_sha256": "1e22c31187a856f42081277847ca3128c3304837a920fddbeab64676867ae107",
+      "evaluation": "evaluation/development/legacy/seed1/ckpt-i001000",
+      "metrics_sha256": "6bd3ef79195fb2ae68d4f854e3476312ab6ce907d8093fdc39ba704b3073ed9d",
+      "iterations": 1000,
+      "mean_gp": 0.8374440666149751
+    },
+    {
+      "checkpoint": "legacy/seed1/ckpt-i002000",
+      "policy_sha256": "def4d2591117b14ac8341820f5fae09159d321d009e11af06640c4e72225c2a3",
+      "training_sha256": "ecbed12056c6224af02ed479eabd8bb05e3b228a1939bc398e5a98e051a3bbbb",
+      "evaluation": "evaluation/development/legacy/seed1/ckpt-i002000",
+      "metrics_sha256": "3288b5ef0bba229afe5605d6ce3c2b7e7a9fb1f11e3eb236e06ea6fb2df4f0dd",
+      "iterations": 2000,
+      "mean_gp": 0.8094550333262412
+    },
+    {
+      "checkpoint": "legacy/seed1/ckpt-i004000",
+      "policy_sha256": "32e5d87c0a45f101c08f5ebca51395dd6af99a99bf10cfd2d4273ce83b9ee6e9",
+      "training_sha256": "34139f9d9794c1ac381a64108480790bfb5f056fd1ac7c0dd4ac1c44b483ccbb",
+      "evaluation": "evaluation/development/legacy/seed1/ckpt-i004000",
+      "metrics_sha256": "cd6455279354cf1cfc643fec5d874869fa1c0c42bbcb37f519860b6a9dc4a610",
+      "iterations": 4000,
+      "mean_gp": 0.4396360659952314
+    },
+    {
+      "checkpoint": "legacy/seed1/ckpt-i008000",
+      "policy_sha256": "17eef972c718a4ac12616ae922ee3877ad794a34d654891a47cd234b937fcbd9",
+      "training_sha256": "67ca7294080b4b2a626ba7edad9a1138625973a81856b1a58ae57576dfa04669",
+      "evaluation": "evaluation/development/legacy/seed1/ckpt-i008000",
+      "metrics_sha256": "7b43fd52074e223b74135d50b7695fe7fef832ede4689a43de9e42b55830a7cc",
+      "iterations": 8000,
+      "mean_gp": 0.11922062403376846
+    },
+    {
+      "checkpoint": "legacy/seed1/ckpt-i012000",
+      "policy_sha256": "35bd1d53a186eb78d5a9fe54bab9ea56e13cebdd4bf9abdc2137f8331a71a685",
+      "training_sha256": "56e51b71021908debd9fb8a13c05d6aa1807b610ff5dd295b7dc6b5189ba228e",
+      "evaluation": "evaluation/development/legacy/seed1/ckpt-i012000",
+      "metrics_sha256": "906f9b6f74179a474d4be47fa9f787c9eefc510f17d9bbb8fa499c9bf7bfc333",
+      "iterations": 12000,
+      "mean_gp": 0.1376027512930594
+    },
+    {
+      "checkpoint": "legacy/seed1/ckpt-i018000",
+      "policy_sha256": "3f14d6602ee326693c1182d16eda36dcad6c2ffa8338b96835955c506fa60570",
+      "training_sha256": "7142d552d7be3cf44ae552b6c6ebfe8638ce9e1cab0b945c69f04102ca9b5c9f",
+      "evaluation": "evaluation/development/legacy/seed1/ckpt-i018000",
+      "metrics_sha256": "f56c5c54d06caee88be0c1aefe331be5322fee56884007e53ad3f93eceff7e92",
+      "iterations": 18000,
+      "mean_gp": 0.12261065526414397
+    },
+    {
+      "checkpoint": "legacy/seed1/ckpt-final",
+      "policy_sha256": "3f14d6602ee326693c1182d16eda36dcad6c2ffa8338b96835955c506fa60570",
+      "training_sha256": "fad97359c74f3d784b760cb3e5e2ef0f79e162d5b3a03800df3e5a19e4438fdb",
+      "evaluation": "evaluation/development/legacy/seed1/ckpt-final",
+      "metrics_sha256": "98abd9a0fe4e45733e5727d538bc3586d647776a9c07197537897d3fc65e8574",
+      "iterations": 18000,
+      "mean_gp": 0.12261065526414397
+    },
+    {
+      "checkpoint": "legacy/seed2/ckpt-i000000",
+      "policy_sha256": "b272f4bb610bff9b44678a855afc84809b1164650785512f02b2e9a4f623a8df",
+      "training_sha256": "b776d118e4cf1bb3b18112fb7999c8d10ed88c68f4f42a8ef04c761b9f4b4735",
+      "evaluation": "evaluation/development/legacy/seed2/ckpt-i000000",
+      "metrics_sha256": "ed4d195798dc8ec20caa0d063bd3459ccd9ca5395b19fa41038981ede0dedb99",
+      "iterations": 0,
+      "mean_gp": 0.006679892641312516
+    },
+    {
+      "checkpoint": "legacy/seed2/ckpt-i000250",
+      "policy_sha256": "d85767c3bb0061b7993189738cd1a80102633f3e819d4f45a3d9010d1109e973",
+      "training_sha256": "7825a9c639253514dde493378f0a29cfbf6cbe1003bb9bd2717177df269eaa57",
+      "evaluation": "evaluation/development/legacy/seed2/ckpt-i000250",
+      "metrics_sha256": "5dde1460959c3c4c0835d5918777cd7675e014337b1daed5aac88c6823fc6572",
+      "iterations": 250,
+      "mean_gp": 0.758789310285606
+    },
+    {
+      "checkpoint": "legacy/seed2/ckpt-i000500",
+      "policy_sha256": "770a04543bef7904892706dec5544316cb0fd794d2ab946aff81a91c420248bf",
+      "training_sha256": "ae5cf73c1bbe373af818d33cd7f77a28454549a12f222725593026e5df271f2a",
+      "evaluation": "evaluation/development/legacy/seed2/ckpt-i000500",
+      "metrics_sha256": "eeacbc005b7ad2354fa7afba29e141088a2406ac08a9dbb50c479a4da526b5d2",
+      "iterations": 500,
+      "mean_gp": 0.6572859193566144
+    },
+    {
+      "checkpoint": "legacy/seed2/ckpt-i001000",
+      "policy_sha256": "ca3a2dbbced47dc40379a6071e1f3d20feecd9c5ce8a65b7d696be6959811be1",
+      "training_sha256": "949448c54a2b3b76e631ccb1af488a033ae99c458dd372ffffc0158d615dd48c",
+      "evaluation": "evaluation/development/legacy/seed2/ckpt-i001000",
+      "metrics_sha256": "9279a32e6032dec89e1fbc919eabd000b78403312c2e13c25867813557b92737",
+      "iterations": 1000,
+      "mean_gp": 0.8749183457353237
+    },
+    {
+      "checkpoint": "legacy/seed2/ckpt-i002000",
+      "policy_sha256": "9dcb9ee6c2fa4b09ee05de97e1792a7d42503891b8a5f05a4c0926816e80cc36",
+      "training_sha256": "fd5b493caaa5b4a1f2e72def7a41928d85894829786993bcf61a6f165373310d",
+      "evaluation": "evaluation/development/legacy/seed2/ckpt-i002000",
+      "metrics_sha256": "8f2ad940262a2dd29919d48cfa0c2ab36253fc8ef86fed3b0fc9147764b040e3",
+      "iterations": 2000,
+      "mean_gp": 0.7135383628211928
+    },
+    {
+      "checkpoint": "legacy/seed2/ckpt-i004000",
+      "policy_sha256": "6989f0ee431368830f4009612e9634e3c2f764d7967436c25023f3153b382466",
+      "training_sha256": "6e8d3834d8b9d70e60b0db93641c66341ceda95a83ae1c64f89a1dbf81ff9bd9",
+      "evaluation": "evaluation/development/legacy/seed2/ckpt-i004000",
+      "metrics_sha256": "07d742f9d5cc34361ec3507ef09b77f2719931dd6c0257bd02d3c9876cdede98",
+      "iterations": 4000,
+      "mean_gp": 0.16041429987913344
+    },
+    {
+      "checkpoint": "legacy/seed2/ckpt-i008000",
+      "policy_sha256": "2aab49662695ae5fbd306a5d715c3144762d8f8ae77672babaa529e908e16973",
+      "training_sha256": "f8bcbfcf520ff3357c9b1dbdbfcce8c2587237c09342f4b0eb7fe1c8973238ec",
+      "evaluation": "evaluation/development/legacy/seed2/ckpt-i008000",
+      "metrics_sha256": "460e8c6b6a15767b6157eb532d4c06f338f96710bbd976d0b77dbed8eab28865",
+      "iterations": 8000,
+      "mean_gp": 0.119149701604753
+    },
+    {
+      "checkpoint": "legacy/seed2/ckpt-i012000",
+      "policy_sha256": "d7c67e822fcb9bd0800bbc7b17d08d183907aac63e8c05b9526daa36a11fde83",
+      "training_sha256": "eb8176b01bb05d12abc5036181d07a825110614747ad016c87cda998d5d52198",
+      "evaluation": "evaluation/development/legacy/seed2/ckpt-i012000",
+      "metrics_sha256": "492dd0689953b4218668339ce880a77e0f2cc7b41f417ce2d3ef3f9b6cc1854d",
+      "iterations": 12000,
+      "mean_gp": 0.14121991179048635
+    },
+    {
+      "checkpoint": "legacy/seed2/ckpt-i018000",
+      "policy_sha256": "1e976286ba2a219951a678d1cde36cfded9ad71f842ccf96d89233eceef8ef11",
+      "training_sha256": "82b07e254efeea319bb667b8fbc390ecad62718efbf4c4402cdc6a2c64c2cf9b",
+      "evaluation": "evaluation/development/legacy/seed2/ckpt-i018000",
+      "metrics_sha256": "70c3e48ffdb96b072278c345f618818ac0797d755927e804dbc7a315aeb8077d",
+      "iterations": 18000,
+      "mean_gp": 0.10413547418311561
+    },
+    {
+      "checkpoint": "legacy/seed2/ckpt-final",
+      "policy_sha256": "1e976286ba2a219951a678d1cde36cfded9ad71f842ccf96d89233eceef8ef11",
+      "training_sha256": "3de486fb390367f05bd020dab92260d12334f2779f3ebe92cec5f01bcd660f41",
+      "evaluation": "evaluation/development/legacy/seed2/ckpt-final",
+      "metrics_sha256": "9840193cf54599f254c6beedc3ff180985ff05171031c173bcd71f6d8ea1ae66",
+      "iterations": 18000,
+      "mean_gp": 0.10413547418311561
+    },
+    {
+      "checkpoint": "conditional/seed0/ckpt-i000000",
+      "policy_sha256": "83e93e45ef57ba0913508f004ac65b61f09641caf115b9708cfbc8fbc8b13bbb",
+      "training_sha256": "f883bb8ebd87a2421c002110f1222b65b22872e7bc3859e01760058f97e90d8d",
+      "evaluation": "evaluation/development/conditional/seed0/ckpt-i000000",
+      "metrics_sha256": "ddceb81bcad1afdce0a40a966c04557e94d2bc60b41dace80547ed243f067b3a",
+      "iterations": 0,
+      "mean_gp": 0.04990321892734175
+    },
+    {
+      "checkpoint": "conditional/seed0/ckpt-i000250",
+      "policy_sha256": "60cbc6ef6392fee7e64759491a77c98cd3f6a344a0c2c0594b654fe414d20ef9",
+      "training_sha256": "81e1661ad85061c04b89d9b685b45982632a508129de7093a64ef7006d501aa1",
+      "evaluation": "evaluation/development/conditional/seed0/ckpt-i000250",
+      "metrics_sha256": "6cdac6f325615532b99d4ce1781d2a83fd15b277b33e924ad02b65f1474102a4",
+      "iterations": 250,
+      "mean_gp": 0.6581776164560812
+    },
+    {
+      "checkpoint": "conditional/seed0/ckpt-i000500",
+      "policy_sha256": "c89dfd2877963f09a2b40bf70c5544304f13467c7c2c1eeb3684560acc211157",
+      "training_sha256": "e61efbeeaf2ed88d4a8cf250a590999c72ca35be6d1249103a94d4b6d02fd842",
+      "evaluation": "evaluation/development/conditional/seed0/ckpt-i000500",
+      "metrics_sha256": "7eb6fb0be63f7cc1335c0bb2a5a34619bfb8c675cb0e9c80a6d28501574b0630",
+      "iterations": 500,
+      "mean_gp": 0.6725565528130067
+    },
+    {
+      "checkpoint": "conditional/seed0/ckpt-i001000",
+      "policy_sha256": "cc55e3e4b72cb6bc1017e79c13229e185ed89c358b2c8ca9111d3ab9896870fa",
+      "training_sha256": "041e2dbbf4ed172e817c2ebe0076d34ddb53a9670a1595639b000588b1ef3cdd",
+      "evaluation": "evaluation/development/conditional/seed0/ckpt-i001000",
+      "metrics_sha256": "e3a70cafb60b07c5f0e7ac2f1881d6c63800f08a1d38fca9136c07609721d648",
+      "iterations": 1000,
+      "mean_gp": 0.7235200985997737
+    },
+    {
+      "checkpoint": "conditional/seed0/ckpt-i002000",
+      "policy_sha256": "fd26da2a14cdf6505e85fa7bce362dae58b5b8ab92d7a05fb6a95b5901777e89",
+      "training_sha256": "6574ddfc88915f3a23b67ad005404edbb026bd37e68ba68bc1710f78d7b661de",
+      "evaluation": "evaluation/development/conditional/seed0/ckpt-i002000",
+      "metrics_sha256": "d2cfa2dd2c6b7269a888fcac6748570ccbebd87d2ad57072905a7afd86c16419",
+      "iterations": 2000,
+      "mean_gp": 0.16448255619775193
+    },
+    {
+      "checkpoint": "conditional/seed0/ckpt-i004000",
+      "policy_sha256": "fdbab05af92e6ea23942eaa0a39ff2177afd2b307e44a248006807831c5e12cd",
+      "training_sha256": "374a4c2e93a0f58d3314f81fe27d46fe95cceee5aebac4077b7a2341a0d3f28a",
+      "evaluation": "evaluation/development/conditional/seed0/ckpt-i004000",
+      "metrics_sha256": "2695b478d5794271c6ca7143515c777aaa3523faef1fa150d6845b98996bc794",
+      "iterations": 4000,
+      "mean_gp": 0.185386461650476
+    },
+    {
+      "checkpoint": "conditional/seed0/ckpt-i008000",
+      "policy_sha256": "c590ff3069ec531f186b23996724b48a92b14a3c02546e4aa754f0bc9d762a7c",
+      "training_sha256": "284fbf3c8ec6febf9a902c1f4174c59ffab3322f27970e737906f5a2ed104014",
+      "evaluation": "evaluation/development/conditional/seed0/ckpt-i008000",
+      "metrics_sha256": "da2e1716c7b3cce181028eb820935d17d54222d98672c7174a33cd5ffd49cfb8",
+      "iterations": 8000,
+      "mean_gp": 0.14775970809497083
+    },
+    {
+      "checkpoint": "conditional/seed0/ckpt-i012000",
+      "policy_sha256": "e5ea99af5ca6dbd69d8d6c6bde66854921df5d4ad1273427efa5d0defdb58f3b",
+      "training_sha256": "47db230a561625a33c2ebb4846b77e72f9d1f8de7ebedfae8cd6c9e6416816db",
+      "evaluation": "evaluation/development/conditional/seed0/ckpt-i012000",
+      "metrics_sha256": "c2dc55c594eb486488368be2093d5eddee907dee3770f7a6dbd020666637aca9",
+      "iterations": 12000,
+      "mean_gp": 0.14822782947573102
+    },
+    {
+      "checkpoint": "conditional/seed0/ckpt-i018000",
+      "policy_sha256": "411e2fe30fc33bdb10f85005e8ea5b90720d8a894ea102135840c43c1bad23cd",
+      "training_sha256": "03962f97413978b826f95ef6e42f039ae80df061d7bde0e6a97ee882e9e79917",
+      "evaluation": "evaluation/development/conditional/seed0/ckpt-i018000",
+      "metrics_sha256": "10741faefac3d8e4873648619988c4d293e8a3dac6fbb5f86cb8ff5c0de3a84b",
+      "iterations": 18000,
+      "mean_gp": 0.19236828538744752
+    },
+    {
+      "checkpoint": "conditional/seed0/ckpt-final",
+      "policy_sha256": "411e2fe30fc33bdb10f85005e8ea5b90720d8a894ea102135840c43c1bad23cd",
+      "training_sha256": "097d74df4a3b58f56ddf5d5404708865f1e4ee84ab233955d5a58f7f0fd36e55",
+      "evaluation": "evaluation/development/conditional/seed0/ckpt-final",
+      "metrics_sha256": "dbe004106bc35bc5b1200742fd1967c1eceb2309064fd2821f17679a07402ec3",
+      "iterations": 18000,
+      "mean_gp": 0.19236828538744752
+    },
+    {
+      "checkpoint": "conditional/seed1/ckpt-i000000",
+      "policy_sha256": "4cc5a909b625e0ad82ed99b23e604e2e2014836e308c62a8dcb6d71f6ee7ec93",
+      "training_sha256": "44430effc217a436b7d846d309e7230a86e710895f055f50b8e8b3941a04ebbd",
+      "evaluation": "evaluation/development/conditional/seed1/ckpt-i000000",
+      "metrics_sha256": "0598d3841c05e4cd1207cb52c67fb221b113a19c3ba0a0076d60e1c5a8d2a8e2",
+      "iterations": 0,
+      "mean_gp": 0.012375778745439483
+    },
+    {
+      "checkpoint": "conditional/seed1/ckpt-i000250",
+      "policy_sha256": "a21da6bf937f40d0ba39cbf090c4e8f9422dbf800339c4be94bed60f1b6efe12",
+      "training_sha256": "725ec08869f371c643e9851d4f524918086fc299984f7c4b75c6a67cd6e2a443",
+      "evaluation": "evaluation/development/conditional/seed1/ckpt-i000250",
+      "metrics_sha256": "46cf3cdf76e04a8a0d8d27a360a1c1dd351c7a26c3e1b8511798aec8467cd669",
+      "iterations": 250,
+      "mean_gp": 0.640061534133495
+    },
+    {
+      "checkpoint": "conditional/seed1/ckpt-i000500",
+      "policy_sha256": "11ca4b4f3c4ce2fb38585c9e59532db71d6a044837c5470b8c8ff0cd85729d0c",
+      "training_sha256": "2a8fd25f9257dfcf6cee2c2832224e6024b4cde291070b48040e6652ac414ca6",
+      "evaluation": "evaluation/development/conditional/seed1/ckpt-i000500",
+      "metrics_sha256": "b75ffa33ab06cf51abbf716afe19dd377846bb7ebbdf43d47ff017c28c4c0470",
+      "iterations": 500,
+      "mean_gp": 0.45895818187517373
+    },
+    {
+      "checkpoint": "conditional/seed1/ckpt-i001000",
+      "policy_sha256": "cfbe473387ec8526ea17fe29c0f5ae372839a3eac58c271712923b75169dbfac",
+      "training_sha256": "0c2a6b92e87d0b79b6c499be30a008346ddc940acd9ddf7c7dad358da5877a1f",
+      "evaluation": "evaluation/development/conditional/seed1/ckpt-i001000",
+      "metrics_sha256": "ebf38bd124a668de1c9dd2596420420ecb5f2f7a11cfe13c814d79d0f3f76ac4",
+      "iterations": 1000,
+      "mean_gp": 0.5310960951457665
+    },
+    {
+      "checkpoint": "conditional/seed1/ckpt-i002000",
+      "policy_sha256": "732ab9aaf5ca56d2cb537f91e4c6d33905a68e7eb3cab092f0f929a66fcf1ad4",
+      "training_sha256": "eae0740be25ab456a333675d1cbec92fb1418cc216c21590767f6cb6192690a6",
+      "evaluation": "evaluation/development/conditional/seed1/ckpt-i002000",
+      "metrics_sha256": "44786b172e9b9446dfcc8653a6ca5941006a484adbc8775f74e250efd314b849",
+      "iterations": 2000,
+      "mean_gp": 0.4694045267494164
+    },
+    {
+      "checkpoint": "conditional/seed1/ckpt-i004000",
+      "policy_sha256": "3f1baad65379e4769d222b6852ffb1db35c29a67213278b737651b1fbb1ea938",
+      "training_sha256": "b7e53fa6df9f1572d4a9b983cb181f06c353093fa9bfca5f5734f7ecc32a7908",
+      "evaluation": "evaluation/development/conditional/seed1/ckpt-i004000",
+      "metrics_sha256": "749bc7fe7379c9e608c80e675a56f4d56f44f6c010de8ede1f2ed58f72453b52",
+      "iterations": 4000,
+      "mean_gp": 0.21605570344124986
+    },
+    {
+      "checkpoint": "conditional/seed1/ckpt-i008000",
+      "policy_sha256": "d5eb33a36ebe0f165c53a08d3325eec00bdec33c774e02492edc8253a05549ab",
+      "training_sha256": "085e6ed9e8ed853b9686fde3a74a01a34fc6629bb7ba7afd71a3436bb233ca69",
+      "evaluation": "evaluation/development/conditional/seed1/ckpt-i008000",
+      "metrics_sha256": "10225437045729b11b9229d1cf1d941bfd5bf3382c4dd12104f6d534731517f3",
+      "iterations": 8000,
+      "mean_gp": 0.20142858981304204
+    },
+    {
+      "checkpoint": "conditional/seed1/ckpt-i012000",
+      "policy_sha256": "76fd3893ec52f33daa08c1d37571ae2268be288b5e2dfb25dd6ee346a6a1d431",
+      "training_sha256": "66f0136e790684581080321d5d4cbef8ecfe8859dface30eb9a6d7ab18e3c715",
+      "evaluation": "evaluation/development/conditional/seed1/ckpt-i012000",
+      "metrics_sha256": "99014241aefab101d4d15c8f58aabc7c232b9a1deacda95b4079e20eb6c013a7",
+      "iterations": 12000,
+      "mean_gp": 0.1795805569331036
+    },
+    {
+      "checkpoint": "conditional/seed1/ckpt-i018000",
+      "policy_sha256": "ff007f4d27cc15210df5daae0a7859ee64dfe58035c7b54e999f190f7544e739",
+      "training_sha256": "6199d6c3f7933238ee001015e971249e5eb5ae78a9e1e81e4abd371762733435",
+      "evaluation": "evaluation/development/conditional/seed1/ckpt-i018000",
+      "metrics_sha256": "0e1597781a0141f1057b7b84639cf979147fbc49bf275740169a76b79c1ae19d",
+      "iterations": 18000,
+      "mean_gp": 0.22652225385533475
+    },
+    {
+      "checkpoint": "conditional/seed1/ckpt-final",
+      "policy_sha256": "ff007f4d27cc15210df5daae0a7859ee64dfe58035c7b54e999f190f7544e739",
+      "training_sha256": "daef87e2a16b806d41bf486c2a570727d3315302726fcd531e9979e41668e900",
+      "evaluation": "evaluation/development/conditional/seed1/ckpt-final",
+      "metrics_sha256": "127aab5d4883b1f299fb3767cd0a7630a827499c7e4033ec3f0a13b633fd0c6e",
+      "iterations": 18000,
+      "mean_gp": 0.22652225385533475
+    },
+    {
+      "checkpoint": "conditional/seed2/ckpt-i000000",
+      "policy_sha256": "b272f4bb610bff9b44678a855afc84809b1164650785512f02b2e9a4f623a8df",
+      "training_sha256": "be4bad387403b1847738a454121073e3648b68a3ba53bf528497776de7fa69e1",
+      "evaluation": "evaluation/development/conditional/seed2/ckpt-i000000",
+      "metrics_sha256": "d6ac283c1d88b8317bd4899a02cdc9058886f370cfa517ae2645ca11a4c8cdcf",
+      "iterations": 0,
+      "mean_gp": 0.006679892641312516
+    },
+    {
+      "checkpoint": "conditional/seed2/ckpt-i000250",
+      "policy_sha256": "886d74c27d1a2a529a0df2920ae78501892fd2de80baa86c3a1722c6e83cabb5",
+      "training_sha256": "52f49a1de91f07398d6a3ae8d80cb48ef686be200f7d846439e5921912ef5822",
+      "evaluation": "evaluation/development/conditional/seed2/ckpt-i000250",
+      "metrics_sha256": "9119f5b4fb11ad73a4c466b2808ba39117dce96cb18c0055975439698a473344",
+      "iterations": 250,
+      "mean_gp": 0.6814881023588798
+    },
+    {
+      "checkpoint": "conditional/seed2/ckpt-i000500",
+      "policy_sha256": "70add087ab8e321f5cb0c3df9a5fc5bdc13a3f6d259a58d300aa16515ac53080",
+      "training_sha256": "ebb992f8fe099ca4063dc2bd5697853623b8426e0193c4f33ea8f641f0f8a5ef",
+      "evaluation": "evaluation/development/conditional/seed2/ckpt-i000500",
+      "metrics_sha256": "4fb25fcb44f1d9bd6c773cee0855d70e8c65c9b462983d53a80efb399cb76be0",
+      "iterations": 500,
+      "mean_gp": 0.5179127950233622
+    },
+    {
+      "checkpoint": "conditional/seed2/ckpt-i001000",
+      "policy_sha256": "b66b85202932af522adb8e63f57a0e9148af81decdbb02af9f558c9d3de1d5ce",
+      "training_sha256": "e7130f06f6d10d12f843028c5a131a468bc67daa109eb1524a01f6363d84e73d",
+      "evaluation": "evaluation/development/conditional/seed2/ckpt-i001000",
+      "metrics_sha256": "d1848993b4155ecda6c29b72000e651f14cf51516a5c0c3bd593d548faf522f4",
+      "iterations": 1000,
+      "mean_gp": 0.6725558087631847
+    },
+    {
+      "checkpoint": "conditional/seed2/ckpt-i002000",
+      "policy_sha256": "4b4d13dcb8692e443f75d5725e4e06af7966dbd5dbbb85b3514d2f78cb5ac5a0",
+      "training_sha256": "82de398e34934bd42fd9dc6b39b58ece0f69214f6190293dc16b3590bf2b6acc",
+      "evaluation": "evaluation/development/conditional/seed2/ckpt-i002000",
+      "metrics_sha256": "7389f8d55f296ac1de30f97a53a0fdaa3651a88b02ec9f2e3076d8772fe7fed9",
+      "iterations": 2000,
+      "mean_gp": 0.26959509705228507
+    },
+    {
+      "checkpoint": "conditional/seed2/ckpt-i004000",
+      "policy_sha256": "9f77b914d2d108f8d564d71ab4af9b4599399cca760edd47659d8ec381fddeeb",
+      "training_sha256": "14a78c6dcf4f9ac2b01f9ccefdde2a0d78d7505f18eedd7a8995d886b369c798",
+      "evaluation": "evaluation/development/conditional/seed2/ckpt-i004000",
+      "metrics_sha256": "d41c960583f5e26615da8c52d1370c8dbc5c87d151b4e33b5df6a6a64845d380",
+      "iterations": 4000,
+      "mean_gp": 0.17994567928299834
+    },
+    {
+      "checkpoint": "conditional/seed2/ckpt-i008000",
+      "policy_sha256": "a58fa80494660582df682b2afa3c9eb790edce62b77bea544c963828f40f018d",
+      "training_sha256": "9f0d37ae81ff5116b45c1149e80fef410aa4865b570238661daf53cd99cf7f12",
+      "evaluation": "evaluation/development/conditional/seed2/ckpt-i008000",
+      "metrics_sha256": "683e100f6a2e96e88db9ac01a7e68c4b3a53b3d2423f7a957fe6cb22ddcd9249",
+      "iterations": 8000,
+      "mean_gp": 0.1594906669699747
+    },
+    {
+      "checkpoint": "conditional/seed2/ckpt-i012000",
+      "policy_sha256": "7a2b38c9084f123313865dbfc572a43d3b1166c8731965cb4006572087f02f70",
+      "training_sha256": "0f8bbe5e6d8fad5fbf9df70806395ec47976f02bf602020b8b52f320409c7063",
+      "evaluation": "evaluation/development/conditional/seed2/ckpt-i012000",
+      "metrics_sha256": "1544d1c308a68305d94e1d8f8b2c428d59a2db2228baad2b257b0680471f654e",
+      "iterations": 12000,
+      "mean_gp": 0.18513041514374795
+    },
+    {
+      "checkpoint": "conditional/seed2/ckpt-i018000",
+      "policy_sha256": "39a68904ba462e2c16359008c28fcbc9d8454483ce3b0bc23360db47ceeb9193",
+      "training_sha256": "b92ef7ec876cd6159aab78ce89833bcb8860d1eada7707bffa8380c215ac44a5",
+      "evaluation": "evaluation/development/conditional/seed2/ckpt-i018000",
+      "metrics_sha256": "5e52e32a06d3b836884d2c9138c3ffc034f920954c2c86e559573f9e3de1f3f6",
+      "iterations": 18000,
+      "mean_gp": 0.16867634037911258
+    },
+    {
+      "checkpoint": "conditional/seed2/ckpt-final",
+      "policy_sha256": "39a68904ba462e2c16359008c28fcbc9d8454483ce3b0bc23360db47ceeb9193",
+      "training_sha256": "66f4e6bf776a3a9a97e03196d9d2837dffeca107692046ce829901da5292822c",
+      "evaluation": "evaluation/development/conditional/seed2/ckpt-final",
+      "metrics_sha256": "ad30fdc2e75fd414020edea06cbad2fd11ce08adf8520f0e17f81eef96222702",
+      "iterations": 18000,
+      "mean_gp": 0.16867634037911258
+    },
+    {
+      "checkpoint": "weighted/seed0/ckpt-i000000",
+      "policy_sha256": "83e93e45ef57ba0913508f004ac65b61f09641caf115b9708cfbc8fbc8b13bbb",
+      "training_sha256": "d931ef573e592c799f44be5eb9f54eca4e8f5906a6345126eb6e186aec114727",
+      "evaluation": "evaluation/development/weighted/seed0/ckpt-i000000",
+      "metrics_sha256": "60cb640d2b169e57e123ea06603a199e8b13d72505fcfde531c938c2f3858108",
+      "iterations": 0,
+      "mean_gp": 0.04990321892734175
+    },
+    {
+      "checkpoint": "weighted/seed0/ckpt-i000250",
+      "policy_sha256": "c700e3a2fbb6126d7a075c4c9d97609e58f291f6d0cc9e34eca842e04c5188e7",
+      "training_sha256": "0b89c32dedede4323db77fd2a152fad69890b2d673af0987c2e1a9469c22a201",
+      "evaluation": "evaluation/development/weighted/seed0/ckpt-i000250",
+      "metrics_sha256": "f2ffa9ec6b6a5a7b583f43d66c6233f9651c26efcd83efa05c2d6c48494512ce",
+      "iterations": 250,
+      "mean_gp": 0.6961016034814024
+    },
+    {
+      "checkpoint": "weighted/seed0/ckpt-i000500",
+      "policy_sha256": "ed47f05c00d42af4b03e52d70fb03dba262824771e9f956ae9046680d7d3cb87",
+      "training_sha256": "b3c5bc8ba7b9b68d69156af05de8db9369ad589059f58721cb34bae68fc04c8e",
+      "evaluation": "evaluation/development/weighted/seed0/ckpt-i000500",
+      "metrics_sha256": "b356422f4cb3a3a887cc0ea2fb701af8a8eb0ec4ff61d45f57d4c7c7504c5865",
+      "iterations": 500,
+      "mean_gp": 0.9119288889461329
+    },
+    {
+      "checkpoint": "weighted/seed0/ckpt-i001000",
+      "policy_sha256": "13b166b3931b7c4b24ce29c8d9dbaacc5dda840541e505d9586a1316943eda77",
+      "training_sha256": "0379ddf9391ee2491535a7fe62915330ddddc75331b8db1173075af8494648cc",
+      "evaluation": "evaluation/development/weighted/seed0/ckpt-i001000",
+      "metrics_sha256": "c9afa0ece50b94b8d3fdffddb73b3e96a2084a3a489c730367026c661db3b3e1",
+      "iterations": 1000,
+      "mean_gp": 0.9214963287298221
+    },
+    {
+      "checkpoint": "weighted/seed0/ckpt-i002000",
+      "policy_sha256": "53f9ee2ce58770b6f987c4d7d2bec679db00de27102516b4e5db14bb4915225e",
+      "training_sha256": "1412e35f4df48a5abb72dc9d3893b61473d088956d618f69c15bc90f8306a033",
+      "evaluation": "evaluation/development/weighted/seed0/ckpt-i002000",
+      "metrics_sha256": "a82df9b12d3e87a4e367d018746a544e8611e86ec2023f2c1c3d1465a2fbbbf5",
+      "iterations": 2000,
+      "mean_gp": 0.1131036145785037
+    },
+    {
+      "checkpoint": "weighted/seed0/ckpt-i004000",
+      "policy_sha256": "156a643cbe678e0a8039979f05cc82c5e7d22c13edb704f4fe5434228ca5d1db",
+      "training_sha256": "c6be96111a1b3cc7f0e5971c9647e67c3c58aee0fec5dc163edf8d8f4a149e96",
+      "evaluation": "evaluation/development/weighted/seed0/ckpt-i004000",
+      "metrics_sha256": "d6f084a0c07631271fc588bfd192da3561a8fbf2bd9924a88b03c1e80a38825a",
+      "iterations": 4000,
+      "mean_gp": 0.10816703597654831
+    },
+    {
+      "checkpoint": "weighted/seed0/ckpt-i008000",
+      "policy_sha256": "c44e12e353be1feabab6a04459d7ec8f65477390c53569fe412e2a0d01a132d0",
+      "training_sha256": "71fbbb0766bf8e14cc7517559a1c11d6d8167b1470451812e9be21ed5a26986a",
+      "evaluation": "evaluation/development/weighted/seed0/ckpt-i008000",
+      "metrics_sha256": "2ce774dae349dbe2aee300cc62945904182f1c0882cf6f5946759c7cb76ac9dc",
+      "iterations": 8000,
+      "mean_gp": 0.10984822290261881
+    },
+    {
+      "checkpoint": "weighted/seed0/ckpt-i012000",
+      "policy_sha256": "d9cf165108186d766b544c2d054c7f5cc89c094ad80b2da1c6a2b24835b76694",
+      "training_sha256": "2300cb2a85e9c7fe7d4902acc499e40393676d1657cc0d2bcf80c6288329eb8a",
+      "evaluation": "evaluation/development/weighted/seed0/ckpt-i012000",
+      "metrics_sha256": "49406f4da7e0026565e6a9b7fd20e5a7d9bbe2ac48df55a2c85377c61ec8fa87",
+      "iterations": 12000,
+      "mean_gp": 0.1438850711533715
+    },
+    {
+      "checkpoint": "weighted/seed0/ckpt-i018000",
+      "policy_sha256": "e999c0b4da11fcc71063feef525c229fe883d1f7c8fdb56b700cfe4c0c0d012f",
+      "training_sha256": "b93669ea5fe58f9970f7d86206314144f85078d4c36191aa924f58aac7bc2e92",
+      "evaluation": "evaluation/development/weighted/seed0/ckpt-i018000",
+      "metrics_sha256": "56dcb079d25ed9801c569ec6abd31c39b062d87dec203b0f643aea2babf05460",
+      "iterations": 18000,
+      "mean_gp": 0.12153021478833105
+    },
+    {
+      "checkpoint": "weighted/seed0/ckpt-final",
+      "policy_sha256": "e999c0b4da11fcc71063feef525c229fe883d1f7c8fdb56b700cfe4c0c0d012f",
+      "training_sha256": "ce0370b48bb100df847c9c2f08e87643069142ffdb11ad6f07565e4fb7123979",
+      "evaluation": "evaluation/development/weighted/seed0/ckpt-final",
+      "metrics_sha256": "52f7d5e4e1f830d56cccda5b38d7e399bda2fb04ee5190492f8b507c2fbeef25",
+      "iterations": 18000,
+      "mean_gp": 0.12153021478833105
+    },
+    {
+      "checkpoint": "weighted/seed1/ckpt-i000000",
+      "policy_sha256": "4cc5a909b625e0ad82ed99b23e604e2e2014836e308c62a8dcb6d71f6ee7ec93",
+      "training_sha256": "b138f11c8b9aa9c5376b97b3d1081e03965a67ea7069b6ab5ef47eb961654338",
+      "evaluation": "evaluation/development/weighted/seed1/ckpt-i000000",
+      "metrics_sha256": "5f1807731bde0dc473342013681c9000950f63c33180884eae2cdaae3e5b46e9",
+      "iterations": 0,
+      "mean_gp": 0.012375778745439483
+    },
+    {
+      "checkpoint": "weighted/seed1/ckpt-i000250",
+      "policy_sha256": "fe266b20a24daa40be21643696154266679ac262ee0946d347183cd351520af9",
+      "training_sha256": "33840bfee63fb934cbf714e697a4eb3c7035fe9b5441f168f5d52b91864bf190",
+      "evaluation": "evaluation/development/weighted/seed1/ckpt-i000250",
+      "metrics_sha256": "0dae16689237fcd0b0022a6e6516c87bc8b0bda0ec5fe61924358e1341dcca42",
+      "iterations": 250,
+      "mean_gp": 0.627528940543429
+    },
+    {
+      "checkpoint": "weighted/seed1/ckpt-i000500",
+      "policy_sha256": "547f0da4fbec8cb58969be88b8d34cffd17f7c45a1ed77e6906a936663f4f2e4",
+      "training_sha256": "38915781f2d68d2e7688ac026158e65f3c04f5c0e45d90d274afe066cf6a34c1",
+      "evaluation": "evaluation/development/weighted/seed1/ckpt-i000500",
+      "metrics_sha256": "587b42629ada450cd71306807fafa987dd599b89e7930150b5eacc466f5e750c",
+      "iterations": 500,
+      "mean_gp": 0.7511364838282131
+    },
+    {
+      "checkpoint": "weighted/seed1/ckpt-i001000",
+      "policy_sha256": "eeed3881ec6c62327c5a437dbc9fe0670551041eb99821067e7053b3ce278287",
+      "training_sha256": "4b73615edf45468a9daa80eef437055dc95630d5ec88b433a91376df265ee350",
+      "evaluation": "evaluation/development/weighted/seed1/ckpt-i001000",
+      "metrics_sha256": "eb7df27461d16f3d8eead810d722169f0ab8532f3cc0f3ac6ad939cb43d9348e",
+      "iterations": 1000,
+      "mean_gp": 0.6596192377014919
+    },
+    {
+      "checkpoint": "weighted/seed1/ckpt-i002000",
+      "policy_sha256": "944b6a1a50969d4744fcc5dbd3b97c2dd7c53806e19b2984a585fbb02dba5f4c",
+      "training_sha256": "03f1178435795e1fa7b0ce317154c3a76ffee50c2399b1f5a07a59ca55b30355",
+      "evaluation": "evaluation/development/weighted/seed1/ckpt-i002000",
+      "metrics_sha256": "3d45c35725e93a9f9298c44ffe06ba0c659f1b4889ba7c60b6f49d73a53e1bc4",
+      "iterations": 2000,
+      "mean_gp": 0.6365320349775228
+    },
+    {
+      "checkpoint": "weighted/seed1/ckpt-i004000",
+      "policy_sha256": "242765c378db6a84303ae983d7366fae74232238b65bd7e4728fe4849b225589",
+      "training_sha256": "3ee8ef469f11aa65b98dc1afa0fe6d253dd625a17d06b3e14f981d5d1115842e",
+      "evaluation": "evaluation/development/weighted/seed1/ckpt-i004000",
+      "metrics_sha256": "f6172f1546601abb625e6f247be9fe54f09b93dc1066e633a315db9329644b2d",
+      "iterations": 4000,
+      "mean_gp": 0.1701459700053283
+    },
+    {
+      "checkpoint": "weighted/seed1/ckpt-i008000",
+      "policy_sha256": "d1838ed116d95060a282cebe843e7a26ce7a206039b3579ab8e793f90e5c06c8",
+      "training_sha256": "d4ffddd411bfaa5b2ed59fa6936a16faf931d95360e5691184074ac91f891e5a",
+      "evaluation": "evaluation/development/weighted/seed1/ckpt-i008000",
+      "metrics_sha256": "4169e18562c3cdd8c66e8e698dbdd6b4b3786ae01b9931064db792028c571a37",
+      "iterations": 8000,
+      "mean_gp": 0.12522888090669107
+    },
+    {
+      "checkpoint": "weighted/seed1/ckpt-i012000",
+      "policy_sha256": "c74724efe5878973c70a9ff7b3cf51ab618899dd4eccda0ee082dd350462290b",
+      "training_sha256": "d3b16988489d9ce3cde644a251269705be0f95a6b3bef74bbf549c204159d5c1",
+      "evaluation": "evaluation/development/weighted/seed1/ckpt-i012000",
+      "metrics_sha256": "99241da76fe85f4c489a0828f8055de5e6c4a85a633bf24555b501ec4688fe3a",
+      "iterations": 12000,
+      "mean_gp": 0.1230626807616861
+    },
+    {
+      "checkpoint": "weighted/seed1/ckpt-i018000",
+      "policy_sha256": "d680507bf3e7166b6ed38ca25b281a21eef96d7cc6c95bd160d0bb915ade8382",
+      "training_sha256": "e422e4e2fbd138f6fe8a542d68f58d263db1469001099257fe561882afd1eab7",
+      "evaluation": "evaluation/development/weighted/seed1/ckpt-i018000",
+      "metrics_sha256": "869ac064dcaccd047522fb69ee72ca7d1660a1d725a6a1854abf3723c0b002d9",
+      "iterations": 18000,
+      "mean_gp": 0.12998584492113716
+    },
+    {
+      "checkpoint": "weighted/seed1/ckpt-final",
+      "policy_sha256": "d680507bf3e7166b6ed38ca25b281a21eef96d7cc6c95bd160d0bb915ade8382",
+      "training_sha256": "3e301133d64ec4c5361d25cfbdce72679aecccd93e23733a942ec060a87a75e6",
+      "evaluation": "evaluation/development/weighted/seed1/ckpt-final",
+      "metrics_sha256": "012ee760919a5702ed325a5a964db201df67bf63db0dcd40063d07c00b32e23f",
+      "iterations": 18000,
+      "mean_gp": 0.12998584492113716
+    },
+    {
+      "checkpoint": "weighted/seed2/ckpt-i000000",
+      "policy_sha256": "b272f4bb610bff9b44678a855afc84809b1164650785512f02b2e9a4f623a8df",
+      "training_sha256": "30627b1001a42534843145ab330a29bef6731896703e38184a4ceb45b3de24b7",
+      "evaluation": "evaluation/development/weighted/seed2/ckpt-i000000",
+      "metrics_sha256": "ddbb42335e559c3d4ff990680ad8a6d9263997072fc515771d9a0cdb6f236c47",
+      "iterations": 0,
+      "mean_gp": 0.006679892641312516
+    },
+    {
+      "checkpoint": "weighted/seed2/ckpt-i000250",
+      "policy_sha256": "a05eda73736748c9ea73411236e0c0118eb5836028ba233290a7f7839f99aa6c",
+      "training_sha256": "ffede7e5c1749415f77753777f6523a0be75b708c716fcb20b1d36129aa6de7c",
+      "evaluation": "evaluation/development/weighted/seed2/ckpt-i000250",
+      "metrics_sha256": "5b1e5d4288ece592989f63f17a55a450ae823b0b31c9aa5ddd7b465c2c672ee6",
+      "iterations": 250,
+      "mean_gp": 0.5028066899088316
+    },
+    {
+      "checkpoint": "weighted/seed2/ckpt-i000500",
+      "policy_sha256": "603daa99537c661114988cd5cfff3d3bdebe46d0dcbaa72746f375a956f8358e",
+      "training_sha256": "91dc8393237272e3db0df65e348b94064f7508deeb0705d5a97533d6c30920d1",
+      "evaluation": "evaluation/development/weighted/seed2/ckpt-i000500",
+      "metrics_sha256": "b6438ff91a77cd119d52dcd61a475e38a7c201296cdec28a972849dd8aa20533",
+      "iterations": 500,
+      "mean_gp": 0.7526735197385324
+    },
+    {
+      "checkpoint": "weighted/seed2/ckpt-i001000",
+      "policy_sha256": "85ad6e3e7f88a1e58be50e35785d607bef14b082f8aafd7bc8987303e40de01d",
+      "training_sha256": "3fcead4e0610b2440f8049c6db101f1192982a18e8858e43e47b0ab9b8961048",
+      "evaluation": "evaluation/development/weighted/seed2/ckpt-i001000",
+      "metrics_sha256": "1c67f69738f4748cc9f563ffa47bc61d8855b077bb8f13dc237302c99073eede",
+      "iterations": 1000,
+      "mean_gp": 0.9169183421019662
+    },
+    {
+      "checkpoint": "weighted/seed2/ckpt-i002000",
+      "policy_sha256": "49684bc26ecd0871876ac350c5c441d957d9b504372e2d9a777b753b45703776",
+      "training_sha256": "eb7af177466de2e05fea2031c095edd3c1314015360965caf01275051ffed4d6",
+      "evaluation": "evaluation/development/weighted/seed2/ckpt-i002000",
+      "metrics_sha256": "e1a78159945d361e42bb7bf874958c6dcc8fb1deae9b00fc4501f28ca16a5ae2",
+      "iterations": 2000,
+      "mean_gp": 0.33249922849472285
+    },
+    {
+      "checkpoint": "weighted/seed2/ckpt-i004000",
+      "policy_sha256": "4eccce6dd6c212dc6f64c32a038a54a0da6fc3195710918d94159ea6ce580160",
+      "training_sha256": "c30a5a7201463fa9f001297f7ffe18ff7f9b47e8753814422a0060efb55e9a3a",
+      "evaluation": "evaluation/development/weighted/seed2/ckpt-i004000",
+      "metrics_sha256": "4bbd9e6e168bd73dda5e0816f10a2d025e835c9a483f5831f3c061f75dbbcf1e",
+      "iterations": 4000,
+      "mean_gp": 0.11266108930078149
+    },
+    {
+      "checkpoint": "weighted/seed2/ckpt-i008000",
+      "policy_sha256": "4a55c09e5b474fb45eaceb9953ad527d62a74eb9367f0be6fbdef665b42676a4",
+      "training_sha256": "069db3e5a413b9a2b914dd0dcd00cdf5b63656e4de649eebcaf4e570b52d161c",
+      "evaluation": "evaluation/development/weighted/seed2/ckpt-i008000",
+      "metrics_sha256": "caed113629c64943ed1ef1abe984bad7c1803e7fc541e05c38457a60c2c8bfdc",
+      "iterations": 8000,
+      "mean_gp": 0.10679163695744895
+    },
+    {
+      "checkpoint": "weighted/seed2/ckpt-i012000",
+      "policy_sha256": "07ee668601a53ae0cb30bf279a67d0c658308b479cfa6679c3b047f7c73a9850",
+      "training_sha256": "47f7ad734b20e519c352ee5067ec04ecb577c0c3c91506963167b31957c913b5",
+      "evaluation": "evaluation/development/weighted/seed2/ckpt-i012000",
+      "metrics_sha256": "3cd80eed3119c5a9bdf03294fa97e8a5799b72bf83e7cf7228c0103ddb70397f",
+      "iterations": 12000,
+      "mean_gp": 0.1241166984652666
+    },
+    {
+      "checkpoint": "weighted/seed2/ckpt-i018000",
+      "policy_sha256": "9f96b86e73ce83d697b82df09a03d146f8abb4748c011e3c5a433c9a040f0a9d",
+      "training_sha256": "a5435204dd4b40eb82c40c246db029852667143149794582ed0309f20d275b2f",
+      "evaluation": "evaluation/development/weighted/seed2/ckpt-i018000",
+      "metrics_sha256": "6c43ec688a47a03e25ee98a1510a7b64a420385b6af258dc3fc9eb51af9f0237",
+      "iterations": 18000,
+      "mean_gp": 0.1269438503870917
+    },
+    {
+      "checkpoint": "weighted/seed2/ckpt-final",
+      "policy_sha256": "9f96b86e73ce83d697b82df09a03d146f8abb4748c011e3c5a433c9a040f0a9d",
+      "training_sha256": "1fb3589df95aaa5b8cc959c4a6e221151e4d662ee8809aa8092c58b3020aa3cd",
+      "evaluation": "evaluation/development/weighted/seed2/ckpt-final",
+      "metrics_sha256": "34014e87095ea1d48464866c4175ea30a2a7ef4ccce5e198dc4582ff03e581be",
+      "iterations": 18000,
+      "mean_gp": 0.1269438503870917
+    },
+    {
+      "checkpoint": "conditional_weighted/seed0/ckpt-i000000",
+      "policy_sha256": "83e93e45ef57ba0913508f004ac65b61f09641caf115b9708cfbc8fbc8b13bbb",
+      "training_sha256": "7cf736022798edaa096192eb7a7e2389427b247f0b0e7be23f08bd3887e0f2dd",
+      "evaluation": "evaluation/development/conditional_weighted/seed0/ckpt-i000000",
+      "metrics_sha256": "dfa4728e7d153fb67dfbc9ade7ca48c540fe636d5c1129522c953ba278143ef0",
+      "iterations": 0,
+      "mean_gp": 0.04990321892734175
+    },
+    {
+      "checkpoint": "conditional_weighted/seed0/ckpt-i000250",
+      "policy_sha256": "b42e9bbb88297fbf8cbd434d2052ed3875affba01f0fb18c5d77f6047763ee69",
+      "training_sha256": "ec6cbe53330d7b99a9024f125b1855285d8b0f1ef09df5dd6d04b1a3d9bb6430",
+      "evaluation": "evaluation/development/conditional_weighted/seed0/ckpt-i000250",
+      "metrics_sha256": "bfb72f543b4e49d602e097290961bf172f45a724ac3c54dc198b07c470fcb693",
+      "iterations": 250,
+      "mean_gp": 0.5158071404364416
+    },
+    {
+      "checkpoint": "conditional_weighted/seed0/ckpt-i000500",
+      "policy_sha256": "21436aa95cc1ca4f57c97899e16d24b0330f303149e4d688f1cf50aab496bdb9",
+      "training_sha256": "126aa5931ba5f43f36f9a61fcb536a9f6533227951d5e545c5523b165dff6ee9",
+      "evaluation": "evaluation/development/conditional_weighted/seed0/ckpt-i000500",
+      "metrics_sha256": "badf1d30aed3c041274657eb40ae7d2687248a02729c33b7c9861e29bba13595",
+      "iterations": 500,
+      "mean_gp": 0.6579043247874219
+    },
+    {
+      "checkpoint": "conditional_weighted/seed0/ckpt-i001000",
+      "policy_sha256": "18769106ad4e96e6ea900bc936e9feceeeb73563332e284860826aba608f83e1",
+      "training_sha256": "1093748a05452ddf86f17ee94624b209cc8fca23b9eccc7dfa65631fa53a3301",
+      "evaluation": "evaluation/development/conditional_weighted/seed0/ckpt-i001000",
+      "metrics_sha256": "d72fc832f9a379ff72bc6298d9fa1c5fed4abb6aeb239a4ff28920d7c7585e98",
+      "iterations": 1000,
+      "mean_gp": 0.1917935848532916
+    },
+    {
+      "checkpoint": "conditional_weighted/seed0/ckpt-i002000",
+      "policy_sha256": "ffae9de137ebff8416067939137e3a60fbe5564e717835c0a0422ece2c2d1080",
+      "training_sha256": "59fad116da754fc9f11b497a00a93b8ba24b455fe1cd3b087dedc17adf9a59f3",
+      "evaluation": "evaluation/development/conditional_weighted/seed0/ckpt-i002000",
+      "metrics_sha256": "b90baff5fe7d6a851cd1e872ebfaa507564abfee2414d27e37746f34d644dcd1",
+      "iterations": 2000,
+      "mean_gp": 0.16649233088521798
+    },
+    {
+      "checkpoint": "conditional_weighted/seed0/ckpt-i004000",
+      "policy_sha256": "44b73a89183cd04d03125052cc6ce3e548213720c1f59ad54ceee8fc5b674988",
+      "training_sha256": "520d2ff5db4a90556e5560b166042856474cc7a7b000b0f2f51a27fb60843f82",
+      "evaluation": "evaluation/development/conditional_weighted/seed0/ckpt-i004000",
+      "metrics_sha256": "44447fa110e60050c8d514c4e191c3df910d860c17d72bbcc42578f0a31a302d",
+      "iterations": 4000,
+      "mean_gp": 0.17532048489590824
+    },
+    {
+      "checkpoint": "conditional_weighted/seed0/ckpt-i008000",
+      "policy_sha256": "96ab134c527a8b1805e3bd5c0985836f5b1f992a8aa41bccf11e414dab429f4c",
+      "training_sha256": "159c2665cc49be73180a8dc30af3fc77db5d29df119a99d5d693bca3e9d2230c",
+      "evaluation": "evaluation/development/conditional_weighted/seed0/ckpt-i008000",
+      "metrics_sha256": "1b9fcd2b14200ee915e813c3435ab4f3c377b548aafd8b05a780842746f56d1a",
+      "iterations": 8000,
+      "mean_gp": 0.16158887445258327
+    },
+    {
+      "checkpoint": "conditional_weighted/seed0/ckpt-i012000",
+      "policy_sha256": "e1f7218847de063fe08dd6ecc061553d47b49afbaba2f065b6f5ce09500639a2",
+      "training_sha256": "44051bdeee65b55ea7d592792e041db9a206c258b34e17540ade81ab96a38391",
+      "evaluation": "evaluation/development/conditional_weighted/seed0/ckpt-i012000",
+      "metrics_sha256": "287fd431db533036f6b4a8cb7f3a3787b73de4314975395cf9ff9ec3c67189a9",
+      "iterations": 12000,
+      "mean_gp": 0.18927862464109846
+    },
+    {
+      "checkpoint": "conditional_weighted/seed0/ckpt-i018000",
+      "policy_sha256": "32fc014e998bbaac58edf68d2d8bd4fe557eb27d5601aaf5fb4e92deafb2205d",
+      "training_sha256": "d64f75c94746e47536c93493443e5a2de33d61d8e1009044cfb497c27160dd8a",
+      "evaluation": "evaluation/development/conditional_weighted/seed0/ckpt-i018000",
+      "metrics_sha256": "7f22de2cb994dc7e141d28069bdd8cc5301fdd163f54864b36a5b0113df28022",
+      "iterations": 18000,
+      "mean_gp": 0.20503237948951114
+    },
+    {
+      "checkpoint": "conditional_weighted/seed0/ckpt-final",
+      "policy_sha256": "32fc014e998bbaac58edf68d2d8bd4fe557eb27d5601aaf5fb4e92deafb2205d",
+      "training_sha256": "2075594a1e7b61c4bdbd301d355db6ca72211a87c2d48e4397752aed9ab0574f",
+      "evaluation": "evaluation/development/conditional_weighted/seed0/ckpt-final",
+      "metrics_sha256": "fc4dd845ee1f1359aad026c6253c62104582be07a718d05cbc968c0e50ba51bc",
+      "iterations": 18000,
+      "mean_gp": 0.20503237948951114
+    },
+    {
+      "checkpoint": "conditional_weighted/seed1/ckpt-i000000",
+      "policy_sha256": "4cc5a909b625e0ad82ed99b23e604e2e2014836e308c62a8dcb6d71f6ee7ec93",
+      "training_sha256": "fcb2f7785f4fe0bf7ddf00262f9189bb082c981f80d90415d7695c9698207498",
+      "evaluation": "evaluation/development/conditional_weighted/seed1/ckpt-i000000",
+      "metrics_sha256": "6913a67f548df19cf10f376f956e86a0945f9ed21916579ea794f17751267a91",
+      "iterations": 0,
+      "mean_gp": 0.012375778745439483
+    },
+    {
+      "checkpoint": "conditional_weighted/seed1/ckpt-i000250",
+      "policy_sha256": "b91ed2aec425c637d348141b63333ebc99262a2c15ef418b8c2b2e9ee3254837",
+      "training_sha256": "90a597b5cc1631faef197e18eaa8f006aba88cffa3f2887c3a8ba348527c0d6c",
+      "evaluation": "evaluation/development/conditional_weighted/seed1/ckpt-i000250",
+      "metrics_sha256": "db33a0a90e8a017d4a86ba3033291e7fcac4a4249802a1d2c32c469d0b9061cd",
+      "iterations": 250,
+      "mean_gp": 0.4124072460541887
+    },
+    {
+      "checkpoint": "conditional_weighted/seed1/ckpt-i000500",
+      "policy_sha256": "880efa3471a72d4212ba9d46fab5dcbd5fd72ca442f192624f6ac2ba2bee7e37",
+      "training_sha256": "66ee262650be74c6d66ca45ef71d85ce4e52c59376dd63c9919ba481ec0d342f",
+      "evaluation": "evaluation/development/conditional_weighted/seed1/ckpt-i000500",
+      "metrics_sha256": "f71c222f9de41e4209afce51b8a9c19eec037db8a206825facad7ee0edc7b8b9",
+      "iterations": 500,
+      "mean_gp": 0.30582809731746247
+    },
+    {
+      "checkpoint": "conditional_weighted/seed1/ckpt-i001000",
+      "policy_sha256": "c13a4e59736a1c8c6462a29ac9dde931eec2d6064266a53cde5009ac15238ca0",
+      "training_sha256": "2bf166b619bfb6857c1b875351406356e455afd3f5ec20075c2b7c3595d31f7b",
+      "evaluation": "evaluation/development/conditional_weighted/seed1/ckpt-i001000",
+      "metrics_sha256": "744525c716256aac09ec3b25fc2ef8f78f0e0e03bbd917cc658e04be8bd19ff3",
+      "iterations": 1000,
+      "mean_gp": 0.13491051675586072
+    },
+    {
+      "checkpoint": "conditional_weighted/seed1/ckpt-i002000",
+      "policy_sha256": "36b90a8ecccbe79db2285c3ed9a103a87011ba6d07bba6ad3f18c9f2a1648edd",
+      "training_sha256": "f9a727121ffb9553e2ffddcc4a87fe9bcada655046a1d83fc68f6d27f0893add",
+      "evaluation": "evaluation/development/conditional_weighted/seed1/ckpt-i002000",
+      "metrics_sha256": "74589c59067cb715f41c87f4f84e7cd1c1e996efc7bb6b4edcf656d058e91cbf",
+      "iterations": 2000,
+      "mean_gp": 0.16206473564358417
+    },
+    {
+      "checkpoint": "conditional_weighted/seed1/ckpt-i004000",
+      "policy_sha256": "bfb8cb763ba00f35fb5106d42b6267ada627b0aacf7b72bb7ddb900ea23878aa",
+      "training_sha256": "fa232c05b2a61279822e712a069326efef0469d0eda0879759d08939d9804472",
+      "evaluation": "evaluation/development/conditional_weighted/seed1/ckpt-i004000",
+      "metrics_sha256": "68b822018c284998e7427ad9b0e9934637733160d790b31d556c4cbb8685040a",
+      "iterations": 4000,
+      "mean_gp": 0.17301148351562776
+    },
+    {
+      "checkpoint": "conditional_weighted/seed1/ckpt-i008000",
+      "policy_sha256": "b318f9d7c8eb991172e7d7ff35ee4581827134904250aebd3123f896ecdc48f7",
+      "training_sha256": "c5542c23d462e753754728863be63685ab5de946912f38ebf233ff5ba918e88f",
+      "evaluation": "evaluation/development/conditional_weighted/seed1/ckpt-i008000",
+      "metrics_sha256": "0af4062e6a2fee0ecf3451d4552e2a767ba84f95f2872583ba2badbfcd3b14cc",
+      "iterations": 8000,
+      "mean_gp": 0.16028440012894174
+    },
+    {
+      "checkpoint": "conditional_weighted/seed1/ckpt-i012000",
+      "policy_sha256": "36cc52496dbb2d817a57b42ee95caec28c23e928d28e14e071792e68b687e884",
+      "training_sha256": "9095b9d309026b22ffd4c965c0fbf5c1a0527c953628db03f45c47e7f26c3dbd",
+      "evaluation": "evaluation/development/conditional_weighted/seed1/ckpt-i012000",
+      "metrics_sha256": "4699ef80d9cfcc0156458fc76fc32c66db92b8eaf8d2469eda8a39bd3cc18a09",
+      "iterations": 12000,
+      "mean_gp": 0.17465886331495972
+    },
+    {
+      "checkpoint": "conditional_weighted/seed1/ckpt-i018000",
+      "policy_sha256": "46ed69e642e412c9b60df1e3a960735d0e12e805de18a0dbfc93f853ef9c7774",
+      "training_sha256": "355f7f29eed280e2a3fa68896d2759a14e0a20821216b5db20028c0818b18a00",
+      "evaluation": "evaluation/development/conditional_weighted/seed1/ckpt-i018000",
+      "metrics_sha256": "c67d57294f54f86dcf693a7ada9315f412559f87e43be7f311e5eb4201d1a82e",
+      "iterations": 18000,
+      "mean_gp": 0.17081350741838575
+    },
+    {
+      "checkpoint": "conditional_weighted/seed1/ckpt-final",
+      "policy_sha256": "46ed69e642e412c9b60df1e3a960735d0e12e805de18a0dbfc93f853ef9c7774",
+      "training_sha256": "9df98b327a916c3cc1e7c4e63949f8d03f96d825f2224d9c33b5f8823ec85991",
+      "evaluation": "evaluation/development/conditional_weighted/seed1/ckpt-final",
+      "metrics_sha256": "5f0c0e6e34d6294710e150929c90de41bca97f8e13ac0fdc0d2aa8f7b0331aad",
+      "iterations": 18000,
+      "mean_gp": 0.17081350741838575
+    },
+    {
+      "checkpoint": "conditional_weighted/seed2/ckpt-i000000",
+      "policy_sha256": "b272f4bb610bff9b44678a855afc84809b1164650785512f02b2e9a4f623a8df",
+      "training_sha256": "63acc8ffd2f022f58309d47add038994778114c9d3b58002c7e83baaed97904a",
+      "evaluation": "evaluation/development/conditional_weighted/seed2/ckpt-i000000",
+      "metrics_sha256": "6f80f0ef039d4594c374f55a5967cf6b457f3fa5158928d3f406b4f9a7b3dc14",
+      "iterations": 0,
+      "mean_gp": 0.006679892641312516
+    },
+    {
+      "checkpoint": "conditional_weighted/seed2/ckpt-i000250",
+      "policy_sha256": "fc5bf32515cbb1828fcee5f1440734dc99fb9f7953371ac862603310bf5ff8bf",
+      "training_sha256": "c26ab1faccace455a939b6ebc5a53d0b8042f260a0997593c004c6850d563665",
+      "evaluation": "evaluation/development/conditional_weighted/seed2/ckpt-i000250",
+      "metrics_sha256": "df3dee605869125aa0232c9b571dc27da0673c36cffa5abc6a0bf66142900c3d",
+      "iterations": 250,
+      "mean_gp": 0.4584818298606155
+    },
+    {
+      "checkpoint": "conditional_weighted/seed2/ckpt-i000500",
+      "policy_sha256": "bb7d630d2a1f715868361b41502cb4144102d2200dc66ef4bb86cefd12dd391e",
+      "training_sha256": "28a71e0f18ee1c1515e6c035f06a2ec4a379197786b5523d96f30676986122f3",
+      "evaluation": "evaluation/development/conditional_weighted/seed2/ckpt-i000500",
+      "metrics_sha256": "71fffeb97339397e5f83526172e55c1cde71693a15ccd4d0408292218cdf20cc",
+      "iterations": 500,
+      "mean_gp": 0.6223149553795984
+    },
+    {
+      "checkpoint": "conditional_weighted/seed2/ckpt-i001000",
+      "policy_sha256": "00fbe0c664a12922e675898690d56be1f30a045c629d6892902f1ed08011ca4a",
+      "training_sha256": "e2c4134482babd99b8451fa33b439e55f8f9aea0f49d6b8d2624993218ad2de8",
+      "evaluation": "evaluation/development/conditional_weighted/seed2/ckpt-i001000",
+      "metrics_sha256": "7b610f49c9b1603a9c9e84b0a4e265fab8654e40f4d64f9fa6ef5ee5d5d07f12",
+      "iterations": 1000,
+      "mean_gp": 0.16285732828319063
+    },
+    {
+      "checkpoint": "conditional_weighted/seed2/ckpt-i002000",
+      "policy_sha256": "fa63d7f581a4337cc732bb9371ca08e9cc7d1bde34572d745911ccbbdc284128",
+      "training_sha256": "d4c371c0d7aa4f58398c37cc346d74abf39fbd45ae17e9e970832abe3f0178a8",
+      "evaluation": "evaluation/development/conditional_weighted/seed2/ckpt-i002000",
+      "metrics_sha256": "9b366a1b5f08feda92663452566479fab6f3907a9132fe75dcc3eb099e5396cf",
+      "iterations": 2000,
+      "mean_gp": 0.15077655646724467
+    },
+    {
+      "checkpoint": "conditional_weighted/seed2/ckpt-i004000",
+      "policy_sha256": "8ab2bf3dd3382af791c0886439b5d668cead100ad8217cc85079d04bab87aeff",
+      "training_sha256": "b4e80e5c86d7cf96fb0a470c30e6e7fcce628ff0047516636ff6a97a92d1656e",
+      "evaluation": "evaluation/development/conditional_weighted/seed2/ckpt-i004000",
+      "metrics_sha256": "3d79f42ace4a0395ee76b8285170e947aa298cf2d520c6d338767f787447b9e9",
+      "iterations": 4000,
+      "mean_gp": 0.1585034435003082
+    },
+    {
+      "checkpoint": "conditional_weighted/seed2/ckpt-i008000",
+      "policy_sha256": "ee4a84b99e58c981fe1c3c50b5091c0495061c06f3bac6e7169ed81c2ed22e87",
+      "training_sha256": "24df303285c8f02242aca0ffc48c5c6469ffc4880c7fef02cad8ed1f414bea4c",
+      "evaluation": "evaluation/development/conditional_weighted/seed2/ckpt-i008000",
+      "metrics_sha256": "2637c18958c69d6d13dd6f36c7d8f1502cc42499a539eedf34ef745d79fa02e0",
+      "iterations": 8000,
+      "mean_gp": 0.17467980745546405
+    },
+    {
+      "checkpoint": "conditional_weighted/seed2/ckpt-i012000",
+      "policy_sha256": "2240287c537a992b786f76ed3f8b495c4ec73a22992376912dad56822edd9408",
+      "training_sha256": "304c2e4357d347ed5747b7d1b6d85db2a123644bd00b86bdc265a942acb4b371",
+      "evaluation": "evaluation/development/conditional_weighted/seed2/ckpt-i012000",
+      "metrics_sha256": "a6f2d2c02a9d23ceb345d7aa02d2d1ca4151b3b7f8b9f9df801f13f765c3210c",
+      "iterations": 12000,
+      "mean_gp": 0.16052363498219457
+    },
+    {
+      "checkpoint": "conditional_weighted/seed2/ckpt-i018000",
+      "policy_sha256": "21a90a8b04dc585cbefb0c1ca5916de1ee1a32f02ec55500fe6ccb7c9221e1dc",
+      "training_sha256": "f6f7078eed80a08b6ae1b97be81b3dab07927d9d24ee378c3ca138ff312ab88d",
+      "evaluation": "evaluation/development/conditional_weighted/seed2/ckpt-i018000",
+      "metrics_sha256": "13f2bfe15bbf4b1079f6b7cf1666c2382651f5a4b99a84a8889365d73bd2ce34",
+      "iterations": 18000,
+      "mean_gp": 0.16476859585828907
+    },
+    {
+      "checkpoint": "conditional_weighted/seed2/ckpt-final",
+      "policy_sha256": "21a90a8b04dc585cbefb0c1ca5916de1ee1a32f02ec55500fe6ccb7c9221e1dc",
+      "training_sha256": "6bfc7c684fb8dae7665cec6571c8550efad1f7a7e4591f639251294a080b0432",
+      "evaluation": "evaluation/development/conditional_weighted/seed2/ckpt-final",
+      "metrics_sha256": "cd3d90f894b49614d36b3c76baf3a0c254dfe1ceb20a52e731ddb1487e308dd5",
+      "iterations": 18000,
+      "mean_gp": 0.16476859585828907
+    }
+  ],
+  "development_sha256": "1a15307f7c9ce19069ecddd7b67d654ff2b148b63ad2498c51b20f17ddbb1562",
+  "run_sha256": {
+    "legacy/seed0": "ccb286b365ce0f1b3c09a76817d4eb0c30802f39d038fde12c4aaaac8030c546",
+    "legacy/seed1": "4155885c304e6d1535231838ba6fb150ba2f26d7f90aa65923e9eef570efcf0d",
+    "legacy/seed2": "e5e14c9602e36ef2b11ee13ce0ef02b8edb36529faf8dcbdfd209d1def307943",
+    "conditional/seed0": "0f61403a6a656badafa3089d5d3517080a8a7c57434d8fa9c70d8cb47d77a189",
+    "conditional/seed1": "31e2921947796d1bd2474b96ed8082097aef29ee3e2da089644e403a8538ced5",
+    "conditional/seed2": "768af2da0ba892075f4ff83a2bd8520a015680c25f0548b896ccf238e514357c",
+    "weighted/seed0": "8792f3e774af8cbed9d84b28c52910cb9b4d3297357c2fea5c9d188f0548f38e",
+    "weighted/seed1": "3f59d9f7df0b0eae47583a13216a484afac814cca2c7d087620f3aeb981785ae",
+    "weighted/seed2": "5754be2cd7540a6c6e3d4fa721d28e900f46ae361c3eeb7ed978b51b8bd27c25",
+    "conditional_weighted/seed0": "903f6ef0500de30bf0b563384cbcdd384fe5b613b4b8eddd5e7ed66b93f4e121",
+    "conditional_weighted/seed1": "1157327c54cdd0cd893b34642a5479ac9d21867c7deaa21878f3a51182af7c65",
+    "conditional_weighted/seed2": "943d614798c4c2f5a6cacfc19b62acb43b3178dc01e60e9dfbdfbf85f056364d"
+  },
+  "selections": {
+    "legacy/seed0": {
+      "selected": {
+        "checkpoint": "legacy/seed0/ckpt-i001000",
+        "policy_sha256": "18f852153a83fb8e75d3ea3ea1845701ed9e505694da5f072aa6c62fcf78365a",
+        "training_sha256": "2e3d914c263bf66b0d0c43e7b3c9104d668b55dd62b6220eeb8f4c3d5255101e",
+        "evaluation": "evaluation/development/legacy/seed0/ckpt-i001000",
+        "metrics_sha256": "9bc7332ea00fb9175de2e48db273fd087b8cebcec57cf5487cc1bd0cf44a3ea6",
+        "iterations": 1000,
+        "mean_gp": 0.9538293638866062
+      },
+      "final": {
+        "checkpoint": "legacy/seed0/ckpt-final",
+        "policy_sha256": "b380b23d209830f5fdd586601981d6156cc2020f2339affe0a17163c7961e184",
+        "training_sha256": "c1e8a36171888298316323f4e49f12b170a9500fc0ccde897852f903f847d707",
+        "evaluation": "evaluation/development/legacy/seed0/ckpt-final",
+        "metrics_sha256": "6ed410fc54d408a7dadbd6c95c8b4325d2ee8ca873a8c5255a6671c74b0a6331",
+        "iterations": 18000,
+        "mean_gp": 0.12451759778814568
+      }
+    },
+    "legacy/seed1": {
+      "selected": {
+        "checkpoint": "legacy/seed1/ckpt-i001000",
+        "policy_sha256": "4337a70310550ea46a157650d52ba37077aa51779ce320b314d08df36a280605",
+        "training_sha256": "1e22c31187a856f42081277847ca3128c3304837a920fddbeab64676867ae107",
+        "evaluation": "evaluation/development/legacy/seed1/ckpt-i001000",
+        "metrics_sha256": "6bd3ef79195fb2ae68d4f854e3476312ab6ce907d8093fdc39ba704b3073ed9d",
+        "iterations": 1000,
+        "mean_gp": 0.8374440666149751
+      },
+      "final": {
+        "checkpoint": "legacy/seed1/ckpt-final",
+        "policy_sha256": "3f14d6602ee326693c1182d16eda36dcad6c2ffa8338b96835955c506fa60570",
+        "training_sha256": "fad97359c74f3d784b760cb3e5e2ef0f79e162d5b3a03800df3e5a19e4438fdb",
+        "evaluation": "evaluation/development/legacy/seed1/ckpt-final",
+        "metrics_sha256": "98abd9a0fe4e45733e5727d538bc3586d647776a9c07197537897d3fc65e8574",
+        "iterations": 18000,
+        "mean_gp": 0.12261065526414397
+      }
+    },
+    "legacy/seed2": {
+      "selected": {
+        "checkpoint": "legacy/seed2/ckpt-i001000",
+        "policy_sha256": "ca3a2dbbced47dc40379a6071e1f3d20feecd9c5ce8a65b7d696be6959811be1",
+        "training_sha256": "949448c54a2b3b76e631ccb1af488a033ae99c458dd372ffffc0158d615dd48c",
+        "evaluation": "evaluation/development/legacy/seed2/ckpt-i001000",
+        "metrics_sha256": "9279a32e6032dec89e1fbc919eabd000b78403312c2e13c25867813557b92737",
+        "iterations": 1000,
+        "mean_gp": 0.8749183457353237
+      },
+      "final": {
+        "checkpoint": "legacy/seed2/ckpt-final",
+        "policy_sha256": "1e976286ba2a219951a678d1cde36cfded9ad71f842ccf96d89233eceef8ef11",
+        "training_sha256": "3de486fb390367f05bd020dab92260d12334f2779f3ebe92cec5f01bcd660f41",
+        "evaluation": "evaluation/development/legacy/seed2/ckpt-final",
+        "metrics_sha256": "9840193cf54599f254c6beedc3ff180985ff05171031c173bcd71f6d8ea1ae66",
+        "iterations": 18000,
+        "mean_gp": 0.10413547418311561
+      }
+    },
+    "conditional/seed0": {
+      "selected": {
+        "checkpoint": "conditional/seed0/ckpt-i001000",
+        "policy_sha256": "cc55e3e4b72cb6bc1017e79c13229e185ed89c358b2c8ca9111d3ab9896870fa",
+        "training_sha256": "041e2dbbf4ed172e817c2ebe0076d34ddb53a9670a1595639b000588b1ef3cdd",
+        "evaluation": "evaluation/development/conditional/seed0/ckpt-i001000",
+        "metrics_sha256": "e3a70cafb60b07c5f0e7ac2f1881d6c63800f08a1d38fca9136c07609721d648",
+        "iterations": 1000,
+        "mean_gp": 0.7235200985997737
+      },
+      "final": {
+        "checkpoint": "conditional/seed0/ckpt-final",
+        "policy_sha256": "411e2fe30fc33bdb10f85005e8ea5b90720d8a894ea102135840c43c1bad23cd",
+        "training_sha256": "097d74df4a3b58f56ddf5d5404708865f1e4ee84ab233955d5a58f7f0fd36e55",
+        "evaluation": "evaluation/development/conditional/seed0/ckpt-final",
+        "metrics_sha256": "dbe004106bc35bc5b1200742fd1967c1eceb2309064fd2821f17679a07402ec3",
+        "iterations": 18000,
+        "mean_gp": 0.19236828538744752
+      }
+    },
+    "conditional/seed1": {
+      "selected": {
+        "checkpoint": "conditional/seed1/ckpt-i000250",
+        "policy_sha256": "a21da6bf937f40d0ba39cbf090c4e8f9422dbf800339c4be94bed60f1b6efe12",
+        "training_sha256": "725ec08869f371c643e9851d4f524918086fc299984f7c4b75c6a67cd6e2a443",
+        "evaluation": "evaluation/development/conditional/seed1/ckpt-i000250",
+        "metrics_sha256": "46cf3cdf76e04a8a0d8d27a360a1c1dd351c7a26c3e1b8511798aec8467cd669",
+        "iterations": 250,
+        "mean_gp": 0.640061534133495
+      },
+      "final": {
+        "checkpoint": "conditional/seed1/ckpt-final",
+        "policy_sha256": "ff007f4d27cc15210df5daae0a7859ee64dfe58035c7b54e999f190f7544e739",
+        "training_sha256": "daef87e2a16b806d41bf486c2a570727d3315302726fcd531e9979e41668e900",
+        "evaluation": "evaluation/development/conditional/seed1/ckpt-final",
+        "metrics_sha256": "127aab5d4883b1f299fb3767cd0a7630a827499c7e4033ec3f0a13b633fd0c6e",
+        "iterations": 18000,
+        "mean_gp": 0.22652225385533475
+      }
+    },
+    "conditional/seed2": {
+      "selected": {
+        "checkpoint": "conditional/seed2/ckpt-i000250",
+        "policy_sha256": "886d74c27d1a2a529a0df2920ae78501892fd2de80baa86c3a1722c6e83cabb5",
+        "training_sha256": "52f49a1de91f07398d6a3ae8d80cb48ef686be200f7d846439e5921912ef5822",
+        "evaluation": "evaluation/development/conditional/seed2/ckpt-i000250",
+        "metrics_sha256": "9119f5b4fb11ad73a4c466b2808ba39117dce96cb18c0055975439698a473344",
+        "iterations": 250,
+        "mean_gp": 0.6814881023588798
+      },
+      "final": {
+        "checkpoint": "conditional/seed2/ckpt-final",
+        "policy_sha256": "39a68904ba462e2c16359008c28fcbc9d8454483ce3b0bc23360db47ceeb9193",
+        "training_sha256": "66f4e6bf776a3a9a97e03196d9d2837dffeca107692046ce829901da5292822c",
+        "evaluation": "evaluation/development/conditional/seed2/ckpt-final",
+        "metrics_sha256": "ad30fdc2e75fd414020edea06cbad2fd11ce08adf8520f0e17f81eef96222702",
+        "iterations": 18000,
+        "mean_gp": 0.16867634037911258
+      }
+    },
+    "weighted/seed0": {
+      "selected": {
+        "checkpoint": "weighted/seed0/ckpt-i001000",
+        "policy_sha256": "13b166b3931b7c4b24ce29c8d9dbaacc5dda840541e505d9586a1316943eda77",
+        "training_sha256": "0379ddf9391ee2491535a7fe62915330ddddc75331b8db1173075af8494648cc",
+        "evaluation": "evaluation/development/weighted/seed0/ckpt-i001000",
+        "metrics_sha256": "c9afa0ece50b94b8d3fdffddb73b3e96a2084a3a489c730367026c661db3b3e1",
+        "iterations": 1000,
+        "mean_gp": 0.9214963287298221
+      },
+      "final": {
+        "checkpoint": "weighted/seed0/ckpt-final",
+        "policy_sha256": "e999c0b4da11fcc71063feef525c229fe883d1f7c8fdb56b700cfe4c0c0d012f",
+        "training_sha256": "ce0370b48bb100df847c9c2f08e87643069142ffdb11ad6f07565e4fb7123979",
+        "evaluation": "evaluation/development/weighted/seed0/ckpt-final",
+        "metrics_sha256": "52f7d5e4e1f830d56cccda5b38d7e399bda2fb04ee5190492f8b507c2fbeef25",
+        "iterations": 18000,
+        "mean_gp": 0.12153021478833105
+      }
+    },
+    "weighted/seed1": {
+      "selected": {
+        "checkpoint": "weighted/seed1/ckpt-i000500",
+        "policy_sha256": "547f0da4fbec8cb58969be88b8d34cffd17f7c45a1ed77e6906a936663f4f2e4",
+        "training_sha256": "38915781f2d68d2e7688ac026158e65f3c04f5c0e45d90d274afe066cf6a34c1",
+        "evaluation": "evaluation/development/weighted/seed1/ckpt-i000500",
+        "metrics_sha256": "587b42629ada450cd71306807fafa987dd599b89e7930150b5eacc466f5e750c",
+        "iterations": 500,
+        "mean_gp": 0.7511364838282131
+      },
+      "final": {
+        "checkpoint": "weighted/seed1/ckpt-final",
+        "policy_sha256": "d680507bf3e7166b6ed38ca25b281a21eef96d7cc6c95bd160d0bb915ade8382",
+        "training_sha256": "3e301133d64ec4c5361d25cfbdce72679aecccd93e23733a942ec060a87a75e6",
+        "evaluation": "evaluation/development/weighted/seed1/ckpt-final",
+        "metrics_sha256": "012ee760919a5702ed325a5a964db201df67bf63db0dcd40063d07c00b32e23f",
+        "iterations": 18000,
+        "mean_gp": 0.12998584492113716
+      }
+    },
+    "weighted/seed2": {
+      "selected": {
+        "checkpoint": "weighted/seed2/ckpt-i001000",
+        "policy_sha256": "85ad6e3e7f88a1e58be50e35785d607bef14b082f8aafd7bc8987303e40de01d",
+        "training_sha256": "3fcead4e0610b2440f8049c6db101f1192982a18e8858e43e47b0ab9b8961048",
+        "evaluation": "evaluation/development/weighted/seed2/ckpt-i001000",
+        "metrics_sha256": "1c67f69738f4748cc9f563ffa47bc61d8855b077bb8f13dc237302c99073eede",
+        "iterations": 1000,
+        "mean_gp": 0.9169183421019662
+      },
+      "final": {
+        "checkpoint": "weighted/seed2/ckpt-final",
+        "policy_sha256": "9f96b86e73ce83d697b82df09a03d146f8abb4748c011e3c5a433c9a040f0a9d",
+        "training_sha256": "1fb3589df95aaa5b8cc959c4a6e221151e4d662ee8809aa8092c58b3020aa3cd",
+        "evaluation": "evaluation/development/weighted/seed2/ckpt-final",
+        "metrics_sha256": "34014e87095ea1d48464866c4175ea30a2a7ef4ccce5e198dc4582ff03e581be",
+        "iterations": 18000,
+        "mean_gp": 0.1269438503870917
+      }
+    },
+    "conditional_weighted/seed0": {
+      "selected": {
+        "checkpoint": "conditional_weighted/seed0/ckpt-i000500",
+        "policy_sha256": "21436aa95cc1ca4f57c97899e16d24b0330f303149e4d688f1cf50aab496bdb9",
+        "training_sha256": "126aa5931ba5f43f36f9a61fcb536a9f6533227951d5e545c5523b165dff6ee9",
+        "evaluation": "evaluation/development/conditional_weighted/seed0/ckpt-i000500",
+        "metrics_sha256": "badf1d30aed3c041274657eb40ae7d2687248a02729c33b7c9861e29bba13595",
+        "iterations": 500,
+        "mean_gp": 0.6579043247874219
+      },
+      "final": {
+        "checkpoint": "conditional_weighted/seed0/ckpt-final",
+        "policy_sha256": "32fc014e998bbaac58edf68d2d8bd4fe557eb27d5601aaf5fb4e92deafb2205d",
+        "training_sha256": "2075594a1e7b61c4bdbd301d355db6ca72211a87c2d48e4397752aed9ab0574f",
+        "evaluation": "evaluation/development/conditional_weighted/seed0/ckpt-final",
+        "metrics_sha256": "fc4dd845ee1f1359aad026c6253c62104582be07a718d05cbc968c0e50ba51bc",
+        "iterations": 18000,
+        "mean_gp": 0.20503237948951114
+      }
+    },
+    "conditional_weighted/seed1": {
+      "selected": {
+        "checkpoint": "conditional_weighted/seed1/ckpt-i000250",
+        "policy_sha256": "b91ed2aec425c637d348141b63333ebc99262a2c15ef418b8c2b2e9ee3254837",
+        "training_sha256": "90a597b5cc1631faef197e18eaa8f006aba88cffa3f2887c3a8ba348527c0d6c",
+        "evaluation": "evaluation/development/conditional_weighted/seed1/ckpt-i000250",
+        "metrics_sha256": "db33a0a90e8a017d4a86ba3033291e7fcac4a4249802a1d2c32c469d0b9061cd",
+        "iterations": 250,
+        "mean_gp": 0.4124072460541887
+      },
+      "final": {
+        "checkpoint": "conditional_weighted/seed1/ckpt-final",
+        "policy_sha256": "46ed69e642e412c9b60df1e3a960735d0e12e805de18a0dbfc93f853ef9c7774",
+        "training_sha256": "9df98b327a916c3cc1e7c4e63949f8d03f96d825f2224d9c33b5f8823ec85991",
+        "evaluation": "evaluation/development/conditional_weighted/seed1/ckpt-final",
+        "metrics_sha256": "5f0c0e6e34d6294710e150929c90de41bca97f8e13ac0fdc0d2aa8f7b0331aad",
+        "iterations": 18000,
+        "mean_gp": 0.17081350741838575
+      }
+    },
+    "conditional_weighted/seed2": {
+      "selected": {
+        "checkpoint": "conditional_weighted/seed2/ckpt-i000500",
+        "policy_sha256": "bb7d630d2a1f715868361b41502cb4144102d2200dc66ef4bb86cefd12dd391e",
+        "training_sha256": "28a71e0f18ee1c1515e6c035f06a2ec4a379197786b5523d96f30676986122f3",
+        "evaluation": "evaluation/development/conditional_weighted/seed2/ckpt-i000500",
+        "metrics_sha256": "71fffeb97339397e5f83526172e55c1cde71693a15ccd4d0408292218cdf20cc",
+        "iterations": 500,
+        "mean_gp": 0.6223149553795984
+      },
+      "final": {
+        "checkpoint": "conditional_weighted/seed2/ckpt-final",
+        "policy_sha256": "21a90a8b04dc585cbefb0c1ca5916de1ee1a32f02ec55500fe6ccb7c9221e1dc",
+        "training_sha256": "6bfc7c684fb8dae7665cec6571c8550efad1f7a7e4591f639251294a080b0432",
+        "evaluation": "evaluation/development/conditional_weighted/seed2/ckpt-final",
+        "metrics_sha256": "cd3d90f894b49614d36b3c76baf3a0c254dfe1ceb20a52e731ddb1487e308dd5",
+        "iterations": 18000,
+        "mean_gp": 0.16476859585828907
+      }
+    }
+  },
+  "final_spec": {
+    "scenario": "challenge",
+    "split": "val",
+    "course_start": 1440000,
+    "episodes": 150,
+    "layout_ids": [
+      1440000,
+      1440001,
+      1440002,
+      1440003,
+      1440004,
+      1440005,
+      1440006,
+      1440007,
+      1440008,
+      1440009,
+      1440010,
+      1440011,
+      1440012,
+      1440013,
+      1440014,
+      1440015,
+      1440016,
+      1440017,
+      1440018,
+      1440019,
+      1440020,
+      1440021,
+      1440022,
+      1440023,
+      1440024,
+      1440025,
+      1440026,
+      1440027,
+      1440028,
+      1440029,
+      1440030,
+      1440031,
+      1440032,
+      1440033,
+      1440034,
+      1440035,
+      1440036,
+      1440037,
+      1440038,
+      1440039,
+      1440040,
+      1440041,
+      1440042,
+      1440043,
+      1440044,
+      1440045,
+      1440046,
+      1440047,
+      1440048,
+      1440049,
+      1440050,
+      1440051,
+      1440052,
+      1440053,
+      1440054,
+      1440055,
+      1440056,
+      1440057,
+      1440058,
+      1440059,
+      1440060,
+      1440061,
+      1440062,
+      1440063,
+      1440064,
+      1440065,
+      1440066,
+      1440067,
+      1440068,
+      1440069,
+      1440070,
+      1440071,
+      1440072,
+      1440073,
+      1440074,
+      1440075,
+      1440076,
+      1440077,
+      1440078,
+      1440079,
+      1440080,
+      1440081,
+      1440082,
+      1440083,
+      1440084,
+      1440085,
+      1440086,
+      1440087,
+      1440088,
+      1440089,
+      1440090,
+      1440091,
+      1440092,
+      1440093,
+      1440094,
+      1440095,
+      1440096,
+      1440097,
+      1440098,
+      1440099,
+      1440100,
+      1440101,
+      1440102,
+      1440103,
+      1440104,
+      1440105,
+      1440106,
+      1440107,
+      1440108,
+      1440109,
+      1440110,
+      1440111,
+      1440112,
+      1440113,
+      1440114,
+      1440115,
+      1440116,
+      1440117,
+      1440118,
+      1440119,
+      1440120,
+      1440121,
+      1440122,
+      1440123,
+      1440124,
+      1440125,
+      1440126,
+      1440127,
+      1440128,
+      1440129,
+      1440130,
+      1440131,
+      1440132,
+      1440133,
+      1440134,
+      1440135,
+      1440136,
+      1440137,
+      1440138,
+      1440139,
+      1440140,
+      1440141,
+      1440142,
+      1440143,
+      1440144,
+      1440145,
+      1440146,
+      1440147,
+      1440148,
+      1440149
+    ],
+    "max_steps": 600,
+    "controller": "policy+subgoal",
+    "controller_seed": 0
+  },
+  "course_range_note": "Checked against uploaded ledger; live-team use is not independently known."
+}

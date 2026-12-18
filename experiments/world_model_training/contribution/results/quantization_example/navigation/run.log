@@ -1,0 +1,30 @@
+/workspace/scratch/9884a9923021/runtime_deps/torch/_utils.py:467: UserWarning: TypedStorage is deprecated. It will be removed in the future and UntypedStorage will be the only storage class. This should only matter to you if you are using storages directly.  To access UntypedStorage directly, use tensor.untyped_storage() instead of tensor.storage()
+  device=storage.device,
+/workspace/scratch/9884a9923021/runtime_deps/torch/_utils.py:462: UserWarning: torch.quantize_per_tensor, torch.quantize_per_channel and other quantized tensor creation functions that produce tensors with dtype torch.quint8, torch.qint8, and torch.qint32 are deprecated and will be removed in a future PyTorch release. Please see https://github.com/pytorch/pytorch/issues/184982 for more information. (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/quantized/Quantizer.cpp:111.)
+  tensor = torch._empty_affine_quantized(
+Course 1/5, ID 1431000: flying FP32 (up to 600 steps).
+pybullet build time: Dec  9 2026 10:07:03
+/workspace/scratch/9884a9923021/runtime_deps/gymnasium/spaces/box.py:297: UserWarning: [33mWARN: Box low's precision lowered by casting to float32, current low.dtype=float64[0m
+  gym.logger.warn(
+/workspace/scratch/9884a9923021/runtime_deps/gymnasium/spaces/box.py:364: UserWarning: [33mWARN: Box high's precision lowered by casting to float32, current high.dtype=float64[0m
+  gym.logger.warn(
+  FP32: success=True, collision=False, timeout=False, mean decision=34.631 ms.
+Course 1/5, ID 1431000: flying INT8 (up to 600 steps).
+  INT8: success=True, collision=False, timeout=False, mean decision=35.522 ms.
+Course 2/5, ID 1431001: flying INT8 (up to 600 steps).
+  INT8: success=True, collision=False, timeout=False, mean decision=32.106 ms.
+Course 2/5, ID 1431001: flying FP32 (up to 600 steps).
+  FP32: success=True, collision=False, timeout=False, mean decision=36.113 ms.
+Course 3/5, ID 1431002: flying FP32 (up to 600 steps).
+  FP32: success=True, collision=False, timeout=False, mean decision=37.567 ms.
+Course 3/5, ID 1431002: flying INT8 (up to 600 steps).
+  INT8: success=True, collision=False, timeout=False, mean decision=36.265 ms.
+Course 4/5, ID 1431003: flying INT8 (up to 600 steps).
+  INT8: success=True, collision=False, timeout=False, mean decision=39.163 ms.
+Course 4/5, ID 1431003: flying FP32 (up to 600 steps).
+  FP32: success=False, collision=True, timeout=False, mean decision=44.079 ms.
+Course 5/5, ID 1431004: flying FP32 (up to 600 steps).
+  FP32: success=False, collision=True, timeout=False, mean decision=38.427 ms.
+Course 5/5, ID 1431004: flying INT8 (up to 600 steps).
+  INT8: success=True, collision=False, timeout=False, mean decision=33.385 ms.
+Paired navigation pilot completed. Read /workspace/scratch/9884a9923021/work/DreamNav_BPTT_Contribution/runs/quantization/cpu-int8/navigation/NAVIGATION_REPORT.md

@@ -1,0 +1,5 @@
+controller,layout_id,success,collision,timeout,waypoints_reached,path_length_m,duration_s,return,latency_mean_ms,latency_p95_ms,deadline_miss_fraction,fallbacks,fallbacks_no_valid,fallbacks_risk,fallbacks_non_finite,training_transitions,rule_hovers,vetoed_steps,decisions,seed,precision,trajectory_key
+policy+subgoal,1459000,False,True,False,0,9.118390032386747,11.8,-39.899571139166355,0.6273305338971237,0.8643430498750603,0.0,0,0,0,0,51200,0,0,118,0,fp32,seed0_fp32_course1459000
+policy+subgoal,1459000,False,True,False,0,9.14578969858303,12.0,-40.00999556314825,0.713020083359576,1.0563372500428159,0.0,0,0,0,0,51200,0,0,120,0,int8,seed0_int8_course1459000
+policy+subgoal,1459001,False,False,True,1,17.443113959816053,60.0,5.087725172749483,0.37727985498122507,0.6548025498204876,0.0,0,0,0,0,51200,0,0,600,0,int8,seed0_int8_course1459001
+policy+subgoal,1459001,False,False,True,1,11.75293468832008,60.0,6.252040029054601,0.4135994600005688,0.5944765500544236,0.0,0,0,0,0,51200,0,0,600,0,fp32,seed0_fp32_course1459001

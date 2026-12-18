@@ -1,0 +1,165 @@
+{
+  "files": {
+    "EXPERIMENT_PROTOCOL.md": {
+      "bytes": 12267,
+      "sha256": "c631fcee81cfc2dd16422556ef715791fa2fa25699365d7a92f9eeaf6b31d003"
+    },
+    "README.md": {
+      "bytes": 912,
+      "sha256": "53eec1a9ae3cf9cd8da5c4eb76ef1b4ccde7c218b1dc921d9e5b13aa6b20e890"
+    },
+    "RUN_INSTRUCTIONS.md": {
+      "bytes": 7284,
+      "sha256": "a4897c694645989b9b4ca422764b4cf27a8f942da8b42f5d388955d9e80f67f8"
+    },
+    "SCHEDULER_REPAIR.md": {
+      "bytes": 1865,
+      "sha256": "8c7a3b9027cef8c47176e941c8b362c6d7bbee9985ab05378c13bcfca92dfb1d"
+    },
+    "VALIDATION.md": {
+      "bytes": 2554,
+      "sha256": "8bd766a3877790b478d3a02e85bce5979f415f8e760285996475d0cc02d604b0"
+    },
+    "dreamnav_finish/__init__.py": {
+      "bytes": 110,
+      "sha256": "28176c9bd52417ec8df9ba0ae1edb3ff56ccb6d5aec5686198b112b2f6dd6052"
+    },
+    "dreamnav_finish/archive.py": {
+      "bytes": 17170,
+      "sha256": "f2e72bd278d320f91508ad5af66ee6311f29af9268de635c4434d8a912e93607"
+    },
+    "dreamnav_finish/audit.py": {
+      "bytes": 8246,
+      "sha256": "9f74d8f6c1cdf2800b034f7956e7cdca0f87f352f3c147c62f68302ecce50223"
+    },
+    "dreamnav_finish/baseline_contract.json": {
+      "bytes": 4033,
+      "sha256": "f515793ec1af129d5badaca7c67f1fe7c70d1ad3304a9a9833e6f1ae1a902052"
+    },
+    "dreamnav_finish/parallel.py": {
+      "bytes": 33253,
+      "sha256": "a5b4ae575dca2a0b896f76bb4471a8939c821ca3d32059f1091729cf9c95e8ab"
+    },
+    "dreamnav_finish/parallel_plan.py": {
+      "bytes": 2846,
+      "sha256": "4e8c8ad4a2c00d6ad7c9e3d8dd89560d6010a7280fc689317b97262f9a6266bf"
+    },
+    "dreamnav_finish/parallel_train_entry.py": {
+      "bytes": 1190,
+      "sha256": "904fcf22c92a749ca19e1815072f82c05c307bd2612c43516438fc016dd4c3ad"
+    },
+    "dreamnav_finish/parallel_worker.py": {
+      "bytes": 17399,
+      "sha256": "ba649368f7a3c32b72aba1c752f8b9dc744ed8749337932d4f244c892181e013"
+    },
+    "dreamnav_finish/protocol.py": {
+      "bytes": 616,
+      "sha256": "1a2e37519c6fa18e571a748ad78ffa18a479863cc7846132b292f439775f1a23"
+    },
+    "dreamnav_finish/quantization.py": {
+      "bytes": 60522,
+      "sha256": "c1cee291e2610e29baf411392adc6351b9a5e928a0420782dcd72ea868da43ef"
+    },
+    "dreamnav_finish/recovery.py": {
+      "bytes": 22696,
+      "sha256": "399e36bd437ff3e66d1521c9b056d0a857704033084efb3e463d9f9fc4a546fe"
+    },
+    "dreamnav_finish/validation.py": {
+      "bytes": 10798,
+      "sha256": "11d4e90dc995ed566c325b8fd581912eedc3c7725f25c649895d72d9d0f21dbc"
+    },
+    "dreamnav_finish/workflow.py": {
+      "bytes": 55704,
+      "sha256": "d6a67e947042861088873c2ded6404ac8c539d4138c2700241d3478a65f37b0f"
+    },
+    "finish.sh": {
+      "bytes": 817,
+      "sha256": "9c85e5f68e81eeed8f0be052c2e02a1ee2cd86233f227be590b9e22a9b9da36f"
+    },
+    "install.py": {
+      "bytes": 7841,
+      "sha256": "a307e9072f8a0c7cf0d42a3591c1b68054c9f64515d42dbd2746e85ca56eecd9"
+    },
+    "launch.py": {
+      "bytes": 733,
+      "sha256": "ede218dbbf4506556e391f131ea5f199682963d7597f3c95b24cfb2fba213e0e"
+    },
+    "tests/conftest.py": {
+      "bytes": 224,
+      "sha256": "aa3039037125fb40adb7a48059dcf609ab3d11026e2665f137c2b07db973fc02"
+    },
+    "tests/test_archive.py": {
+      "bytes": 8042,
+      "sha256": "fb5a5db03398a806f946d443be02621eed043e9f399343fd6e3d6841ebf93465"
+    },
+    "tests/test_install.py": {
+      "bytes": 5265,
+      "sha256": "5f72aab725e061a6bd8190e6a9e14e394147572a75779b696952ea26d58728e0"
+    },
+    "tests/test_parallel.py": {
+      "bytes": 9933,
+      "sha256": "6abb0656f9fb6ff2a0e16091a42ab7f5c7de0525ddcc2eb8a4aa6c504e164c40"
+    },
+    "tests/test_quantization.py": {
+      "bytes": 11589,
+      "sha256": "0d9c422e039396a3c9655f72a6f596ffaa10c8cdf6bf0b0da1151411c0531c47"
+    },
+    "tests/test_recovery.py": {
+      "bytes": 19765,
+      "sha256": "2d1d13c8df823434600ebeec6b6cac251be180fd0cb798e4bf8a828233a55051"
+    },
+    "tests/test_workflow.py": {
+      "bytes": 26298,
+      "sha256": "284f51bd0d8e35873147b8ad828b84fb1c312edd93ecf22e438b19d26686d3c9"
+    },
+    "verification/input_document_identity.json": {
+      "bytes": 294,
+      "sha256": "3908e6e7d82ef47787c2bd55c46af6d386166bc0023541fcb1494a59b3b9db3c"
+    },
+    "verification/local_checks.json": {
+      "bytes": 759,
+      "sha256": "29a7e016e02e45749ea6379fc8788ecb52c7969f9ea3a2ffa2bf5ca09a535511"
+    },
+    "verification/original_source_audit.json": {
+      "bytes": 5419,
+      "sha256": "e01353a7afa5597e01d3be4cc47b04eaac86d365b7d666a2e1c436b1f039da9a"
+    },
+    "verification/parallel-core-tests.log": {
+      "bytes": 99,
+      "sha256": "8f43e90bfe5bb236d1c342ca85a0502229b25efcdbfc8c6d31f594159e54086c"
+    },
+    "verification/parallel-math-tests.log": {
+      "bytes": 110,
+      "sha256": "7a2f085381765f6a77222823da03357c5cd28b0f82ad88b1d8c7129d95b07c63"
+    },
+    "verification/parallel-quant-tests.log": {
+      "bytes": 11828,
+      "sha256": "a712140e6f22405e0079cb7a40e6ee9bd3ca4fd6a1dc1620df466d33460b6602"
+    },
+    "verification/parallel-scheduler-tests.log": {
+      "bytes": 99,
+      "sha256": "681b203fdd4d659ddf9dd79f771397aa41f262d4a9607c8d522eff0e04d100aa"
+    },
+    "verification/prior-serial-validation.md": {
+      "bytes": 7396,
+      "sha256": "efccc096779bbc7b24d64195e7126c0510cfbe231e23ce8e39b5e2359a167a7b"
+    },
+    "verification/quantization_integration.json": {
+      "bytes": 819,
+      "sha256": "8d70d69546f97982798716f7d6ab01669ba4aebd5c180b232917b06417f1b605"
+    },
+    "verification/quantization_integration.log": {
+      "bytes": 5852,
+      "sha256": "a5f73ea5ce3388657161d585717196d5dabbd3bc1e9af1d4843acbccc48303b6"
+    },
+    "verification/unit_tests.log": {
+      "bytes": 13593,
+      "sha256": "b42a0f0ae4ba2d61f8840e97a762156579f7806528a13fe62487f1d7def2e9e9"
+    },
+    "verification/unit_tests.xml": {
+      "bytes": 13084,
+      "sha256": "88d7295b14b0b4ce1d6a776aa849270d9d86dadc76d8fe7fcef59c4db5618cbb"
+    }
+  },
+  "format": "dreamnav-parallel-pack-v1"
+}

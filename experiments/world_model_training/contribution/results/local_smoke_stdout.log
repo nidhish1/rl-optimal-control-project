@@ -1,0 +1,60 @@
+pybullet build time: Dec  9 2026 09:06:33
+{
+  "status": "passed",
+  "meaning": "Arithmetic verification, not evidence of better navigation.",
+  "three_step_example": {
+    "rewards": [
+      0,
+      0,
+      1
+    ],
+    "conditional_continuation": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "cumulative_survival": [
+      1,
+      0.5,
+      0.25,
+      0.125
+    ],
+    "gamma": 1,
+    "lambda": 1,
+    "actor_expected_reward": 0.25,
+    "legacy_target": 0.125,
+    "corrected_target": 0.25
+  },
+  "sixteen_step_example": {
+    "description": "Hypothetical 1% stopping probability per step; unit terminal value.",
+    "legacy_tail_coefficient": 0.25490976069630933,
+    "correct_tail_coefficient": 0.8514577710948755
+  },
+  "variants": [
+    "legacy",
+    "conditional",
+    "weighted",
+    "conditional_weighted"
+  ]
+}
+legacy seed=0 update=1/100 actor_loss=3.74428 critic_loss=50.01910 train_seconds=0.2
+legacy seed=0 update=25/100 actor_loss=-3.02363 critic_loss=10.79288 train_seconds=2.3
+legacy seed=0 update=50/100 actor_loss=-2.29714 critic_loss=3.69751 train_seconds=4.3
+legacy seed=0 update=75/100 actor_loss=1.39559 critic_loss=21.33721 train_seconds=6.8
+legacy seed=0 update=100/100 actor_loss=-2.92429 critic_loss=21.01011 train_seconds=9.1
+conditional seed=0 update=1/100 actor_loss=3.74428 critic_loss=56.31797 train_seconds=0.1
+conditional seed=0 update=25/100 actor_loss=-4.01621 critic_loss=16.64772 train_seconds=2.2
+conditional seed=0 update=50/100 actor_loss=-2.33172 critic_loss=6.42431 train_seconds=4.2
+conditional seed=0 update=75/100 actor_loss=-0.06837 critic_loss=2.51731 train_seconds=6.4
+conditional seed=0 update=100/100 actor_loss=-1.65847 critic_loss=26.97623 train_seconds=8.6
+weighted seed=0 update=1/100 actor_loss=3.74428 critic_loss=17.98342 train_seconds=0.1
+weighted seed=0 update=25/100 actor_loss=-4.29228 critic_loss=16.51769 train_seconds=2.3
+weighted seed=0 update=50/100 actor_loss=-1.34096 critic_loss=4.48858 train_seconds=4.4
+weighted seed=0 update=75/100 actor_loss=5.50951 critic_loss=13.64475 train_seconds=6.6
+weighted seed=0 update=100/100 actor_loss=-4.62141 critic_loss=19.58130 train_seconds=8.8
+conditional_weighted seed=0 update=1/100 actor_loss=3.74428 critic_loss=24.19645 train_seconds=0.1
+conditional_weighted seed=0 update=25/100 actor_loss=-5.03690 critic_loss=9.90834 train_seconds=2.1
+conditional_weighted seed=0 update=50/100 actor_loss=-2.85173 critic_loss=4.05508 train_seconds=4.2
+conditional_weighted seed=0 update=75/100 actor_loss=-1.21368 critic_loss=3.41204 train_seconds=6.4
+conditional_weighted seed=0 update=100/100 actor_loss=-1.32530 critic_loss=22.33514 train_seconds=8.7
+Integration run complete. See contribution/results/local_smoke/results.json.

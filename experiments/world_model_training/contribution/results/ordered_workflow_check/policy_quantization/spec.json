@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "stage": "quantize_corrected_movement_policy_after_training_evaluation",
+  "integration_test": true,
+  "study": "/workspace/scratch/9884a9923021/work/DreamNav_BPTT_Contribution/contribution/results/ordered_workflow_check",
+  "frozen_study_sha256": "b4e1236ea82f16de10f30a3dd5c5328168002f14739180c26ae3544cc3a258cd",
+  "variant": "conditional",
+  "selection_rule": "maximum development mean_gp; ties: fewer actor iterations, then checkpoint label",
+  "selections": [
+    {
+      "seed": 0,
+      "variant": "conditional",
+      "checkpoint": "/workspace/scratch/9884a9923021/work/DreamNav_BPTT_Contribution/contribution/results/ordered_workflow_check/conditional/seed0/ckpt-i000100/policy.pt",
+      "policy_sha256": "cc5102a8009e8eacb22d877748bf972203fb9a91cff5c3236e29bb2de6392ee3",
+      "selected_update": 100,
+      "development_mean_goal_progress": 0.19996091815575048
+    }
+  ],
+  "courses": {
+    "start": 1459100,
+    "count": 2,
+    "layout_ids": [
+      1459100,
+      1459101
+    ],
+    "scenario": "challenge",
+    "max_steps": 600,
+    "controller": "policy+subgoal",
+    "split": "val"
+  },
+  "env_config": {
+    "physics_hz": 240,
+    "control_hz": 60,
+    "navigation_hz": 10,
+    "max_steps": 600,
+    "waypoints": 3,
+    "scenario": "challenge",
+    "max_speed_xy": 0.8,
+    "max_speed_z": 0.4,
+    "max_yaw_rate": 0.6,
+    "lidar_range": 5.0,
+    "goal_radius": 0.3,
+    "progress_weight": 5.0,
+    "collision_weight": 20.0,
+    "smoothness_weight": 0.03,
+    "clearance_weight": 0.1,
+    "clearance_distance": 0.3,
+    "time_cost": 0.01,
+    "goal_bonus": 5.0
+  },
+  "runtime": {
+    "python": "3.12.12",
+    "torch": "2.14.0+cpu",
+    "numpy": "2.5.5",
+    "machine": "x86_64",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "torch_threads": 1,
+    "device": "cpu"
+  },
+  "privileged_inputs": [
+    "map A* path",
+    "true position"
+  ],
+  "source_sha256": {
+    "policy_quantization.py": "fb34753c82626e605873dcc7f46db0e67e7aaa0a006a1d0650832b020384f3d7",
+    "policy.py": "3c76309f25e6795d39d4cb14af47752d0f8568ff7589a972861998472786c460",
+    "evaluate.py": "852245ae70b27acf31be07010ee0d50cb2a0f88fa6ef09dd0eb2dc84409d7f21",
+    "route_subgoals.py": "4cf6becb14d4a3fb7496f4fadb3d421b0b925403cae36607fa2277240c2713f1",
+    "env.py": "edb6575dce56b301dc9c2b7ba9c3ee5ff31f2102f7a0e8750a122ef759ad6203"
+  }
+}

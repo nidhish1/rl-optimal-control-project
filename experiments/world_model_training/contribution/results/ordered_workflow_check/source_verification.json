@@ -1,0 +1,6 @@
+{
+  "training_source_hash_matches_current_package": true,
+  "all_four_training_runs_match": true,
+  "policy_quantization_source_hashes_match_current_package": true,
+  "training_source_sha256": "da32e855fdf5fd0df343ad7b927642a57015aaa03aa748dfde022968fd912600"
+}

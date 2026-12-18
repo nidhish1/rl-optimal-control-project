@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-09",
+  "original_source_checkpoint_sha256": "47598535a89ccd91f2519a1cb62373a9aee2d7548aa2fca6b9b47dbbd235e2d1",
+  "targeted_tests": {
+    "initial_suite_passed": 85,
+    "new_navigation_tests_passed": 25,
+    "report_tests_repeated_after_wording_change": 4,
+    "unique_tests_passed": 110
+  },
+  "quantization": {
+    "recorded_validation_episodes": 321,
+    "recorded_transitions": 30206,
+    "source_unchanged": true,
+    "cpu": "AMD EPYC 9V74 80-Core Processor",
+    "torch": "2.15.0+cpu",
+    "compute_threads": 1
+  },
+  "paired_navigation": {
+    "complete": true,
+    "courses": 5,
+    "fp32_successes": 3,
+    "int8_successes": 5,
+    "course_ids": [
+      1431000,
+      1431001,
+      1431002,
+      1431003,
+      1431004
+    ]
+  },
+  "long_training_study_executed": false,
+  "NYU_account_accessed": false
+}

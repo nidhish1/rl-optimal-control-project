@@ -1,0 +1,54 @@
+Project folder: /workspace/scratch/9884a9923021/work/DreamNav_BPTT_Contribution
+Environment profile: cpu
+Environment log: /workspace/scratch/9884a9923021/work/DreamNav_BPTT_Contribution/logs/setup/environment-20261209T195447Z-5.log
+This step downloads and installs software using CPUs. It does not allocate a GPU or start training.
+Python 3.12.12 is already installed
+Using fresh project Python: /workspace/scratch/9884a9923021/work/DreamNav_BPTT_Contribution/.venv/bin/python
+
+Installing the pinned shared Python packages.
+Checked 37 packages in 2ms
+
+Installing torch==2.14.0+cpu from https://download.pytorch.org/whl/cpu.
+Checked 1 package in 1ms
+Checking for a compatible prebuilt PyBullet wheel.
+No prebuilt PyBullet wheel for this Python. Building the source with four compiler jobs.
+Resolved 1 package in 745ms
+   Building pybullet @ file:///workspace/scratch/9884a9923021/work/DreamNav_BPTT_Contribution/.build/pybullet/source/pybullet-3.2.7
+      Built pybullet @ file:///workspace/scratch/9884a9923021/work/DreamNav_BPTT_Contribution/.build/pybullet/source/pybullet-3.2.7
+Prepared 1 package in 2m 10s
+Installed 1 package in 1.33s
+ + pybullet==3.2.7 (from file:///workspace/scratch/9884a9923021/work/DreamNav_BPTT_Contribution/.build/pybullet/source/pybullet-3.2.7)
+
+Installing torch==2.14.0+cpu from https://download.pytorch.org/whl/cpu.
+Checked 1 package in 2ms
+pybullet build time: Dec  9 2026 11:56:02
+PyBullet 3.2.7 is already installed and imports successfully.
+
+Installing the exact drone simulator source and the editable project.
+   Updating https://github.com/learnsyslab/gym-pybullet-drones.git (781e4340fd1a83d643ae8f874b9ec0172d0a99d3)
+    Updated https://github.com/learnsyslab/gym-pybullet-drones.git (781e4340fd1a83d643ae8f874b9ec0172d0a99d3)
+Resolved 1 package in 25.51s
+   Building gym-pybullet-drones @ git+https://github.com/learnsyslab/gym-pybullet-drones.git@781e4340fd1a83d643ae8f874b9ec0172d0a99d3
+      Built gym-pybullet-drones @ git+https://github.com/learnsyslab/gym-pybullet-drones.git@781e4340fd1a83d643ae8f874b9ec0172d0a99d3
+Prepared 1 package in 864ms
+Installed 1 package in 48ms
+ + gym-pybullet-drones==2.2.0 (from git+https://github.com/learnsyslab/gym-pybullet-drones.git@781e4340fd1a83d643ae8f874b9ec0172d0a99d3)
+Resolved 1 package in 1ms
+   Building dreamnav @ file:///workspace/scratch/9884a9923021/work/DreamNav_BPTT_Contribution
+      Built dreamnav @ file:///workspace/scratch/9884a9923021/work/DreamNav_BPTT_Contribution
+Prepared 1 package in 4.71s
+Installed 1 package in 3ms
+ + dreamnav==0.1.0 (from file:///workspace/scratch/9884a9923021/work/DreamNav_BPTT_Contribution)
+Checked 41 packages in 0.90ms
+All installed packages are compatible
+pybullet build time: Dec  9 2026 11:56:02
+/workspace/scratch/9884a9923021/work/DreamNav_BPTT_Contribution/.venv/lib/python3.12/site-packages/gymnasium/spaces/box.py:297: UserWarning: [33mWARN: Box low's precision lowered by casting to float32, current low.dtype=float64[0m
+  gym.logger.warn(
+/workspace/scratch/9884a9923021/work/DreamNav_BPTT_Contribution/.venv/lib/python3.12/site-packages/gymnasium/spaces/box.py:364: UserWarning: [33mWARN: Box high's precision lowered by casting to float32, current high.dtype=float64[0m
+  gym.logger.warn(
+ENVIRONMENT READY: imports, CPU calculation, physics, and checkpoint loading passed.
+GPU execution will be checked later by the short GPU job; no GPU was needed for setup.
+
+Environment ready: /workspace/scratch/9884a9923021/work/DreamNav_BPTT_Contribution/.venv/bin/python
+Readiness record: /workspace/scratch/9884a9923021/work/DreamNav_BPTT_Contribution/workflow/environment.json
+A new terminal can use this environment directly. Activation is not required.

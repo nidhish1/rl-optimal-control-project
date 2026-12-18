@@ -1,0 +1,28 @@
+{
+  "purpose": "Short ordered integration test only",
+  "training_seeds": [
+    0
+  ],
+  "training_episodes": 32,
+  "actor_updates_per_arm": 100,
+  "batch_size": 32,
+  "horizon": 16,
+  "device": "cpu",
+  "python": "3.12.12",
+  "python_executable": "/workspace/scratch/9884a9923021/work/DreamNav_BPTT_Contribution/.venv/bin/python",
+  "development_courses": [
+    1459080,
+    1459081
+  ],
+  "confirmation_courses": [
+    1459090,
+    1459091
+  ],
+  "policy_quantization_courses": [
+    1459100,
+    1459101
+  ],
+  "full_mission_step_limit": 600,
+  "scientific_full_study_executed": false,
+  "interpretation": "Verifies code, dependency setup, training, evaluation, development selection, checkpoint conversion, and post-conversion flights in their intended order. The short-trained policies cannot establish corrected-model performance, quantization quality, or GPU compatibility. Timing is integration evidence only."
+}

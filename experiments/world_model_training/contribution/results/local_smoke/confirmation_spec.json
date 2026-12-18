@@ -1,0 +1,16 @@
+{
+  "frozen_sha256": "1c627ec8d8ccc5350c9471fb67953a20e135ea66fda17af82f513f72b56c926f",
+  "spec": {
+    "scenario": "challenge",
+    "split": "val",
+    "course_start": 1430010,
+    "episodes": 2,
+    "layout_ids": [
+      1430010,
+      1430011
+    ],
+    "max_steps": 600,
+    "controller": "policy+subgoal",
+    "controller_seed": 0
+  }
+}

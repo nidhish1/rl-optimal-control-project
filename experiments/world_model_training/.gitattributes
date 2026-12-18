@@ -1,0 +1,10 @@
+# Preserve byte-for-byte experiment provenance across Git checkouts.
+* -text
+*.pt binary
+*.npz binary
+*.npy binary
+*.pkl binary
+*.zip binary
+*.pdf binary
+*.png binary
+*.mp4 binary
