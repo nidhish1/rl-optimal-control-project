@@ -11,6 +11,15 @@ def layout_seed(split: str, index: int) -> int:
     return SPLIT_OFFSET[split] + index
 
 
+RESERVED_LAYOUT_IDS = (2_500_000, 3_000_000)  # half-open; phase 03 matrix, pilots and smokes
+
+
+def check_not_reserved(layout_id):
+    low, high = RESERVED_LAYOUT_IDS
+    if low <= layout_id < high:
+        raise ValueError(f"Layout {layout_id} is reserved for evaluation ([{low}, {high})).")
+
+
 @dataclass
 class EnvConfig:
     physics_hz: int = 240
@@ -37,8 +46,10 @@ class EnvConfig:
             raise ValueError("Frequencies must be positive.")
         if self.physics_hz % self.control_hz or self.control_hz % self.navigation_hz:
             raise ValueError("physics_hz must divide by control_hz, which must divide by navigation_hz.")
-        if self.scenario not in {"empty", "sparse", "dense"}:
+        if self.scenario not in {"empty", "sparse", "dense", "challenge"}:
             raise ValueError("Unknown scenario.")
+        if self.scenario == "challenge" and self.waypoints != 3:
+            raise ValueError("challenge needs 3 waypoints.")
         if not 1 <= self.waypoints <= 8 or self.max_steps < 1:
             raise ValueError("Use 1-8 waypoints and a positive episode length.")
 
@@ -52,10 +63,22 @@ class MPCConfig:
     discount: float = 0.99
     min_std: float = 0.08
     risk_threshold: float = 0.85
+    collision_weight: float | None = None  # None -> the EnvConfig's collision_weight
+    valid_quorum: int | None = None  # phase 11: None -> AND only; K -> AND, then K-of-members where AND finds nothing
+    fallback_action: str = "hover"  # phase 11 comparator: "best-mean" flies the best finite mean-score candidate
 
     def __post_init__(self):
         if self.horizon < 1 or self.iterations < 1 or not 2 <= self.elites <= self.candidates:
             raise ValueError("MPC needs positive horizon/iterations and 2 <= elites <= candidates.")
+        if self.collision_weight is not None and not self.collision_weight >= 0:
+            raise ValueError("collision_weight must be None or >= 0.")
+        if self.valid_quorum is not None and (isinstance(self.valid_quorum, bool) or not isinstance(self.valid_quorum, int)
+                                              or self.valid_quorum < 1):
+            raise ValueError("valid_quorum must be None or an integer >= 1.")
+        if self.fallback_action not in ("hover", "best-mean"):
+            raise ValueError("fallback_action must be 'hover' or 'best-mean'.")
+        if self.fallback_action != "hover" and self.valid_quorum is not None:
+            raise ValueError("fallback_action 'best-mean' cannot be combined with valid_quorum.")
 
 
 def save_json(path, value):
